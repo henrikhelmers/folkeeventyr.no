@@ -1,0 +1,110 @@
+html {
+  background: url(bg.png) 50% 0;
+  padding: 20px;
+}
+
+ins {
+  xposition: absolute !important;
+  xtop: 40px;
+}
+
+body {
+  font: 20px/28px "Crimson Text",georgia,serif;
+  max-width: 728px;
+  min-width: 400px;
+  margin: 40px auto 0 auto;
+  background: #fff;
+  color: #000;
+  padding: 0 0 40px 0;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  box-shadow:0 1px 10px 2px #000;
+}
+
+p, h1 {
+  padding: 0 40px;
+}
+
+img {
+  width: 100%;
+}
+
+#eventyrliste {
+  position: absolute; 
+  top: 20px;
+  width: 300px;
+  font-size: 85%;
+  margin: auto;
+}
+
+#el_trigger {
+  display: inline-block;
+  color:  #fff;
+  text-shadow: 0 0 3px #000, 0 0 3px #000, 0 0 10px #000;
+  transition: 0.3s;
+  -o-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  cursor:  default;
+}
+
+#el_trigger:hover {
+  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 20px #ff0, 0 0 20px #ff0;
+}
+
+#el_trigger:active {
+  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0;
+}
+
+#el_liste {
+  padding: 0;
+  background: rgba(255,255,255,0.9);
+  margin-top: 0;
+  margin-left:  10px;
+  box-shadow: 0 3px 10px #000, 0 1px 3px #000;
+  display: none;
+}
+
+#el_liste li {
+  text-align: left;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#el_liste li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 5px 10px;
+}
+
+#el_liste li a:hover {
+  background: rgba(0,0,0,0.25);
+}
+
+h1, h2, h3 {
+  font-weight: normal;
+}
+
+cite {
+  font-style: normal;
+}
+
+cite:before {
+  content: "“";
+}
+
+cite:after {
+  content: "”";
+}
+
+.copyleft {
+  color: rgba(0,0,0,0.5);
+  font-size: 0.65em;
+  line-height: 1.1em;
+  margin-bottom: 19px;
+}
