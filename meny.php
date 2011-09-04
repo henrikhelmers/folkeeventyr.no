@@ -1,5 +1,4 @@
   <section id="eventyrliste">
-    <a id="el_trigger" onClick="$('#el_liste').fadeToggle('fast');">Velg eventyr</a>
     <ul id="el_liste">
 
       <li<?php if ($subPage=="Askeladden som kappåt med trollet") echo " class=\"aktiv\""; ?>>
