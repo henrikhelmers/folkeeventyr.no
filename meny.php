@@ -13,7 +13,7 @@
       <li<?php if ($subPage=="Askeladden som stjal sølvendene til trollet") echo " class=\"aktiv\""; ?>>
         <a href="/askeladden_stjal">Askeladden som stjal sølvendene til trollet</a>
       </li>
-<!--
+
       <li<?php if ($subPage=="Per, Pål og Espen Askeladd") echo " class=\"aktiv\""; ?>>
         <a href="/per_paal_espen_askeladd">Per, Pål og Espen Askeladd</a>
       </li>
@@ -133,7 +133,6 @@
       <li<?php if ($subPage=="Mikkel vil smake hestekjøtt") echo " class=\"aktiv\""; ?>>
         <a href="/mikkel_vil_smake_hestekjoett">Mikkel vil smake hestekjøtt</a>
       </li>
--->
 
     </ul>
   </section>
