@@ -13,14 +13,19 @@
   <meta name="viewport" content="width=500">
   
   <body>
-  <?php include_once("analytics.php") ?>
+  <?php include("analytics.php"); ?>
+  <?php include('../meny.php'); ?>
 
-  <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
-  <h1><?php if($subPage) {echo $subPage;} ?></h1>
+  <div class="eventyr">
+    <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+    <h1><?php if($subPage) {echo $subPage;} ?></h1>
+  
+    <div class="audio">
+      <!--<audio controls style="width: 100%">
+        <source src="">
+        <source src="">
+        <source src="">
+      </audio> -->
+    </div>
 
-  <section class="stor">
-    <!--<audio controls style="width: 100%">
-      <source src="">
-      <source src="">
-      <source src="">
-    </audio> -->
+    <div class="tekst">
