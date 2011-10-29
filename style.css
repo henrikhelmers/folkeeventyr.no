@@ -17,7 +17,6 @@ body {
   box-shadow:0 1px 10px 2px #000;
   -webkit-text-size-adjust: 100%;
   text-rendering: optimizeLegibility;
-
 }
 
 p, h1 {
@@ -29,12 +28,6 @@ img {
 }
 
 #eventyrliste {
-  position: absolute;
-  max-width: 728px;
-  min-width: 400px;
-  margin: 0 auto;
-  top: 0;
-  z-index: -1;
 }
 
 #el_liste {
