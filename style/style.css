@@ -1,43 +1,53 @@
 html {
-  background: url(bg.png) 50% 0;
-  padding: 20px;
+  background: url(bg.png) 50% 0 fixed no-repeat;
+  background-size: cover;
+  xpadding: 20px;
 }
 
 body {
+  margin: 0;
+  font: 13px/30px arial,sans-serif;
+}
+
+.eventyr, .logo, #el_liste {
   width: 680px;
   margin: 0 auto;
+}
+
+.logo {
+  padding: 40px 0 0 0;
 }
 
 .eventyr {
   background: #fff;
   color: #000;
   font: 20px/28px "Crimson Text",georgia,serif;
-  padding: 0 0 40px 0;
+  padding: 10px 0 40px 0;
   overflow-x: hidden;
   box-shadow:0 1px 10px 2px #000;
   -webkit-text-size-adjust: 100%;
   text-rendering: optimizeLegibility;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 
 p, h1 {
   padding: 0 40px;
 }
 
-img {
-  width: 100%;
-}
-
-#eventyrliste {
+.header {
+  background: rgba(0,0,0,0.5) url(header.png) 50% 0 repeat-x;
 }
 
 #el_liste {
   padding: 0;
-  margin-top: 0;
-  margin: 0  10px;
+  margin-top: 10px;
 }
 
 #el_liste li {
-  display: inline;
+  display: inline-block;
+  width: 210px;
+  padding-right: 10px;
 }
 
 #el_liste li a {
@@ -52,15 +62,14 @@ img {
   -moz-transition: 0.3s;
   -webkit-transition: 0.3s;
   cursor:  default;
-  font-size: 80%;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 #el_liste li a:hover {
-  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 20px #ff0, 0 0 20px #ff0;
-}
-
-#el_liste li a:hover {
-  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0, 0 0 20px #ff0;
+  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 10px #ff0, 0 0 10px #ff0;
 }
 
 h1, h2, h3 {
@@ -72,11 +81,11 @@ cite {
 }
 
 cite:before {
-  content: "“";
+  content: "«";
 }
 
 cite:after {
-  content: "”";
+  content: "»";
 }
 
 .copyleft {

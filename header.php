@@ -6,7 +6,7 @@
   <meta name="author" content="Henrik Helmers, www.helmersworks.com">
   <title>folkeventyr.com<?php if($subPage) {echo " | " . $subPage;} ?></title>
   
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/style/style.css" />
   <link href='http://fonts.googleapis.com/css?family=Crimson+Text:400,600' rel='stylesheet' type='text/css'>
   <script src="http://code.jquery.com/jquery.min.js"></script>
 
@@ -14,10 +14,19 @@
   
   <body>
   <?php include("analytics.php"); ?>
-  <?php include('../meny.php'); ?>
+  
+  <div class="header">
+    <div class="logo">
+      <img src="/logo.png">
+    </div>
+  
+    <div id="eventyrliste">
+    <?php include('../meny.php'); ?>
+    </div>
+  </div>
 
   <div class="eventyr">
-    <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+    <!-- <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">-->
     <h1><?php if($subPage) {echo $subPage;} ?></h1>
   
     <div class="audio">

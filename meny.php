@@ -1,4 +1,3 @@
-  <div id="eventyrliste">
     <ul id="el_liste">
 
       <li<?php if ($subPage=="Askeladden som kappåt med trollet") echo " class=\"aktiv\""; ?>>
@@ -101,4 +100,3 @@
         <a href="/mikkel_vil_smake_hestekjoett">Mikkel vil smake hestekjøtt</a>
 
     </ul>
-  </div>
