@@ -17,7 +17,7 @@
   
   <div class="header">
     <div class="logo">
-      <img src="/logo.png">
+      <img src="/style/logo.png">
     </div>
   
     <div id="eventyrliste">
@@ -27,6 +27,7 @@
 
   <div class="eventyr">
     <!-- <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">-->
+    <style>html{background-image: url(bilde.png);}</style>
     <h1><?php if($subPage) {echo $subPage;} ?></h1>
   
     <div class="audio">

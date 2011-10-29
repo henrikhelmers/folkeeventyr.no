@@ -1,12 +1,12 @@
 html {
-  background: url(bg.png) 50% 0 fixed no-repeat;
+  background: url() 50% 0 fixed no-repeat;
   background-size: cover;
   xpadding: 20px;
 }
 
 body {
   margin: 0;
-  font: 13px/30px arial,sans-serif;
+  font: 13px/25px arial,sans-serif;
 }
 
 .eventyr, .logo, #el_liste {
@@ -86,11 +86,4 @@ cite:before {
 
 cite:after {
   content: "»";
-}
-
-.copyleft {
-  color: rgba(0,0,0,0.5);
-  font-size: 0.65em;
-  line-height: 1.1em;
-  margin-bottom: 19px;
 }
