@@ -1,12 +1,11 @@
 html {
-  background: url() 50% 0 fixed no-repeat;
+  background: url() 50% 0 fixed;
   background-size: cover;
-  xpadding: 20px;
 }
 
 body {
   margin: 0;
-  font: 13px/25px arial,sans-serif;
+  font: 11px/22px verdana,sans-serif;
 }
 
 .eventyr, .logo, #el_liste {
@@ -15,7 +14,29 @@ body {
 }
 
 .logo {
-  padding: 40px 0 0 0;
+  padding: 20px 0 7px 0;
+  position: relative;
+}
+
+.eventyrliste_toggle {
+  height: 30px;
+  width: 150px;
+  background: url(liste_toggle.png) 0 0 no-repeat;
+  bottom: 0;
+  right: 0;
+  position: absolute;
+}
+
+.eventyrliste_toggle:hover {
+  background-position: 0 -30px;
+}
+
+.eventyrliste_toggle.aktiv {
+  background-position: 0 -60px;
+}
+
+.eventyrliste_toggle.aktiv:hover {
+  background-position: 0 -90px;
 }
 
 .eventyr {
@@ -36,40 +57,49 @@ p, h1 {
 }
 
 .header {
-  background: rgba(0,0,0,0.5) url(header.png) 50% 0 repeat-x;
+  background: #333 url(header.png) 50% -20px repeat-x;
+  background-color: rgba(0,0,0,0.75);
 }
 
 #el_liste {
   padding: 0;
-  margin-top: 10px;
+  height: 1px;
+  overflow: hidden;
+  -webkit-transition: 1s;
+}
+
+#el_liste.aktiv {
+  height: 260px;
 }
 
 #el_liste li {
   display: inline-block;
   width: 210px;
-  padding-right: 10px;
-}
-
-#el_liste li a {
-  padding: 0;
+  padding: 0 0 0 10px;
   margin: 0;
-  list-style: none;
-  color:  #fff;
-  text-decoration: none;
-  text-shadow: 0 0 3px #000, 0 0 3px #000, 0 0 10px #000;
+  border-radius: 4px;
   transition: 0.3s;
   -o-transition: 0.3s;
   -moz-transition: 0.3s;
   -webkit-transition: 0.3s;
-  cursor:  default;
+}
+
+#el_liste li a {
+  padding: 0 0 0 5px;
+  margin: 0;
+  list-style: none;
+  color:  #fff;
+  text-decoration: none;
+  text-shadow: 0 1px 1px #000, 0 1px 1px #000;
   display: block;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-#el_liste li a:hover {
-  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 10px #ff0, 0 0 10px #ff0, 0 0 10px #ff0;
+#el_liste li:hover {
+  background: #000;
+  box-shadow: 0 0 2px 1px #000;
 }
 
 h1, h2, h3 {

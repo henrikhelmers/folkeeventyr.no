@@ -8,16 +8,17 @@
   
   <link rel="stylesheet" href="/style/style.css" />
   <link href='http://fonts.googleapis.com/css?family=Crimson+Text:400,600' rel='stylesheet' type='text/css'>
-  <script src="http://code.jquery.com/jquery.min.js"></script>
 
-  <meta name="viewport" content="width=500">
-  
-  <body>
+  <script defer src="http://code.jquery.com/jquery.min.js"></script>
+</head>
+
+<body>
   <?php include("analytics.php"); ?>
   
   <div class="header">
     <div class="logo">
       <img src="/style/logo.png">
+      <div class="eventyrliste_toggle" onclick="$('#el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
     </div>
   
     <div id="eventyrliste">

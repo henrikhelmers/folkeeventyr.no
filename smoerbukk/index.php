@@ -48,4 +48,4 @@
   <p><cite>Smaker godt, dattersodd!<cite> sa Smørbukk på peispipen.</p>
   <p>Så tok de til å undres på hvem det var som snakket, og ville ut og se etter. Men da de kom i døren, kastet Smørbukk tyriroten og steinen i hodet på dem og slo dem i hjel. Så tok han alt det gull og sølv som i huset var, og da ble han vel rik, kan hende; og så reiste han hjem til mor sin.</p>
 
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("/home/helmers/folkeventyr.com/footer.php");?>
