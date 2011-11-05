@@ -4,10 +4,11 @@
 
   <meta charset="utf-8">
   <meta name="author" content="Henrik Helmers, www.helmersworks.com">
-  <title>folkeventyr.com<?php if($subPage) {echo " | " . $subPage;} ?></title>
+  <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
   <link rel="stylesheet" href="/style/style.css" />
   <link href='http://fonts.googleapis.com/css?family=Crimson+Text:400,600' rel='stylesheet' type='text/css'>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
   <script defer src="http://code.jquery.com/jquery.min.js"></script>
 </head>
@@ -17,7 +18,7 @@
   
   <div class="header">
     <div class="logo">
-      <img src="/style/logo.png">
+      <img src="/style/logo.png" alt="Logo for www.folkeventyr.com">
       <div class="eventyrliste_toggle" onclick="$('#el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
     </div>
   
@@ -27,16 +28,18 @@
   </div>
 
   <div class="eventyr">
-    <!-- <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">-->
-    <style>html{background-image: url(bilde.png);}</style>
-    <h1><?php if($subPage) {echo $subPage;} ?></h1>
-  
-    <div class="audio">
-      <!--<audio controls style="width: 100%">
-        <source src="">
-        <source src="">
-        <source src="">
-      </audio> -->
-    </div>
-
-    <div class="tekst">
+    <div class="eventyr_deco">
+      <div class="eventyr_deco_two">
+        <div class="eventyr_header">
+          <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+          <h1><?php if($subPage) {echo $subPage;} ?></h1>
+        </div>
+        <div class="audio">
+          <!--<audio controls style="width: 100%">
+            <source src="">
+            <source src="">
+            <source src="">
+          </audio> -->
+        </div>
+      
+        <div class="tekst">

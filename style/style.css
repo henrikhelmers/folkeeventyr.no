@@ -1,91 +1,110 @@
-html {
-  background: url() 50% 0 fixed;
-  background-size: cover;
-}
-
 body {
+  background: url(/style/bg.png) 50% 0;
   margin: 0;
-  font: 11px/22px verdana,sans-serif;
+  font: 20px/28px "Crimson Text",georgia,serif;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
 }
 
-.eventyr, .logo, #el_liste {
+.eventyr, .logo, #eventyrliste {
   width: 680px;
   margin: 0 auto;
 }
 
+.header {
+  background: transparent url(/style/bg_header.png) 50% 0 repeat-x;
+}
+
 .logo {
-  padding: 20px 0 7px 0;
+  padding: 40px 0 20px 0;
   position: relative;
 }
 
 .eventyrliste_toggle {
-  height: 30px;
-  width: 150px;
+  height: 32px;
+  width: 110px;
   background: url(liste_toggle.png) 0 0 no-repeat;
-  bottom: 0;
-  right: 0;
+  bottom: 13px;
+  right: 19px;
   position: absolute;
+  cursor: pointer;
 }
 
 .eventyrliste_toggle:hover {
-  background-position: 0 -30px;
+  background-position: 0 -32px;
 }
 
 .eventyrliste_toggle.aktiv {
-  background-position: 0 -60px;
+  background-position: 0 -64px;
 }
 
 .eventyrliste_toggle.aktiv:hover {
-  background-position: 0 -90px;
+  background-position: 0 -96px;
 }
 
 .eventyr {
-  background: #fff;
+  background: #bca487 url(/style/bg_eventyr.png) 0 0 ;
   color: #000;
-  font: 20px/28px "Crimson Text",georgia,serif;
-  padding: 10px 0 40px 0;
+  padding: 10px;
   overflow-x: hidden;
-  box-shadow:0 1px 10px 2px #000;
-  -webkit-text-size-adjust: 100%;
-  text-rendering: optimizeLegibility;
+  box-shadow:0 0 10px 2px #000, 0 0 30px rgba(58,28,6,0.4) inset;
   margin-top: 20px;
-  margin-bottom: 20px;
+  margin-bottom: 60px;
+}
+
+.eventyr_deco {
+  border: 1px dashed #a87d53;
+  border-color: rgba(128,73,26,0.4);
+}
+
+.eventyr_deco_two {
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(128,73,26,0.3), 0 0 10px rgba(128,73,26,0.3) inset;
+}
+
+.eventyr_header {
+  text-align: center;
+}
+
+.eventyr_header img {
+  max-width: 100%;
 }
 
 p, h1 {
   padding: 0 40px;
 }
 
-.header {
-  background: #333 url(header.png) 50% -20px repeat-x;
-  background-color: rgba(0,0,0,0.75);
-}
-
 #el_liste {
-  padding: 0;
-  height: 1px;
+  position: absolute;
+  height: 0;
   overflow: hidden;
   -webkit-transition: 1s;
+  background: url(/style/bg_liste.png) 0 0 no-repeat;
+  padding: 30px 0 0 20px;
+  margin: -20px 0 0 15px;
+  width: 630px;
+  opacity: 0;
 }
 
 #el_liste.aktiv {
-  height: 260px;
+  height: 630px;
+  xmargin-top: 0;
+  opacity: 1;
+
 }
 
 #el_liste li {
   display: inline-block;
-  width: 210px;
+  width: 295px;
   padding: 0 0 0 10px;
   margin: 0;
-  border-radius: 4px;
-  transition: 0.3s;
-  -o-transition: 0.3s;
-  -moz-transition: 0.3s;
-  -webkit-transition: 0.3s;
+  border-radius: 3px;
 }
 
 #el_liste li a {
-  padding: 0 0 0 5px;
+  padding: 4px;
+  border-radius: 4px;
   margin: 0;
   list-style: none;
   color:  #fff;
@@ -98,12 +117,13 @@ p, h1 {
 }
 
 #el_liste li:hover {
-  background: #000;
-  box-shadow: 0 0 2px 1px #000;
+  background-color: #666;
+  background-color: rgba(255,255,255,0.15);
 }
 
-h1, h2, h3 {
+h1 {
   font-weight: normal;
+  margin-top: 0;
 }
 
 cite {
