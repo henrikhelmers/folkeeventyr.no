@@ -4,6 +4,8 @@
 
   <meta charset="utf-8">
   <meta name="author" content="Henrik Helmers, www.helmersworks.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+
   <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
   <link rel="stylesheet" href="/style/style.css" />
