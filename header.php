@@ -16,7 +16,7 @@
 </head>
 
 <body>
-  <?php include("analytics.php"); ?>
+  <?php include("/home/helmers/folkeventyr.com/analytics.php"); ?>
   
   <div class="header">
     <div class="logo">
@@ -25,7 +25,7 @@
     </div>
   
     <div id="eventyrliste">
-    <?php include('../meny.php'); ?>
+    <?php include('/home/helmers/folkeventyr.com/meny.php'); ?>
     </div>
   </div>
 
