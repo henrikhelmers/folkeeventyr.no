@@ -1,5 +1,5 @@
 <?php $subPage="De tre bukkene Bruse"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang tre bukker som skulle gå til seters og gjøre seg fete, og alle tre så hette de Bukken Bruse. På veien var det en bro over en foss, som de skulle over, og under den broen bodde et stort, fælt troll, med øyne som tinntallerkener, og nese så lang som et riveskaft.</p>
   <p>Først så kom den yngste Bukken Bruse og skulle over broen.</p>
@@ -25,4 +25,4 @@
   <p>sa bukken. Og så røk den på trollet og stakk ut øynene på ham, slo sund både marg og ben, og stanget ham utfor fossen; og så gikk den til seters. Der ble bukkene så fete, så fete at de nesten ikke orket å gå hjem igjen, og er ikke fettet gått av dem, så er de det ennå.</p>
   <p>Og snipp snapp snute, her er det eventyret ute.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

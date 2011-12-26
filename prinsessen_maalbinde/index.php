@@ -1,5 +1,5 @@
 <?php $subPage="Prinsessen som ingen kunne målbinde"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en konge; han hadde en datter som var så vrien og vrang i ord at ingen kunne målbinde henne, og derfor lovte han ut at den som kunne gjøre det, skulle få prinsessen og halve kongeriket attpå.</p>
   <p>Det var nok av dem som ville prøve seg, skal jeg tro, for det er ikke hver dag en kan få en kongsdatter og et halvt kongerike til givendes. Grinden til kongsgården sto ikke noen stund, de kom i flokk og følge fra øst og vest, både ridende og gående. Men det var ingen som kunne ordbinde prinsessen. Til sist satte kongen ut at de som prøvde seg, men ikke kunne, de skulle sviemerkes på begge ørene med det store sviejernet hans. - Han ville ikke ha dette rennet i gården sin til ingen ting.</p>
@@ -72,4 +72,4 @@
   <p>Så var prinsessen målbundet.</p>
   <p><cite>Nå er du min,</cite> sa Askeladden, og så fikk han henne og halve landet og riket attpå.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,9 +1,9 @@
 <?php $subPage="Norske folkeeventyr"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("header.php");?>
 
-  <ul class="forsideliste">
-    <?php // include('/home/helmers/folkeventyr.com/meny.php'); ?>
-  </ul>
+  <div class="forsideliste">
+    <?php  include('meny.php'); ?>
+  </div>
 
   <br><br>
   
@@ -15,4 +15,4 @@
   </p>
   <p>Illustrasjonene er tilpasninger av Theodor Kittelsens verk.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("footer.php");?>

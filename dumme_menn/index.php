@@ -1,5 +1,5 @@
 <?php $subPage="Dumme menn og troll til kjerringer"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang to kjerringer som trettet, så som kjerringer gjør iblant og da de ikke hadde annet å trette om, så tok de på å kjekle om mennene sine, om hvem som var den dummeste av dem. Dess lenger de trettet, dess argere ble de; til sist var de nære på å komme i luggen på hverandre, for en vet det, at <cite>ufred er lettere å yppe enn å vende, og det er vondt når vettet vanter</cite>. Den ene sa, det fans ikke den ting hun ikke skulle få mannen sin til å tro, når hun sa det var så, for han var så lettroen som trollene; og den andre mente på det, at om det var aldri så galt, så skulle hun få annen sin til å gjøre det, når hun sa det skulle være så; for han var slik at han hverken kunne finne nål eller nøste.</p>
   <p><cite>Ja, la oss prøve hvem av oss som kan få narret dem best, så får vi se hvem som er den dummeste,</cite> sa de da, og det ble de forlikte om.</p>
@@ -18,4 +18,4 @@
   <p>Da han kom opp i gravølsgården, hadde de alt drukket både stivt og sterkt der; sorgen ble ikke større da de fikk se han med de nye kirkeklærne, skal jeg tro. Men da det bar avsted til kirkegården, og den døde kikket ut gjennom pustehullet, slo han opp hele latterdøra: <cite>Nei, nå må jeg storle,</cite> sa han; <cite>går ikke han Ola Sør-i-garden splittnaken i gravølet mitt!</cite></p>
   <p>Da følget hørte det, var de ikke sene om å få lokket av kisten, og han med de nye kirkeklærne, han spurte hvordan det gikk til at han lå i kisten og pratet og lo, han som de holdt gravøl over; det var da likere om han gråt. <cite>Gråt graver ingen opp av grava,</cite> sa den andre. Men hvordan de snakket da, så kom det for dagen at det var kjerringene som hadde stelt det til. Så gikk mennene hjem og gjorde det klokeste de noen tid hadde gjort, og er det noen som vil vite hva det var, så får han spørre bjørkefuten.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

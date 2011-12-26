@@ -1,5 +1,5 @@
 <?php $subPage="Hårslå, som aldri ville hjem gå"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en kjerring som hadde en gutt og en geit. Gutten hette Espen, og geita kalte de Hårslå. Men det var ikke riktig venner og vel forlikte de to; for geita var ugrei og vrang, så som geiter er, og aldri ville hun hjem gå til rette kveldsvordstid.</p>
   <p>Så var det en dag Espen var ute og skulle ha henne hjem, og da han hadde gått en stund, så han Hårslå høyt, høyt oppe i en berghammer.</p>
@@ -67,4 +67,4 @@
   <p>Så bet kjetta musa, og musa skar repet og repet hengte smeden, og smeden smidde øksa, og øksa hugg klaven, og klaven strypte oksen, og oksen drakk vannet, og vannet slokket varmen, og varmen brente furua, og furua felte finnen, og finnen skjøt bjørnen, og bjørnen slo gråbeinen og gråbeinen rev reven, og reven bet Hårslå - og Hårslå på spranget: fløy hjem under låvevegg og brøt av seg både lår og legg.</p>
   <p><cite>Mæ-æ-æ!</cite> sa geita ... Der lå hun, og er hun ikke dau, så hinker hun på tre ben. Men Espen, han sa hun kunne ha det så godt, for det hun ikke ville hjem gå til rette kveldvordstid.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

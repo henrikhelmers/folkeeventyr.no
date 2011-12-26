@@ -1,5 +1,5 @@
 <?php $subPage="Mumle Gåsegg"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang fem kjerringer som gikk på en åker og skar; alle var de barnløse, og alle ønsket de at de hadde seg et barn. Rett som det var, fikk de se et urimelig stort gås-egg, mest så stort som et mannshode.</p>
   <p><cite>Jeg så det først,</cite> sa den ene.</p>
@@ -89,4 +89,4 @@
   <p><cite>Nei, helles takk - tar hun ikke meg, tar ikke jeg henne,</cite> sa Gamle-Erik; <cite>en klemme har du fått meg i, du skal ikke få meg i en til,</cite> sa han, og dermed fløy han like hjem til gamlemor si, og siden har han hverken vært hørt eller spurt der.</p>
   <p>Men Mumle Gåsegg fór hjem til kongsgården og ville ha lønnen kongen hadde lovt ham, og da kongen vred seg for å gi ham den, og ville gå fra det han hadde lovt, sa Mumle at det var best han laget seg en dyktig nisteskreppe, så ville han ta lønn sjøl. Ja, det gjorde kongen, og da den var i stand, tok Mumle kongen ut på tråkka og ga ham en ordentlig trykk så han fór til værs. Nisteskreppen kastet han etter ham, så han ikke skulle være matløs, og er han ikke kommet ned igjen, så svever han mellom himmel og jord med matskreppen den dag i dag.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Pannekaken"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("./header.php");?>
       
   <p>Det var engang en kone som hadde syv sultne unger, og dem stekte hun pannekaker til. Det var råmelks-kake, den lå i pannen og este seg så tykk og god, og ungene sto omkring, og gamlefar satt og så på.</p>
   <p><cite>Å, la meg få litt pannekake, mor mi, jeg er så sulten,</cite> sa den ene ungen.</p>
@@ -46,4 +46,4 @@
   <p>Pannekaken gjorde så.</p>
   <p><cite>Nøff-koff!</cite> sa grisen og tok pannekaken i én jafs, og da pannekaken ikke kom lenger, er ikke regla lenger heller.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

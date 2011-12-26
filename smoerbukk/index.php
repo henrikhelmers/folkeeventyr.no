@@ -1,5 +1,5 @@
 <?php $subPage="Smørbukk"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en kjerring som satt og bakte. Hun hadde en liten gutt, han var så tykk og fet og ville så gjerne ha god mat, og derfor kalte hun ham Smørbukk; og så hadde hun en hund de kalte Gulltann. Rett som det var, satte hunden i å gjø.</p>
   <p><cite>Spring ut, du Smørbukken min,</cite> sa kjerringa, <cite>og se etter hvem det er Gulltann gjør på.</cite></p>
@@ -48,4 +48,4 @@
   <p><cite>Smaker godt, dattersodd!<cite> sa Smørbukk på peispipen.</p>
   <p>Så tok de til å undres på hvem det var som snakket, og ville ut og se etter. Men da de kom i døren, kastet Smørbukk tyriroten og steinen i hodet på dem og slo dem i hjel. Så tok han alt det gull og sølv som i huset var, og da ble han vel rik, kan hende; og så reiste han hjem til mor sin.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Tommeliten"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
      
   <p>Det var engang en kone som hadde en eneste sønn, og han var ikke
   lenger enn en tommelfinger; derfor kalte de ham også Tommeliten.</p>
@@ -47,4 +47,4 @@
   i smøret, og så kom hun nær Tommeliten, så han dumpet uti og
   druknet i smørøyet.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

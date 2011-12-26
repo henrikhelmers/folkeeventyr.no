@@ -1,5 +1,5 @@
 <?php $subPage="Kjerringa mot strømmen"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en mann som hadde en kjerring, og hun var så tverr og vrang at det var ikke godt å være i lag med henne; mannen, han hadde nå slett ingen utkomme med henne; det han ville, ville hun støtt tvert imot. Så var det en søndag utpå sommeren at mannen og konen gikk ut og skulle se hvordan åkeren sto.</p>
   <p>Da de kom til en åker på den andre siden av elven, sa mannen: <cite>Ja, nå er den skjær; imorgen får vi til å skjære.</cite></p>
@@ -20,4 +20,4 @@
   <p><cite>Nei,</cite> sa mannen, <cite>det kan nok ikke nytte dette. Denne kjerringa var nå ei kjerring for seg sjøl hun,</cite> sa han. <cite>Mens hun levde, var hun så rent på tverke, og hun kan vel ikke være annerledes nå heller; vi får til å lete oppetter og friste ovenfor fossen; kanskje hun har fløtet seg oppetter.</cite></p>
   <p>Å ja, de gikk oppetter og lette og soknet ovenfor fossen. Der lå kjerringa, det var riktig nok. Det var kjerringa mot strømmen det.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

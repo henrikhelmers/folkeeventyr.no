@@ -1,5 +1,5 @@
 <?php $subPage="Reven som gjeter"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?> 
+<?php include("../header.php");?> 
 
   <p>Det var engang en kone som skulle ut og leie gjeter. Så møtte hun en bjørn.</p>
   <p><cite>Hvor skal du hen?</cite> sa bjørnen.</p>
@@ -27,4 +27,4 @@
   <p><cite>Skallen er i åa og kroppen i holtet,</cite> sa reven.</p>
   <p>Hun sto nettopp og kjernet; men hun syntes da hun likevel måtte se etter, og mens hun var borte, smatt reven ned i kjernen og åt opp fløten. Da så konen kom hjem igjen og fikk se det, ble hun så sint at hun tok det vesle fløtegrannet som var igjen, og slo det etter reven, så han fikk en skvett på enden av halen. Derav kommet det at reven har hvit haletipp.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

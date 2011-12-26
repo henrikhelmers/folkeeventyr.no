@@ -1,5 +1,5 @@
 <?php $subPage="De skulle ha åker i sameie"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
             
   <p>Det var engang bjørnen og reven skulle ha åker i sameie.</p>
   <p>De hadde en liten bråte oppi skogen, og det første året sådde de rug.
@@ -18,4 +18,4 @@
   Da høsten kom, tok reven nepene, og bjørnen fikk kålen. Men da
   ble bamsen så harm at han skilte lag med Mikkel med det samme.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Haren som hadde vært gift"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en hare som var ute og gikk i det grønne. <cite>Å, hurra, hei og hopp!</cite> skrek han, hoppet og sprang, og rett som det var, gjorde han et rundkast bortetter og sto på to-ben i groen.</p>
   <p>Så kom det en rev luskende.</p>
@@ -13,4 +13,4 @@
   <p><cite>Det var da riktig ille,</cite> sa reven.</p>
   <p><cite>Å, det var ikke så ille enda,</cite> sa haren, <cite>for hun brant opp kjerringa med.</cite></p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

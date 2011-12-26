@@ -1,5 +1,5 @@
 <?php $subPage="Presten og klokkeren"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en prest som var slik en børste at han skrek langt unna, når han så noen kom kjørende i møte med seg i alfarveien: "Av veien av veien, her kommer selve presten!"</p>
   <p>En gang han fór slik og bar seg, møtte han kongen. <cite>Av veien, av veien!</cite> skrek han på lang vei. Men kongen kjørte som han kjørte, og reiste fram, han, så den gangen måtte presten vike hesten sin; og da kongen kom jevnsides med ham, sa han: <cite>I morgen skal du møte på kongsgården, og kan du ikke løse tre spørsmål jeg vil gi deg, skal du miste både kappe og krave for ditt hovmods skyld.</cite></p>
@@ -19,4 +19,4 @@
   <p><cite>Å, du tenker vel det er presten som står for deg, men skam få meg, tenker du ikke feil, for det er klokkeren,</cite> sa han.</p>
   <p><cite>Nå, så reis - hjem med deg, og vær du prest og la ham bli klokker,</cite> sa kongen, og så ble det.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

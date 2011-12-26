@@ -1,5 +1,5 @@
 <?php $subPage="Østenfor sol og vestenfor måne"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en fattig husmann, som hadde stua full av barn og ikke stort å gi dem, hverken av mat eller klær; vakre var de alle, men den vakreste var den yngste datteren, som var så vakker at det ikke var måte på det.</p>
   <p>Så var det en torsdagskveld sent om høsten; det var stygt vær ute og fælt mørkt, og regne og blåse gjorde det så det knaket i veggene; de satt omkring peisen og hadde noe å stelle med alle sammen. Rett som det var, så banket det tre ganger på ruten. Mannen gikk ut og skulle se hva som var på ferde, og da han kom ut, sto der en stor, stor kvitbjørn der.</p>
@@ -81,4 +81,4 @@
   <p><cite>Ja, deg vil jeg ha,</cite> sa prinsen.</p>
   <p>Så ble den gamle trollkjerringa så sint at hun sprakk, og prinsessen med den lange nesen og småtrollene sprakk nok også, for jeg har ikke hørt noe til dem siden. Prinsen og bruden hans, de løste da ut det kristenfolket som var inntatt der, og så tok de med seg så mye gull og sølv som de kunne føre, og flyttet langt bort fra slottet som lå østenfor sol og vestenfor måne.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

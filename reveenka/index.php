@@ -1,5 +1,5 @@
 <?php $subPage="Reve-enka"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en rev og en revefrue, som bodde langt inne i skogen i revehuset. De var venner og vel forlikt, og levde godt i hop, som parfolk kan gjøre. Men så var det en dag reven hadde vært i hønsehuset til bonden, og der åt han rubb og stubb, og det var for mye for ham. Så ble han syk og døde; og alt det revemor sørget og gråt, så hjalp det ikke, han var død og ble død.</p>
   <p>Men da han var kommet godt i jorden, og gravølet vel var over, så tok det på å komme friere til enka. Om lørdagskvelden banket det tre slag i døren til revehuset. <cite>Å gå ut, du Korse, og se hva det er,</cite> sa reve-enka; hun hadde ei kjette til tjenestejente, og hun hette Korse. Da jenta kom ut, så sto det en bjørn på tråkka.</p>
@@ -56,4 +56,4 @@
   <p><cite>Send meg hit mine sokker små, jeg vil gjerne med ham gå; send meg hit mine sko å knappe, jeg vil gjerne med ham lakke.</cite></p>
   <p>Ham ville hun ha, og så ble det bedt lag og bryllup hos reve-enka med det samme. Og dersom han ikke har vært i hønsegården, han også, så lever de i revehuset den dag i dag.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

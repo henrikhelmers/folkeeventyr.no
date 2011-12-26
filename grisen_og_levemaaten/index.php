@@ -1,5 +1,5 @@
 <?php $subPage="Grisen og levemåten hans"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang grisen var lei av levemåten sin, og så fikk han for seg at han skulle til tings og få dom for en annen levemåte - han fikk friste lykken han som andre, enten det ble til det tynne eller det tykke.</p>
   <p><cite>Hva er det du har å klage over?</cite> spurte skriveren.</p>
@@ -11,4 +11,4 @@
   <p>Da han så kom hjem, spurte de hvordan det hadde gått på tinget; <cite>fikk du dom for en likere levemåte?</cite> sa de.</p>
   <p>"Ja-vel, ja-vel," sa grisen; "skuler og rask, og ligge i boss! Skuler og rask, og ligge i boss!"</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

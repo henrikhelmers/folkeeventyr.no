@@ -1,5 +1,5 @@
 <?php $subPage="De vedder om flesk og humlebol"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Om morgenen den andre dagen kom bjørnen gående over myra med en gjøgris: Mikkel satt høyt oppe på en stein ved myrbredden.</p>
   <p><cite>God dag, bestefar,</cite> sa reven; <cite>hva er det for godt du har der?</cite> sa han.</p>
@@ -23,4 +23,4 @@
   <p><cite>Her på dette humlebolet,</cite> sa Mikkel, <cite>holder jeg et løvblad, og under det løvbladet er det et hull som du kan suge igjennom,</cite> sa han, og i det samme holdt han humlebolet opp under nesen på bjørnen, tok vekk løvbladet, hoppet opp på steinen og satte seg til å glise og le; for det var hverken humlebol eller honning, det var et vepsereir så stort som et mannehode, fullt med veps, og vepsene yrte ut og stakk bjørnen i øynene og ørene og i munnen og på snuten. Og han fikk så mye å gjøre med å kare dem av seg at han ikke hadde stunder til å tenke på Mikkel.</p>
   <p>Fra den dagen er det at bjørnen er så redd vepsen.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

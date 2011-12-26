@@ -1,5 +1,5 @@
 <?php $subPage="Mikkel vil smake hestekjøtt"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Så var det en dag som bjørnen lå og åt på en hest han hadde slått. Da var Mikkel ute igjen, kom luskende og siklet på en godbit av hestekjøttet.</p>
   <p>Han gjorde kriker og kroker, til han kom bakenfor bjørnen, så tok han til sprangs på den andre siden av hesteskrovet, og nappet en jafs med det samme han rente forbi. Bamsen var ikke sen heller, han slo etter Mikkel, så han fikk tippen av den røde halen i labben sin; siden den tid har reven hvit haletipp.</p>
@@ -13,4 +13,4 @@
   <p>Og haren satte seg opp på to-ben og lo så godt at kjeften sprakk like opp til ørene, for det Mikkel fór så gildt i skyss.</p>
   <p>Men siden den skyssferden har ikke reven tenkt på å fange hest. Den gangen var det bjørnen som var ful; ellers sier de han er godtruen som trollene.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

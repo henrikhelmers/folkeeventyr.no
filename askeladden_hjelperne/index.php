@@ -1,5 +1,5 @@
 <?php $subPage="Askeladden og de gode hjelperne"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var en gang en konge, og den kongen hadde hørt tale om et skip som gikk like fort til lands som til vanns; så ville han også ha slikt et, og til den som kunne bygge det, lovte han ut kongsdatteren og halve kongeriket, og det lyste han opp på kirkebakken hele landet over. Det var mange som prøvde, må vite, for halve riket kunne være godt å ha, mente de vel, og kongsdatteren kunne være bra å ha attpå; men ille gikk det med de fleste.</p>
   <p>Så var det tre brødre borte i en skogbygd; den eldste hette Per, den andre hette Pål og den yngste Espen Askeladd, av det han støtt satt og grov og raket i asken. Men den søndagen da det ble lyst opp om skipet som kongen ville ha, var det som av en hendelse at han var ved kirken han også. Da han kom hjem og fortalte det, ba Per, som var den eldste, mor si om niste; for nå ville han i veien og friste om han kunne bygge skipet og vinne kongsdatteren og halve riket.</p>
@@ -87,4 +87,4 @@
   <p><cite>Ja, ta henne og ha henne og ta riket attpå,</cite> sa kongen. Da torde han ikke si nei lenger.</p>
   <p>Så holdt de bryllup og turte og dominerte og skjøt trollkjerringsmell. Imens fór de og grafset etter forladninger, så tok de meg til én, og ga meg graut på en flaske og mjølk i en korg, og så skjøt de meg like hit, for at jeg skulle fortelle hvordan det gikk til.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

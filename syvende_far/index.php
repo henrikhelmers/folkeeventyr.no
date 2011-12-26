@@ -1,5 +1,5 @@
 <?php $subPage="Den syvende far i huset"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
      
   <p>Det var engang en mann som var ute å ferdes. Så kom han langt om lenge til en stor og vakker gård; det var en herregård så gild at den gjerne kunne ha vært et lite slott. <cite>Her skal det bli godt å få hvile ut,</cite> sa han ved seg selv, da han kom innenfor grinda. Tett ved sto en gammel mann med grått hår og skjegg og hugg ved. <cite>God kveld, far,</cite> sa ferdesmannen; <cite>kan jeg få lånt hus i natt?</cite></p>
   <p><cite>Jeg er ikke far i huset,</cite> sa gamlingen; <cite>gå inn i kjøkkenet og snakk til far min!</cite></p>
@@ -23,4 +23,4 @@
   <p>Det pep oppe i hornet som en liten talgtitt, og det var ikke mer enn så han kunne skjønne at det skulle være det samme som: <cite>Ja, barnet mitt!</cite></p>
   <p>Og nå kom det inn et bord som var dekket med de kosteligste retter og med øl og brennevin, og da han hadde spist og drukket, kom det inn en god seng med reinkalvs-feller, og ferdesmannen var nokså glad for det han langt om lenge hadde funnet den rette far i huset.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

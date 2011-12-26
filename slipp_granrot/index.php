@@ -1,5 +1,5 @@
 <?php $subPage="Slipp granrot og ta i revefot"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en bjørn som satt i en solbakke og sov. I det samme kom det en rev luskende forbi og fikk se den.</p>
   <p><cite>Sitter du der og later deg, bestefar,</cite> sa reven. <cite>Nå skal jeg spille deg et puss,</cite> tenkte Mikkel med seg selv. Så fant hantre skogmus og la på en stubbe tett under nesen på bjørnen.</p>
@@ -10,4 +10,4 @@
   <p><cite>Lurte jeg deg ikke den gangen også, bestefar!</cite></p>
   <p><cite>Gjømt er ikke glømt,</cite> sa bjørnen, og var vill.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Askeladden som kappåt med trollet"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var engang en bonde som hadde tre sønner; han var i små kår og gammel og skrøpelig, og sønnene ville ikke ta seg noe til. Til gården hørte en stor, god skog, og den ville faren at guttene skulle hugge i, og se å få betalt unna noe på gjelden. </p>
   <p>Langt om lenge fikk han dem også på det travet, og den eldste skulle ut og hugge først. Da han var kommet bort i skogen og hadde tatt til å hugge på en skjegget gran, kom det et stort, digert troll til ham. <cite>Dersom du hugger i min skog, skal jeg drepe deg!</cite> sa trollet. Da gutten hørte det, kastet han øksen og la hjem igjen det beste han kunne. Han kom rent andpusten hjem og fortalte det som hadde hendt ham; men faren sa han var et harehjerte; trollene hadde aldri skremt ham fra å hugge da han var ung, mente han. </p>
@@ -25,4 +25,4 @@
   <p><cite>Å, ikke noe å tale om,</cite> svarte gutten.</p>
   <p>Så gjorde trollet som gutten sa, og så kan en vel vite han satte livet til. Men gutten tok alt det sølv og gull som i berget fans, og gikk hjem med. Med det kunne han alltid få betalt unna noe på gjelden.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

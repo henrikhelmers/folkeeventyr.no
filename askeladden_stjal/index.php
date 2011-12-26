@@ -1,5 +1,5 @@
 <?php $subPage="Askeladden som stjal sølvendene til trollet"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var en gang en fattigmann som hadde tre sønner. Da han døde, skulle de to eldste sønnene dra ut i verden og friste lykken; men den yngste ville de slett ikke ha med seg. <cite>Du da!</cite> sa de, <cite>du duger ikke til annet enn å sitte og grave i oska du.</cite></p>
   <p><cite>Så får jeg gå alene, jeg,</cite> sa Askeladden.</p>
@@ -60,4 +60,4 @@
   <p><cite>Nei, det var datter di du åt,</cite> svarte gutten.</p>
   <p>Da trollet hørte det, ble han så harm at han sprakk; og så rodde Askeladden tilbake og tok med seg en hel haug gull og sølv, så mye som trauget kunne bære. Da han kom til kongsgården med gullharpen, fikk han kongsdatteren og halve riket, slik som kongen hadde lovt ham. Men brødrene sine gjorde han vel imot, for han trodde de bare hadde villet hans beste med det de hadde sagt.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

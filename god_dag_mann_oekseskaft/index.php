@@ -1,5 +1,5 @@
 <?php $subPage="God dag, mann! - Økseskaft"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Det var en gang en ferjemann som var så tunghørt at han hverken kunne høre eller samle det noen sa til ham. Han hadde en kjerring og to sønner og en datter, og de brydde seg ikke om mannen, men levde lystig og vel, så lenge det var noe å leve av, og siden tok de på borg hos gjestgiveren og holdt bedt lag og kastut hver dag.</p>
   <p>Da ingen ville borge dem lenger, skulle lensmannen komme og pante for det de hadde borget og ødt bort; så reiste kjerringa og barna til skyldfolkene hennes og lot den tunghørte mannen bli igjen alene og ta imot lensmannen og lensmannsdrengen.</p>
@@ -27,4 +27,4 @@
   <p><cite>Å reis du til -, din tull du er!</cite> sa lensmannen.</p>
   <p><cite>Ja, det er ikke langt unna; når du kommer opp bakken, så er du der straks,</cite> sa mannen.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Reven snyter bjørnen for julekosten"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
 
   <p>Bjørnen og reven hadde en gang kjøpt seg en smørholk i hop; den skulle de ha til jul, og derfor gjemte de den under en tykk granbuske. Så gikk de et stykke bort og la seg i en solbakke til å sove. Da de hadde ligget en stund, reiste reven seg og ropte: <cite>Ja!</cite>...satte avsted, og like bort til smørholken, som han åt en god tredjepart av. Men da han kom igjen, og bjørnen spurte hvor han hadde vært, siden han var så feit om flabben, sa han: <cite>Tror du ikke jeg ble bedt i barsel da?</cite></p>
   <p><cite>Ja så. Hva hette barnet?</cite> spurte bjørnen.</p>
@@ -12,4 +12,4 @@
   <p><cite>Ja, ja,</cite> sa Mikkel, <cite>vi skal snart få vite hvem av oss har stjålet smøret. Nå skal vi legge oss borti solbakken: den som da er fetest bak når vi våkner, han har stjålet det.</cite></p>
   <p>Ja, den prøven ville bjørnen gjerne gå inn på; han visste med seg selv at han ikke hadde smakt smøret engang, og la seg trygt til å sove i solen. Så lusket Mikkel bort til holken etter et smørgrann som satt igjen i en sprekk, og tilbake til bjørnen og smurte ham bak med det; så la han seg til å sove, som ingenting hadde hendt. Da nå begge våknet, så hadde solen smeltet smøret, og så ble bjørnen den som hadde ett smøret, likevel han.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

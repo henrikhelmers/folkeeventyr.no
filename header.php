@@ -13,19 +13,33 @@
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
   <script defer src="http://code.jquery.com/jquery.min.js"></script>
+  <script defer type="text/javascript">
+  
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-XXXXXXX-X']);
+    _gaq.push(['_trackPageview']);
+  
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  
+  </script>
 </head>
 
 <body>
-  <?php include("/home/helmers/folkeventyr.com/analytics.php"); ?>
   
   <div class="header">
     <div class="logo">
-      <img src="/style/logo.png" alt="Logo for www.folkeventyr.com">
+      <a href="/">
+        <img src="/style/logo.png" alt="Logo for www.folkeventyr.com">
+      </a>
       <div class="eventyrliste_toggle" onclick="$('#el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
     </div>
   
     <div id="eventyrliste">
-    <?php include('/home/helmers/folkeventyr.com/meny.php'); ?>
+    <?php include('meny.php'); ?>
     </div>
   </div>
 

@@ -1,5 +1,5 @@
 <?php $subPage="Mannen som skulle stelle hjemme"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en mann som var så gretten og vill, og aldri syntes han at kjerringa gjorde nok i huset. Så kom han hjem en kveld i slåttonna og gren og bante så det lyste om ham.</p>
   <p><cite>Kjære vene, vær ikke så vond, far,</cite> sa kjerringa; <cite>i morgen skal vi bytte arbeid; jeg skal gå med slåttekarene, så kan du stelle hjemme.</cite></p>
@@ -51,4 +51,4 @@
   mannen ned igjennom peispipa, og da kjerringa kom inn, sto han
   på hodet i grautgryten.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

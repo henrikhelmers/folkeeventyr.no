@@ -1,5 +1,5 @@
 <?php $subPage="Tyrihans som fikk kongsdatteren til å le"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en konge som hadde en datter, og hun var så vakker at hun var navngjeten både vidt og bredt; men hun var så alvorlig av seg at hun aldri kunne le, og så var hun så stor på det at hun sa nei til alle som kom og fridde til henne, og ikke ville hun ha noen, om de var aldri så gilde, enten det var prinser eller herremenn. Kongen var lei av dette for lenge siden, og syntes at hun kunne gifte seg, hun som de andre, hun hadde ikke noe å vente etter, hun var gammel nok, og rikere ble hun ikke heller, for halve riket skulle hun ha, det var morsarven hennes.</p>
   <p>Så lot han lyse opp på kirkebakken både fort og snart, at den som kunne få datteren hans til å le, han skulle ha henne og det halve kongerike. Men var det noen som prøvde seg og ikke kunne få henne til, skulle de skjære tre røde remmer av ryggen hans og strø salt i, og det er sikkert at det ble mange såre rygger i det kongeriket. Det kom friere farende både fra syd og fra nord og fra øst og fra vest, og trodde det var ingen sak å få en kongsdatter til å le. Og rare karer var det også som kom. Men alle de apefanter det var, og alle de apefynter de gjorde, så var kongsdatteren like stø og alvorlig, hun.</p>
@@ -33,4 +33,4 @@
   <p>Men da kokka hørte det, ble hun sint. <cite>Hva er det du sier!</cite> skrek hun, og drev til smeden med grautsleiva.</p>
   <p><cite>Vil du være med så heng på!</cite> sa Tyrihans; så satt hun fast, hun også, og alt hun skjente, og alt hun slet og rev, og så vill hun var, så måtte hun hinke med. Men da de kom utenfor vinduet til kongsdatteren, sto hun og ventet på dem, og da hun så de hadde fått med kokka, både med grautsleiv og tvare, slo hun opp hele latterdøren og lo så kongen måtte støe henne. Så fikk Tyrihans prinsessen og halve kongeriket, og bryllup holdt de så det både hørtes og spurtes.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>

@@ -1,5 +1,5 @@
 <?php $subPage="Soria Moria slott"; ?>
-<?php include("/home/helmers/folkeventyr.com/header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang et par folk som hadde en sønn, og han hette Halvor. Like fra han var smågutt, ville han aldri ta seg noe til, men satt bare og raket i asken. Foreldrene satte ham bort i mange slags lære; men Halvor stanset ikke noensteds, for når han hadde vært borte i noen dager, rømte han av læren, løp hjem og satte seg i grua til å grave i asken igjen. Men så kom en gang en skipper og spurte Halvor om han ikke hadde lyst til å bli med ham og fare til sjøs og se fremmede land. Jo, det hadde Halvor lyst til, da var han ikke lenge uferdig.</p>
   <p>Hvor de seilte, har jeg ikke hørt; men langt om lenge kom det en sterk storm, og da den var over og det ble stilt igjen, visste de ikke hvor de var; de hadde drevet opp mot en fremmed kyst, som ingen av dem var kjent på.</p>
@@ -83,4 +83,4 @@
   <p>Det kunne det ikke være mer enn én mening om, mente alle, og da Halvor hørte det, var han ikke lenge om å få fantefillene av seg og pynte seg til brudgom.</p>
   <p><cite>Ja, der er den rette!</cite> ropte den yngste prinsessen da hun fikk se ham, og så skjøt hun den andre for glugg og holdt bryllup med Halvor.</p>
 
-<?php include("/home/helmers/folkeventyr.com/footer.php");?>
+<?php include("../footer.php");?>
