@@ -1,5 +1,5 @@
 <?php $subPage="Pannekaken"; ?>
-<?php include("./header.php");?>
+<?php include("../header.php");?>
       
   <p>Det var engang en kone som hadde syv sultne unger, og dem stekte hun pannekaker til. Det var råmelks-kake, den lå i pannen og este seg så tykk og god, og ungene sto omkring, og gamlefar satt og så på.</p>
   <p><cite>Å, la meg få litt pannekake, mor mi, jeg er så sulten,</cite> sa den ene ungen.</p>
