@@ -6,30 +6,41 @@ body {
   -webkit-text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
   padding: 10px;
+  overflow-y: scroll;
 }
 
-.eventyr, .logo, #eventyrliste {
-  width: 680px;
+.eventyr, .logo {
+  max-width: 680px;
+  width: 100%;
   margin: 0 auto;
 }
 
 .header {
   background: transparent url(/style/bg_header.png) 50% 0 repeat-x;
-  margin: -10px;
+  margin: -10px -10px 0 -10px;
+  z-index: 10;
 }
 
 .logo {
-  padding: 40px 0 20px 0;
   position: relative;
+  height: 75px;
+  padding-top: 40px;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+}
+
+.logo img {
+  width: 95%;
+  max-width: 529px;
 }
 
 .eventyrliste_toggle {
+  position: absolute;
   height: 32px;
   width: 110px;
   background: url(liste_toggle.png) 0 0 no-repeat;
-  bottom: 13px;
+  bottom: 0;
   right: 19px;
-  position: absolute;
   cursor: pointer;
 }
 
@@ -66,64 +77,49 @@ body {
   box-shadow: 0 0 8px rgba(128,73,26,0.3), 0 0 10px rgba(128,73,26,0.3) inset;
 }
 
-.eventyr_header {
-  text-align: center;
+p, h1 {
+  padding: 0 3%;
+}
+
+.eventyr_header h1 {
+  padding-top: 0.5em;
 }
 
 .eventyr_header img {
   max-width: 100%;
 }
 
-p, h1 {
-  padding: 0 40px;
-}
-
-.header #el_liste {
-  position: absolute;
+#eventyrliste .el_liste {
   height: 0;
+  margin: 0 -10px;
   overflow: hidden;
-  -webkit-transition: opacity 0.5s;
-  xbackground: url(/style/bg_liste.png) 0 0 no-repeat;
-  border-radius: 8px;
-  background: rgba(0,0,0,0.85);
-  padding: 30px 0 0 20px;
-  margin: -10px 0 0 15px;
-  width: 630px;
-  opacity: 0;
+  background: rgba(0,0,0,0.33);
 }
 
-.header #el_liste.aktiv {
-  height: 630px;
-  xmargin-top: 0;
-  opacity: 1;
-
+#eventyrliste .el_liste.aktiv {
+  height: auto;
+  padding: 10px;
 }
 
-.header #el_liste li {
+#eventyrliste .el_liste li {
   display: inline-block;
-  width: 295px;
+  box-sizing: border-box;
+  width: 33%;
   padding: 0 0 0 10px;
   margin: 0;
   border-radius: 3px;
 }
 
-.header #el_liste li a {
+#eventyrliste .el_liste li a {
   padding: 4px;
-  border-radius: 4px;
   margin: 0;
   list-style: none;
   color:  #fff;
-  text-decoration: none;
   text-shadow: 0 1px 1px #000, 0 1px 1px #000;
   display: block;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-.header #el_liste li:hover {
-  background-color: #666;
-  background-color: rgba(255,255,255,0.15);
 }
 
 h1 {
@@ -143,11 +139,11 @@ cite:after {
   content: "»";
 }
 
-.forsideliste ul {
+#eventyrliste ul {
   padding: 0 40px;
 }
 
-.forsideliste li {
+#eventyrliste li {
   list-style: none;
   margin: 0;
   display: inline-block;
@@ -159,19 +155,20 @@ cite:after {
   text-overflow: ellipsis;
 }
 
-.forsideliste a {
+a {
   color: inherit;
   text-decoration: none;
 }
 
-.forsideliste a:hover {
+a:hover {
   text-decoration: underline;
 }
 
-@media all and (max-width:480px) {
-
-  .eventyr, .logo, #eventyrliste {
-    width: 100%;
-  }
-  
+.finish {
+  color: #331900;
+  color: rgba(51,25,0,0.75);
+  padding-bottom: 40px;
+  margin-top: 50px;
+  text-align: center;
+  background: transparent url(end_deco.png) 50% 100% no-repeat;
 }

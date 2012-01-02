@@ -35,12 +35,12 @@
       <a href="/">
         <img src="/style/logo.png" alt="Logo for www.folkeventyr.com">
       </a>
-      <div class="eventyrliste_toggle" onclick="$('#el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
+      <div class="eventyrliste_toggle" onclick="$('.el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
     </div>
-  
-    <div id="eventyrliste">
+  </div>
+
+  <div id="eventyrliste">
     <?php include('meny.php'); ?>
-    </div>
   </div>
 
   <div class="eventyr">

@@ -1,4 +1,4 @@
-    <ul id="el_liste">
+    <ul class="el_liste">
 
       <li<?php if ($subPage=="Askeladden som kappåt med trollet") echo " class=\"aktiv\""; ?>>
         <a href="/askeladden_kappaat">Askeladden som kappåt med trollet</a>
