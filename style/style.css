@@ -32,6 +32,8 @@ body {
 .logo img {
   width: 95%;
   max-width: 529px;
+  max-height: 100%;
+  border: none;
 }
 
 .eventyrliste_toggle {
