@@ -63,7 +63,6 @@ body {
   background: #bca487 url(/style/bg_eventyr.png) 0 0 ;
   color: #000;
   padding: 10px;
-  overflow-x: hidden;
   box-shadow:0 0 10px 2px #000, 0 0 30px rgba(58,28,6,0.4) inset;
   margin-top: 20px;
   margin-bottom: 60px;
@@ -174,4 +173,18 @@ a:hover {
   margin-top: 50px;
   text-align: center;
   background: transparent url(end_deco.png) 50% 100% no-repeat;
+}
+
+.fb-like {
+  margin: 7px 10px 0 10px;
+  float: left;
+  padding: 8px 6px 8px 8px;
+  border-radius: 3px;
+  background-color: #fff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.5);
+}
+
+.forsideliste {
+  xclear: both;
+  margin-left: 80px;
 }

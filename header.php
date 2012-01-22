@@ -29,6 +29,15 @@
 </head>
 
 <body>
+
+  <div id="fb-root"></div>
+  <script>(function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "//connect.facebook.net/nb_NO/all.js#xfbml=1&appId=XXXXXXXXXXXXXXX";
+    fjs.parentNode.insertBefore(js, fjs);
+  }(document, 'script', 'facebook-jssdk'));</script>
   
   <div class="header">
     <div class="logo">
@@ -42,7 +51,7 @@
   <div id="eventyrliste">
     <?php include('meny.php'); ?>
   </div>
-
+  
   <div class="eventyr">
     <div class="eventyr_deco">
       <div class="eventyr_deco_two">
@@ -57,5 +66,7 @@
             <source src="">
           </audio> -->
         </div>
+
       
         <div class="tekst">
+          <div class="fb-like" data-layout="box_count" data-send="true"></div>
