@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   
 	<meta property="og:type" content="website">
-	<meta property="og:image" content="<?php echo $_SERVER['REQUEST_URL'] ?>/bilde.png">
+	<meta property="og:image" content="http://folkeventyr.com<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
