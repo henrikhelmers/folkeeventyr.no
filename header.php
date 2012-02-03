@@ -4,7 +4,10 @@
 
   <meta charset="utf-8">
   <meta name="author" content="Henrik Helmers, www.helmersworks.com">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="bilde.png">
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
@@ -42,7 +45,7 @@
   <div class="header">
     <div class="logo">
       <a href="/">
-        <img src="/style/logo.png" alt="Logo for www.folkeventyr.com">
+        <img src="/style/logo.png">
       </a>
       <div class="eventyrliste_toggle" onclick="$('.el_liste').toggleClass('aktiv');$(this).toggleClass('aktiv');"></div>
     </div>
