@@ -24,6 +24,10 @@
       <li<?php if ($subPage=="De skulle ha åker i sameie") echo " class=\"aktiv\""; ?>>
         <a href="/aaker_sameie">De skulle ha åker i sameie</a>
 
+    </ul>
+    <ul class="el_liste">
+
+
       <li<?php if ($subPage=="De vedder om flesk og humlebol") echo " class=\"aktiv\""; ?>>
         <a href="/vedder_om_flesk">De vedder om flesk og humlebol</a>
 
@@ -51,6 +55,9 @@
       <li<?php if ($subPage=="Reven som gjeter") echo " class=\"aktiv\""; ?>>
         <a href="/reven_gjeter">Reven som gjeter</a>
 
+    </ul>
+    <ul class="el_liste">
+
       <li<?php if ($subPage=="Reven snyter bjørnen for julekosten") echo " class=\"aktiv\""; ?>>
         <a href="/reven_snyter_bjoernen">Reven snyter bjørnen for julekosten</a>
 
@@ -77,6 +84,9 @@
 
       <li<?php if ($subPage=="Pannekaken") echo " class=\"aktiv\""; ?>>
         <a href="/pannekaken">Pannekaken</a>
+
+    </ul>
+    <ul class="el_liste">
 
       <li<?php if ($subPage=="Østenfor sol og vestenfor måne") echo " class=\"aktiv\""; ?>>
         <a href="/oestenfor_sol">Østenfor sol og vestenfor måne</a>

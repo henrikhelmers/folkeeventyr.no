@@ -38,7 +38,7 @@
   <p>Men de kunne ikke bie, de ga seg til å skyte på ham med én gang, så det både regnet og haglet med riflekuler.</p>
   <p><cite>Denne krekebæra meter jeg ikke,</cite> sa Mumle Gåsegg, og la til å ete enda mer; det bet hverken bly eller jern på ham, og matskreppen sto framfor ham og tok av for kulene, som en hel voll.</p>
   <p>Så tok de på å kaste bomber og skyte med kanoner. Han gren litt for hver trykk han fikk.</p>
-  <p><cite><cite>Å det nauer ikke,</cite> sa han. Men så fikk han en bombe i vrangstrupen.</p>
+  <p><cite>Å det nauer ikke,</cite> sa han. Men så fikk han en bombe i vrangstrupen.</p>
   <p><cite>Tvi!</cite> sa han og spyttet den ut igjen, og så kom det en lenkekule og gjorde vei i smør-esken, og en annen tok matbeten bort mellom fingrene på ham.</p>
   <p>Da ble han arg, reiste seg, tok storklubben og slo i bakken, og spurte om de ville ta maten av munnen på ham med blåbæra som de blåste ut av de grove pusterørene. Han slo noen slag til, så det ramlet i berg og åser, og fienden spratt til værs som agner, og så var det ute med den krigen.</p>
   <p>Da han kom hjem igjen og ville ha mer arbeid, ble kongen rent ille ved, for nå tenkte han han skulle ha vært kvitt ham. Han visste ingen annen råd enn å sende ham til helvete.</p>
