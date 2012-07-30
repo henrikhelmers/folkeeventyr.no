@@ -129,15 +129,14 @@ a {
 }
 
 .eventyr .separator {
-  width: 100%;
-  max-width: 240px;
+  width: 240px;
   height: auto;
   display: block;
   margin: 10px auto 0 auto;
 }
 
 .retina .eventyr .separator {
-  max-width: 120px;
+  width: 120px;
 }
 
 .eventyr .helmersworks {
