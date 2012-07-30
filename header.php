@@ -15,7 +15,7 @@
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
-  <!--[if gte IE 8]>
+  <!--[if lte IE 8]>
   <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>
   <script>
     // Adding support for .indexOf() to IE8 and below.
