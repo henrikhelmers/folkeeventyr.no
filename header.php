@@ -57,7 +57,7 @@
             <div id="related">
               <span></span>
             </div>
-            <div href="/" id="ribbon">
+            <div id="ribbon">
               <span>Flere eventyr</span>
             </div>
           </div>
