@@ -2,19 +2,12 @@
 <?php include("header.php");?>
 
 <?php
-/*
 $stories = json_decode(file_get_contents("stories.json"),true);
-
+echo '<div id="sitemap" style="visibility:hidden;font-size:0;line-height:0">';
 foreach($stories as $story) {
   echo '<a href="'. $story['path'] .'">'. $story['title'] .'</a>';
-  echo '<p>Tagger: ';
-  foreach($story['tags'] as $tag) {
-    echo '<span>'. $tag .' </span>';
-  }
-  echo '</p>';
 }
-
-*/
+echo '</div>';
 ?>
   <br>
   <img class="separator" src="/style/end_deco.png" width="1000" height="900" alt="Separator">
