@@ -15,6 +15,18 @@
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
   
+  <!--[if gte IE 8]>
+  <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>
+  <script>
+    // Adding support for .indexOf() to IE8 and below.
+    if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
+  </script>
+  <style>
+    /* Removing borders on images. */
+    img {border: 0}
+  </style>
+  <![endif]-->
+  
   <link rel="stylesheet" href="/style/style.css" />
   <link href='http://fonts.googleapis.com/css?family=Crimson+Text:400,700' rel='stylesheet'>
 
