@@ -1,6 +1,6 @@
 <?php
   $frontpage = false;
-  if($subPage == 'Norske folkeeventyr') $frontpage = true;
+  if($subPage == 'Alle eventyr - Forsiden') $frontpage = true;
 ?>
 <!doctype html>
 <html>
@@ -13,7 +13,7 @@
 	<meta property="og:type" content="website">
 	<meta property="og:image" content="http://folkeventyr.com<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
 
-  <title><?php if($subPage) {echo $subPage . " | ";} ?>folkeventyr.com</title>
+  <title><?php if($subPage) {echo $subPage . " | ";} ?>Norske folkeeventyr for barn og voksne</title>
   
   <!--[if lte IE 8]>
   <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>

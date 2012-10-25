@@ -1,4 +1,4 @@
-<?php $subPage="Norske folkeeventyr"; ?>
+<?php $subPage="Alle eventyr - Forsiden"; ?>
 <?php include("header.php");?>
 
 <?php
