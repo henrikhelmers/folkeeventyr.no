@@ -28,8 +28,7 @@ echo '</div>';
     <a href="http://www.helmersworks.com/about/">Henrik Helmers</a>.
   </p>
   <a class="helmersworks" href="http://www.helmersworks.com"> 
-    <img src="/style/helmersworks.png" alt="helmersworks.com">
-    <span>helmersworks.com</span>
+    Helmersworks
   </a>
 
 <?php include("footer.php");?>

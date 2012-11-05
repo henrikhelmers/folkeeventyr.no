@@ -10,10 +10,7 @@
         </div>
       </div>
     </div>
-    <script src="/js/prefixfree.min.js"></script>
-    <script src="http://code.jquery.com/jquery.min.js"></script>
-    <script src="/js/underscore-min.js"></script>
-    <script src="/js/backbone-min.js"></script>
-    <script src="/js/main.js"></script>
+    <script src="/js/scripts.js"></script>
+    <script src="/js/folkeeventyr.js"></script>
   </body>
 </html>

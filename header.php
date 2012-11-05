@@ -29,6 +29,8 @@
   
   <link rel="stylesheet" href="/style/style.css" />
   <link href='http://fonts.googleapis.com/css?family=Crimson+Text:400,700' rel='stylesheet'>
+  <script src="/js/prefixfree.min.js"></script>
+
 
   <script>
     var _gaq = _gaq || [];

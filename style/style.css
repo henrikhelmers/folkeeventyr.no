@@ -1,10 +1,8 @@
 body {
-  background: #3a342c url(/style/bg.png) 50% 0;
   margin: 0;
+  background: #3a342c url(/style/bg.gif) 50% 0;
   font: 18px/28px "Crimson text",Georgia, serif;
-  text-rendering: optimizeLegibility;
   text-size-adjust: 100%;
-  font-smoothing: subpixel-antialiased;
   user-select: none;
   padding: 85px 10px 10px 10px;
   overflow-y: scroll;
@@ -12,7 +10,7 @@ body {
   cursor: default;
 }
 
-body.retina, .retina #header, .retina .eventyr {
+html.retina, .retina #header, .retina .eventyr {
   background-size: 256px 256px; 
 }
 
@@ -28,7 +26,7 @@ body.retina, .retina #header, .retina .eventyr {
 }
 
 #header {
-  background: #5d3424 url(/style/bg_header.png) 50% 0 repeat-x;
+  background: #5d3424 url(/style/bg_header.gif) 50% 0 repeat-x;
   border-bottom: 1px solid #040202;
   position: fixed;
   height: 74px;
@@ -67,12 +65,10 @@ body.retina, .retina #header, .retina .eventyr {
 }
 
 .eventyr {
-  background: #e3c5a1 url(/style/bg_eventyr.png) 0 0 ;
-  box-shadow:  0 1px 5px 2px rgba(0,0,0,0.6), 0 0 0 0 #36251d,  0 -2px 6px rgba(128,73,26,1) inset, 0 3px 2px rgba(247,235,198,1) inset;
+  background: #e3c5a1 url(/style/bg_eventyr.gif) 0 0 ;
+  box-shadow:  0 0 6px 1px rgba(0,0,0,0.6), 0 0 4px 2px rgba(128,73,26,0.5) inset;
   border: 1px solid #22130d;
   margin-bottom: 60px;
-  border-radius: 3px;
-  text-shadow: 0 0 12px rgba(0,0,0,0.5)
 }
 
 .eventyr_deco {
@@ -82,8 +78,10 @@ body.retina, .retina #header, .retina .eventyr {
 }
 
 .eventyr_deco_two {
+  border-radius: 1px;
   padding: 30px 30px 30px 29px;
-  box-shadow: 0 0 8px 1px rgba(128,73,26,0.4), 0 0 30px 2px rgba(128,73,26,0.3) inset;
+  box-shadow: 0 0 6px rgba(128,73,26,0.5), 0 0 20px 10px rgba(128,73,26,0.2) inset;
+  text-shadow: 0 0 10px rgba(0,0,0,0.5);
 }
 
 .eventyr img {
@@ -142,27 +140,22 @@ a {
 
 .eventyr .helmersworks {
   display: block;
-  text-align: center;
   text-decoration: none;
-  margin: 100px 0 0 0;
-}
-
-.eventyr .helmersworks img {
-  width: 80px;
-  height: auto;
-  box-shadow: 0 1px 10px rgba(0,0,0,0.3); 
-}
-
-.eventyr .helmersworks span {
-  display: block;
+  margin: 100px auto 50px auto;
+  width: 100px;
+  padding-left: 40px;
+  background: url(helmersworks.png) 0 50% no-repeat;
   font-family: sans-serif;
   font-size: 0.8em;
-  text-shadow: 0 1px 10px rgba(0,0,0,0.6); 
+  line-height: 32px;
+  color: rgba(0,0,0,0.5);
+  text-shadow: none;
 }
+
 
 #overlay {
   position: absolute;
-  top: -6px;
+  top: -8px;
   right: 5px;
   width: 180px;
   text-shadow: 0 0 10px #000;
@@ -177,17 +170,18 @@ a {
   padding: 0 4px 4px 4px;
   line-height: 1.25em;
   text-align: center;
-  border: 1px solid #000;
+  border: 1px solid #300;
   border-top-width: 0;
   text-decoration: none;
   background: #c62211 url('/style/bg_ribbon.png') 0 0 repeat;
   border-radius: 0 0 5px 5px;
-  box-shadow:  0 1px 4px #000, 0 0 40px 5px rgba(0,0,0,0.3) inset, 0 0 3px 1px rgba(0,0,0,0.4) inset;
+  box-shadow:  0 0 3px rgba(0,0,0,0.8), 0 0 10px 5px rgba(0,0,0,0.2) inset, 0 0 3px 1px rgba(0,0,0,0.4) inset;
   transition: background-color 0.5s;
 }
 
 #ribbon:hover {
   background-color: #df2d19;
+  transition: background-color 0.1s;
 }
 
 #ribbon > span {
@@ -196,18 +190,18 @@ a {
   border: 1px dashed #300;
   border-top-width: 0;
   border-radius: 0 0 5px 5px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.3), 0 0 5px rgba(0,0,0,0.3) inset;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3), 0 0 10px 5px rgba(0,0,0,0.2) inset;
 }
 
 #related {
   background: red;
   height: 0;
   overflow: hidden;
-  transition: 0.5s height;
-  border: 1px solid #000;
+  transition: 0.3s height;
+  border: 1px solid #300;
   padding: 0 4px 4px 4px;
-  border-radius: 5px;
-  box-shadow:  0 -10px 20px rgba(0,0,0,0.2) inset, 0 1px 4px #000, 0 0 3px 1px rgba(0,0,0,0.4) inset;
+  border-radius: 3px 3px 8px 8px;
+  box-shadow:  0 -10px 15px 10px rgba(0,0,0,0.2) inset,  0 0 3px rgba(0,0,0,0.8), 0 0 3px 1px rgba(0,0,0,0.4) inset;
   background: #c62211 url('/style/bg_ribbon.png') 0 0 repeat;
 }
 
@@ -216,7 +210,7 @@ a {
   padding: 10px 5px;
   border: 1px dashed #300;
   border-top-width: 0;
-  border-radius: 0 0 5px 5px;
+  border-radius: 0 0 8px 8px;
   box-shadow: 0 0 5px rgba(0,0,0,0.3), 0 0 5px rgba(0,0,0,0.3) inset;
 }
 
