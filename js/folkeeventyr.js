@@ -65,8 +65,10 @@ $.getJSON("/stories.json", function(data) {
 
     });  
   }
-}, function (log1, log2, log3) {
-  alert(log1 + log2 + log3);
+}).error(function(jqXHR, textStatus, errorThrown) { // Debug the error!!
+  alert.log("error " + textStatus);
+  alert.log("error throw " + errorThrown);
+  alert.log("incoming Text " + jqXHR.responseText);
 });
 
 $('#ribbon').bind('click', function() {
