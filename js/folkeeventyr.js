@@ -20,7 +20,8 @@ var StoryCollection = Backbone.Collection.extend({
 var Stories = new StoryCollection();
 
 // Populate story collection from JSON feed.
-$.getJSON('/stories.json', function(data) {
+$.getJSON("/stories.json", function(data) {
+
   $.each(data, function(key, val) {
     Stories.add({
       title: val.title,
@@ -29,7 +30,6 @@ $.getJSON('/stories.json', function(data) {
       current: window.location.href.indexOf(val.path) > -1
     });
   });
-
   var currentStory = Stories.where({current: true})[0];
 
   // On the front page, list all tags.
