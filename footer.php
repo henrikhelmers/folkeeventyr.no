@@ -10,7 +10,5 @@
         </div>
       </div>
     </div>
-    <script src="/js/scripts.js"></script>
-    <script src="/js/folkeeventyr.js"></script>
   </body>
 </html>

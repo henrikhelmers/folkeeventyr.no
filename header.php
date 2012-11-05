@@ -28,9 +28,8 @@
   <![endif]-->
   
   <link rel="stylesheet" href="/style/style.css" />
+
   <script src="/js/prefixfree.min.js"></script>
-
-
   <script>
     var _gaq = _gaq || [];
     _gaq.push(['_setAccount', 'UA-XXXXXXX-X']);
@@ -41,6 +40,8 @@
       var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
     })();
   </script>
+  <script src="/js/scripts.js"></script>
+  <script src="/js/folkeeventyr.js"></script>
 
 </head>
 
