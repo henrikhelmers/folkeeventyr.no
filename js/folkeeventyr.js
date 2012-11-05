@@ -65,6 +65,8 @@ $.getJSON("/stories.json", function(data) {
 
     });  
   }
+}, function (log1, log2, log3) {
+  alert(log1 + log2 + log3);
 });
 
 $('#ribbon').bind('click', function() {
