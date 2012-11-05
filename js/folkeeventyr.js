@@ -19,6 +19,15 @@ var StoryCollection = Backbone.Collection.extend({
 });
 var Stories = new StoryCollection();
 
+$.ajax({
+  url: "/stories.json",
+  error: function(jqXHR, textStatus, errorThrown) {
+    alert(jqXHR);
+    alert(textStatus);
+    alert(errorThrown);
+  }
+});
+
 // Populate story collection from JSON feed.
 $.getJSON("/stories.json", function(data) {
 
@@ -65,10 +74,6 @@ $.getJSON("/stories.json", function(data) {
 
     });  
   }
-}).error(function(jqXHR, textStatus, errorThrown) { // Debug the error!!
-  alert.log("error " + textStatus);
-  alert.log("error throw " + errorThrown);
-  alert.log("incoming Text " + jqXHR.responseText);
 });
 
 $('#ribbon').bind('click', function() {
