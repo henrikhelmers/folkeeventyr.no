@@ -22,9 +22,9 @@ var Stories = new StoryCollection();
 $.ajax({
   url: "/stories.json",
   error: function(jqXHR, textStatus, errorThrown) {
-    alert(jqXHR);
-    alert(textStatus);
-    alert(errorThrown);
+    console.log(jqXHR);
+    console.log(textStatus);
+    console.log(errorThrown);
   }
 });
 
