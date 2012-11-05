@@ -67,16 +67,18 @@ $.getJSON("/stories.json", function(data) {
   }
 });
 
-$('#ribbon').bind('click', function() {
-  var el = $('#related');
-  if (el.height() == 0) {
-    el.css({'height':'auto'});
-    el.css({'height':el.height()});
-  } else {
-    el.removeAttr('style');
-  }
+$('document').ready(function() {
+  $('#ribbon').bind('click', function() {
+    console.log('inside');
+    var el = $('#related');
+    if (el.height() == 0) {
+      el.css({'height':'auto'});
+      el.css({'height':el.height()});
+    } else {
+      el.removeAttr('style');
+    }
+  });
 });
-
 
 // Return a linksoup with a title.
 function storiesByTag(searchTag, title) {
