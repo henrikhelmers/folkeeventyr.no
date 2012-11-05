@@ -19,15 +19,6 @@ var StoryCollection = Backbone.Collection.extend({
 });
 var Stories = new StoryCollection();
 
-$.ajax({
-  url: "/stories.json",
-  error: function(jqXHR, textStatus, errorThrown) {
-    console.log(jqXHR);
-    console.log(textStatus);
-    console.log(errorThrown);
-  }
-});
-
 // Populate story collection from JSON feed.
 $.getJSON("/stories.json", function(data) {
 
