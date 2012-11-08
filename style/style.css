@@ -74,7 +74,6 @@ body.retina {
   background: #e3c5a1 url(/style/bg_eventyr.gif) 0 0 ;
   box-shadow:  0 0 6px 1px rgba(0,0,0,0.6), 0 0 4px 2px rgba(128,73,26,0.5) inset;
   border: 1px solid #22130d;
-  margin-bottom: 60px;
 }
 
 .eventyr_deco {
@@ -144,18 +143,17 @@ a {
   width: 120px;
 }
 
-.eventyr .helmersworks {
+.helmersworks {
   display: block;
   text-decoration: none;
-  margin: 100px auto 50px auto;
+  margin: 40px auto 40px auto;
   width: 100px;
   padding-left: 40px;
   background: url(helmersworks.png) 0 50% no-repeat;
   font-family: sans-serif;
   font-size: 0.8em;
   line-height: 32px;
-  color: rgba(0,0,0,0.5);
-  text-shadow: none;
+  color: rgba(0,0,0,0.7);
 }
 
 
