@@ -122,8 +122,12 @@ cite:after {
 }
 
 a {
-  color: inherit;
+  color: #403326;
   cursor: pointer;
+}
+
+a:hover {
+  color: #000;
 }
 
 #finish {
@@ -253,7 +257,6 @@ a {
   line-height: 1.1em;
   text-decoration: none;
   display: block;
-  color: #403326;
 }
 
 .category a:hover {
