@@ -12,7 +12,11 @@ body {
   cursor: default;
 }
 
-html.retina, .retina #header, .retina .eventyr {
+body.retina {
+  background-size: 128px 128px; 
+}
+
+.retina #header, .retina .eventyr {
   background-size: 256px 256px; 
 }
 
@@ -203,7 +207,7 @@ a {
   border: 1px solid #300;
   padding: 0 4px 4px 4px;
   border-radius: 3px 3px 8px 8px;
-  box-shadow:  0 -10px 15px 10px rgba(0,0,0,0.2) inset,  0 0 3px rgba(0,0,0,0.8), 0 0 3px 1px rgba(0,0,0,0.4) inset;
+  box-shadow: 0 -10px 15px 10px rgba(0,0,0,0.2) inset,  0 0 3px rgba(0,0,0,0.8), 0 0 3px 1px rgba(0,0,0,0.4) inset;
   background: #c62211 url('/style/bg_ribbon.png') 0 0 repeat;
 }
 
