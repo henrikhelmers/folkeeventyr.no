@@ -1,4 +1,4 @@
-<?php $subPage="Alle eventyr - Forsiden"; ?>
+<?php $subPage="Alle eventyr"; ?>
 <?php include("header.php");?>
 
 <?php
@@ -15,7 +15,7 @@ echo '</div>';
   
   <h1>Om Norske Folkeeventyr</h1>
   <p>
-    Målet er å ivareta og dele norske folkeventyr på digitale flater.
+    Målet er å ivareta og dele norske folkeeventyr på digitale flater.
     Sidene er spesielt tilpasset lesing på nettbrett, og ser best ut
     i en moderne nettleser. Norske Opera anbefales. Mer og rikere
     multimediainnhold vil bli lagt til. <strong>God fornøyelse!</strong>

@@ -1,6 +1,6 @@
 <?php
   $frontpage = false;
-  if($subPage == 'Alle eventyr - Forsiden') $frontpage = true;
+  if($subPage == 'Alle eventyr') $frontpage = true;
 ?>
 <!doctype html>
 <html>
