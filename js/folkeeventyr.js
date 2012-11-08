@@ -69,7 +69,6 @@ $.getJSON("/stories.json", function(data) {
 
 $('document').ready(function() {
   $('#ribbon').bind('click', function() {
-    console.log('inside');
     var el = $('#related');
     if (el.height() == 0) {
       el.css({'height':'auto'});
