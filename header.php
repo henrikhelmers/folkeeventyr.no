@@ -1,6 +1,8 @@
 <?php
   $frontpage = false;
-  if($subPage == 'Alle eventyr') $frontpage = true;
+  $fourofour = false;
+  if($subPage == "Alle eventyr") $frontpage = true;
+  if($subPage == "Side ikke funnet") $fourofour = true;
 ?>
 <!doctype html>
 <html>
@@ -16,7 +18,7 @@
   <title><?php if($subPage) {echo $subPage . " | ";} ?>Norske folkeeventyr for barn og voksne</title>
 
   <!--[if lte IE 8]>
-    <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
     <script>
       // Adding support for .indexOf() to IE8 and below.
       if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
@@ -46,7 +48,7 @@
       <a href="/">
         <img id="logo" src="/style/logo.png" alt="Logo">
       </a>
-      <?php if(!$frontpage) { ?>
+      <?php if(!$frontpage and !$fourofour) { ?>
         <a id="ribbon" href="#related">
           <img src="/style/ribbon.png">
         </a>
@@ -61,7 +63,9 @@
       <div class="eventyr_deco_two">
         <?php if(!$frontpage) { ?>
         <div class="eventyr_header">
-          <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+          <?php if(!$fourofour) { ?>
+            <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+          <?php } ?>
           <h1><?php echo $subPage; ?></h1>
           <div id="tags"></div>
         </div>

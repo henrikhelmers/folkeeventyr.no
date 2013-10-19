@@ -1,4 +1,4 @@
-            <?php if (!$frontpage) { ?>
+            <?php if (!$frontpage and !$fourofour) { ?>
               <p id="finish">
                 <span>Snipp, snapp, snute, så var eventyret ute.</span>
                 <img class="separator" src="/style/end_deco.png" alt="Separator">
