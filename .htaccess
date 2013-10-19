@@ -1,13 +1,19 @@
 ## 404 handling
 ErrorDocument 404 /404.php
 
+
+## CACHE - 7 DAYS
+<FilesMatch "\.(woff|ttf|eot|ico)$">
+Header set Cache-Control "max-age=604800, public"
+</FilesMatch>
+
 ## CACHE - 2 DAYS
-<FilesMatch "\.(ico|pdf|flv|jpg|jpeg|png|gif|js|css|swf)$">
+<FilesMatch "\.(jpg|jpeg|png|gif)$">
 Header set Cache-Control "max-age=172800, public"
 </FilesMatch>
 
 ## CACHE - 1 HOUR
-<FilesMatch "\.(html|htm|xml|txt)$">
+<FilesMatch "\.(js|json|css)$">
 Header set Cache-Control "max-age=3600, proxy-revalidate"
 </FilesMatch>
 
