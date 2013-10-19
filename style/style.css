@@ -33,7 +33,7 @@ body {
   -ms-transition: padding 0.2s;
   -o-transition: padding 0.2s;
   transition: padding 0.2s; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     body {
       padding-top: 60px; } }
   body.retina .eventyr .separator {
@@ -44,7 +44,7 @@ body {
   padding: 9px 10px 9px 9px;
   margin: 0 auto;
   position: relative; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     .wrapper {
       width: auto; } }
 
@@ -61,7 +61,7 @@ body {
   -ms-transition: height 0.2s;
   -o-transition: height 0.2s;
   transition: height 0.2s; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     #header {
       height: 75px; } }
   #header #logo {
@@ -74,7 +74,7 @@ body {
     -ms-transition: height 0.2s, margin 0.2s;
     -o-transition: height 0.2s, margin 0.2s;
     transition: height 0.2s, margin 0.2s; }
-    @media (max-width: 480px) {
+    @media (max-width: 568px) {
       #header #logo {
         height: 32px;
         margin-top: 5px; } }
@@ -91,7 +91,7 @@ body {
       padding: 30px 30px 30px 29px;
       box-shadow: 0 0 6px rgba(128, 73, 26, 0.5), 0 0 20px 10px rgba(128, 73, 26, 0.2) inset;
       text-shadow: 0 0 10px rgba(0, 0, 0, 0.5); }
-      @media (max-width: 480px) {
+      @media (max-width: 568px) {
         .eventyr .eventyr_deco .eventyr_deco_two {
           padding: 20px 20px 20px 19px; } }
 
@@ -169,7 +169,7 @@ a {
   -ms-transition: 0.2s;
   -o-transition: 0.2s;
   transition: 0.2s; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     #ribbon {
       width: 33px; } }
 
@@ -180,7 +180,7 @@ a {
   vertical-align: top; }
   .category:nth-child(2n) {
     margin-left: 10px; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     .category {
       margin-left: 0 !important;
       width: 100%; } }
@@ -206,6 +206,6 @@ a {
   margin: 15px auto;
   display: block;
   overflow: hidden; }
-  @media (max-width: 480px) {
+  @media (max-width: 568px) {
     .eventyr-ad {
       width: auto !important; } }
