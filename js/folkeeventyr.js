@@ -48,7 +48,7 @@ $.getJSON("/stories.json", function(data) {
   // On story pages, get related tags.
   else {
     $.each(currentStory.get('tags')[0], function(index, tag) {
-      var html = '<div class="category"><h3>Flere historier om ' + tag + '</h3>' + storiesByTag(tag,'om ') + '</div>';
+      var html = '<div class="category"><h3>Flere eventyr om ' + tag + '</h3>' + storiesByTag(tag,'om ') + '</div>';
       $('#related').append(html);
 
       // Create verbose teaser text for tags.

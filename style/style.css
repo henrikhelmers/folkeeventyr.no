@@ -191,6 +191,10 @@ a {
   vertical-align: top; }
   .category:nth-child(2n) {
     margin-left: 10px; }
+  @media (max-width: 480px) {
+    .category {
+      margin-left: 0 !important;
+      width: 100%; } }
   .category h2 {
     margin: 10px 0;
     font-weight: normal;
