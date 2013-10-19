@@ -162,37 +162,27 @@ a {
 #ribbon {
   position: absolute;
   right: 20px;
-  top: -2px;
+  top: 0;
   width: 54px;
-  -webkit-filter: brightness(0) contrast(1);
-  -moz-filter: brightness(0) contrast(1);
-  -ms-filter: brightness(0) contrast(1);
-  -o-filter: brightness(0) contrast(1);
-  filter: brightness(0) contrast(1);
+  -webkit-filter: brightness(0);
+  -moz-filter: brightness(0);
+  -ms-filter: brightness(0);
+  -o-filter: brightness(0);
+  filter: brightness(0);
   -webkit-transition: 0.2s;
   -moz-transition: 0.2s;
   -ms-transition: 0.2s;
   -o-transition: 0.2s;
-  transition: 0.2s;
-  -webkit-transform-origin: 50% 20%;
-  -moz-transform-origin: 50% 20%;
-  -ms-transform-origin: 50% 20%;
-  -o-transform-origin: 50% 20%;
-  transform-origin: 50% 20%; }
+  transition: 0.2s; }
   @media (max-width: 480px) {
     #ribbon {
-      width: 32px; } }
+      width: 33px; } }
   #ribbon:hover {
-    -webkit-transform: scale(1.02);
-    -moz-transform: scale(1.02);
-    -ms-transform: scale(1.02);
-    -o-transform: scale(1.02);
-    transform: scale(1.02);
-    -webkit-filter: brightness(0.02) contrast(1.1);
-    -moz-filter: brightness(0.02) contrast(1.1);
-    -ms-filter: brightness(0.02) contrast(1.1);
-    -o-filter: brightness(0.02) contrast(1.1);
-    filter: brightness(0.02) contrast(1.1); }
+    -webkit-filter: brightness(-0.05);
+    -moz-filter: brightness(-0.05);
+    -ms-filter: brightness(-0.05);
+    -o-filter: brightness(-0.05);
+    filter: brightness(-0.05); }
 
 .category {
   padding-bottom: 30px;
@@ -218,9 +208,9 @@ a {
   text-align: center; }
 
 .eventyr-ad {
-  width: 660px;
+  width: 500px;
   height: 60px;
-  margin: 10px auto;
+  margin: 15px auto;
   display: block;
   overflow: hidden; }
   @media (max-width: 480px) {
