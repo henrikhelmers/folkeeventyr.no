@@ -36,6 +36,9 @@ body {
   @media (max-width: 568px) {
     body {
       padding-top: 60px; } }
+  body.retina #header {
+    background-image: url("leather_bg_2x.png");
+    background-size: 512px 114px; }
   body.retina .eventyr .separator {
     width: 120px; }
 
@@ -51,10 +54,10 @@ body {
 #header {
   background: transparent url("leather_bg.png") 50% 100% repeat-x;
   position: fixed;
-  height: 114px;
-  z-index: 10;
-  top: 0;
+  height: 105px;
+  top: -1px;
   left: 0;
+  z-index: 10;
   right: 0;
   -webkit-transition: height 0.2s;
   -moz-transition: height 0.2s;
@@ -67,7 +70,7 @@ body {
   #header #logo {
     width: auto;
     height: 55px;
-    margin-top: 15px;
+    margin-top: 10px;
     border: 0;
     -webkit-transition: height 0.2s, margin 0.2s;
     -moz-transition: height 0.2s, margin 0.2s;
@@ -78,6 +81,19 @@ body {
       #header #logo {
         height: 32px;
         margin-top: 5px; } }
+  #header #ribbon {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    width: 48px;
+    -webkit-transition: 0.2s;
+    -moz-transition: 0.2s;
+    -ms-transition: 0.2s;
+    -o-transition: 0.2s;
+    transition: 0.2s; }
+    @media (max-width: 568px) {
+      #header #ribbon {
+        width: 33px; } }
 
 .eventyr {
   background: #e3c5a1 url(/style/bg_eventyr.gif) 0 0;
@@ -158,20 +174,6 @@ a {
   font-size: 0.8em;
   line-height: 32px;
   color: #13110e; }
-
-#ribbon {
-  position: absolute;
-  right: 20px;
-  top: 0;
-  width: 54px;
-  -webkit-transition: 0.2s;
-  -moz-transition: 0.2s;
-  -ms-transition: 0.2s;
-  -o-transition: 0.2s;
-  transition: 0.2s; }
-  @media (max-width: 568px) {
-    #ribbon {
-      width: 33px; } }
 
 .category {
   padding-bottom: 30px;
