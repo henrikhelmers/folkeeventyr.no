@@ -9,31 +9,27 @@
   <meta charset="utf-8">
   <meta name="author" content="Henrik Helmers, www.helmersworks.com">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  
-	<meta property="og:type" content="website">
-	<meta property="og:image" content="http://folkeventyr.com<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="http://folkeventyr.com<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>Norske folkeeventyr for barn og voksne</title>
-  
+
   <!--[if lte IE 8]>
-  <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>
-  <script>
-    // Adding support for .indexOf() to IE8 and below.
-    if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
-  </script>
-  <style>
-    /* Removing borders on images. */
-    img {border: 0}
-  </style>
+    <meta name="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <script>
+      // Adding support for .indexOf() to IE8 and below.
+      if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
+    </script>
   <![endif]-->
-  
+
   <link rel="stylesheet" href="/style/style.css" />
 
-  <script type="text/javascript">  
+  <script type="text/javascript">
     var _gaq = _gaq || [];
     _gaq.push(['_setAccount', 'UA-XXXXXXX-X']);
     _gaq.push(['_trackPageview']);
-  
+
     (function() {
       var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
       ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
@@ -41,34 +37,24 @@
     })();
   </script>
 
-  <script src="/js/scripts.js"></script>
-  <script src="/js/folkeeventyr.js"></script>
-
 </head>
 
 <body>
-  
+
   <div id="header">
-    <div id="header_deco">
-      <div id="header_deco_two">
-        <div class="wrapper">
-          <a href="/">
-            <img id="logo" src="/style/logo.png" alt="Logo">
-          </a>
-          <?php if(!$frontpage) { ?>
-          <div id="overlay">
-            <div id="related">
-              <span></span>
-            </div>
-            <div id="ribbon">
-              <span>Flere eventyr</span>
-            </div>
-          </div>
-          <?php } ?>
-        </div>
-      </div>
+    <div class="wrapper">
+      <a href="/">
+        <img id="logo" src="/style/logo.png" alt="Logo">
+      </a>
+      <?php if(!$frontpage) { ?>
+        <a id="ribbon" href="#related">
+          <img src="/style/ribbon.png">
+        </a>
+      <?php } ?>
     </div>
   </div>
+
+  <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
 
   <div class="eventyr wrapper">
     <div class="eventyr_deco">
@@ -84,10 +70,10 @@
         ?>
           <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
           <div id="index"></div>
-        <?php          
-        } 
+        <?php
+        }
         ?>
-        
+
         <div class="audio">
           <!--<audio controls style="width: 100%">
             <source src="">
@@ -96,5 +82,5 @@
           </audio> -->
         </div>
 
-      
+
         <div class="tekst">

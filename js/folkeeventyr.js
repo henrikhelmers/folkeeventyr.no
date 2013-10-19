@@ -10,7 +10,7 @@ var StoryModel = Backbone.Model.extend({
       tags: [],
       current: false
     },
-    
+
     initialize: function(){}
 });
 
@@ -48,35 +48,31 @@ $.getJSON("/stories.json", function(data) {
   // On story pages, get related tags.
   else {
     $.each(currentStory.get('tags')[0], function(index, tag) {
-      var html = '<div class="category">' + storiesByTag(tag,'om ') + '</div>';
-      $('#related > span').append(html);
+      var html = '<div class="category"><h3>Flere historier om ' + tag + '</h3>' + storiesByTag(tag,'om ') + '</div>';
+      $('#related').append(html);
 
       // Create verbose teaser text for tags.
       if (index == 0) {
         $('#tags').append('et eventyr om <span>' +tag+ '</span>');
         $('#ribbon > span').append(' om <span>' +tag+ '</span>');
       } else if (index != 0 && index < (currentStory.get('tags')[0].length-1)  ){
-        $('#tags').append(', <span>' +tag+ '</span>');        
-        $('#ribbon > span').append(', <span>' +tag+ '</span>');        
+        $('#tags').append(', <span>' +tag+ '</span>');
+        $('#ribbon > span').append(', <span>' +tag+ '</span>');
       } else {
-        $('#tags').append(' og <span>' +tag+ '</span>');        
-        $('#ribbon > span').append(' og <span>' +tag+ '</span>');        
+        $('#tags').append(' og <span>' +tag+ '</span>');
+        $('#ribbon > span').append(' og <span>' +tag+ '</span>');
       }
 
-    });  
+    });
   }
 });
 
 $('document').ready(function() {
-  $('#ribbon').bind('click', function() {
-    var el = $('#related');
-    if (el.height() == 0) {
-      el.css({'height':'auto'});
-      el.css({'height':el.height()});
-    } else {
-      el.removeAttr('style');
-    }
+  $("#ribbon").on("click", function(event) {
+    event.preventDefault();
+    $('html,body').animate( {scrollTop: $('#related').offset().top}, 'slow' );
   });
+  (adsbygoogle = window.adsbygoogle || []).push({})
 });
 
 // Return a linksoup with a title.
@@ -84,14 +80,14 @@ function storiesByTag(searchTag, title) {
 
   var similarStories = Stories.filter(function(model){
     var located = false;
-    $.each(model.get('tags'), function(index, tag) {  
+    $.each(model.get('tags'), function(index, tag) {
       if (tag.indexOf(searchTag) > -1) {
         located = true
       }
     });
     return located;
   });
-  
+
   var markup = '';
   $.each(similarStories, function(index, story) {
     markup += '<a href="'+ story.get('path') +'">'+ story.get('title') +'</a>';

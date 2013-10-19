@@ -11,21 +11,14 @@ echo '</div>';
 ?>
   <br>
   <br>
-  
+
   <h1>Om Norske Folkeeventyr</h1>
   <p>
     Målet er å ivareta og dele norske folkeeventyr på digitale flater.
     Sidene er spesielt tilpasset lesing på nettbrett, og ser best ut
-    i en moderne nettleser. Norske Opera anbefales. Mer og rikere
-    multimediainnhold vil bli lagt til. <strong>God fornøyelse!</strong>
+    i en moderne nettleser. <strong>God fornøyelse!</strong>
   </p>
-  
-  <p>
-    Eventyrene og illustrasjonene (verk av bl.a. Kittelsens og Werenskiold)
-    ansees for å være <a href="http://no.wikipedia.org/wiki/Offentlig_eiendom">
-    falt i det fri</a>. Øvrig utsmykning og design er av
-    <a href="http://www.helmersworks.com/about/">Henrik Helmers</a>.
-  </p>
+
 
   <br>
   <img class="separator" src="/style/end_deco.png" width="1000" height="900" alt="Separator">
