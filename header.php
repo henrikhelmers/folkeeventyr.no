@@ -24,8 +24,7 @@
       if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
     </script>
   <![endif]-->
-
-  <link rel="stylesheet" href="/style/style.css" />
+  <style><?php include("style/style.css") ?></style>
 
   <script type="text/javascript">
     var _gaq = _gaq || [];
