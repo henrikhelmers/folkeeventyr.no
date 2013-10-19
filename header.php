@@ -5,7 +5,7 @@
   if($subPage == "Side ikke funnet") $fourofour = true;
 ?>
 <!doctype html>
-<html>
+<html lang="no">
 <head>
 
   <meta charset="utf-8">
