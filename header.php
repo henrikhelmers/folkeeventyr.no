@@ -106,7 +106,6 @@
         </div>
         <?php } else { ?>
           <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
-          <div id="index"></div>
         <?php } ?>
 
         <div class="audio">
