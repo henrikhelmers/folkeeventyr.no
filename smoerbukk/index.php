@@ -38,7 +38,7 @@
   <p>Da Smørbukk vel var kommet nedi, slengte trollet sekken på ryggen og la av gårde. Denne gangen reiste hun ikke bort for seg selv og la seg til åsove, men hun strøk like hjem med Smørbukk i sekken, og da de kom fram, var det en søndag.</p>
   <p>Så sa trollet til datter sin: <cite>Nå får du ta han Smørbukk og slakte 'n og koke sodd på 'n til jeg kommer att; for nå reiser jeg til kjerka og ber til gjestebuds.</cite></p>
   <p>Da sjølfolkene hadde reist, skulle datteren ta Smørbukk og slakte ham; men så visste hun ikke riktig hvordan hun skulle gjøre det.</p>
-  <p></cite>Bi, så skal jeg vise deg hvordan du skal bære deg at, jeg,</cite> sa Smørbukk; <cite>legg hodet ditt på krakken, skal du se.</cite></p>
+  <p><cite>Bi, så skal jeg vise deg hvordan du skal bære deg at, jeg,</cite> sa Smørbukk; <cite>legg hodet ditt på krakken, skal du se.</cite></p>
   <p>Hun gjorde så, hun stakkar, og Smørbukk tok øksen og hakket hodet av henne, som det skulle være en kylling. Så la han hodet i sengen og skrotten i gryten, og kokte sodd på trolldatteren, og da han hadde gjort det, krabbet han opp over døren og dro med seg tyriroten og steinen, og la den ene over døren og den andre opp på peispipen til trollet. </p>
   <p>Da folkene kom hjem fra kirken og så hodet i sengen, tenkte de at datteren lå og sov; men så skulle de bort og smake på soddet.</p>
   <p><cite>Smaker godt, Smørbukksodd!</cite> sa kjerringa.</p>
