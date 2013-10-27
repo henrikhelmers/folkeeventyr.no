@@ -34,7 +34,7 @@
   <p><cite>Neimen er han ikke,</cite> sa moren, <cite>han er ute i skogen med far sin og veider ryper.</cite></p>
   <p><cite>Det var troll det da!</cite> sa haugkjerringa, <cite>for jeg har slik en vakker liten sølvskje jeg ville gitt 'n.</cite></p>
   <p><cite>Pip, pip, her er jeg!</cite> sa Smørbukk, og kom fram under bakstefjøla.</p>
-  <p><cite>Jeg er så stiv i ryggen,</cite> sa haugkjerringa, <cite>du får smette ned i sekken og ta den sjøl.<cite></p>
+  <p><cite>Jeg er så stiv i ryggen,</cite> sa haugkjerringa, <cite>du får smette ned i sekken og ta den sjøl.</cite></p>
   <p>Da Smørbukk vel var kommet nedi, slengte trollet sekken på ryggen og la av gårde. Denne gangen reiste hun ikke bort for seg selv og la seg til åsove, men hun strøk like hjem med Smørbukk i sekken, og da de kom fram, var det en søndag.</p>
   <p>Så sa trollet til datter sin: <cite>Nå får du ta han Smørbukk og slakte 'n og koke sodd på 'n til jeg kommer att; for nå reiser jeg til kjerka og ber til gjestebuds.</cite></p>
   <p>Da sjølfolkene hadde reist, skulle datteren ta Smørbukk og slakte ham; men så visste hun ikke riktig hvordan hun skulle gjøre det.</p>
@@ -45,7 +45,7 @@
   <p><cite>Smaker godt, dattersodd!</cite> sa Smørbukk. Men det lydde de ikke etter.</p>
   <p>Så tok haugtrollet skjeen og skulle til å smake.</p>
   <p><cite>Smaker godt, Smørbukksodd!</cite> sa han.</p>
-  <p><cite>Smaker godt, dattersodd!<cite> sa Smørbukk på peispipen.</p>
+  <p><cite>Smaker godt, dattersodd!</cite> sa Smørbukk på peispipen.</p>
   <p>Så tok de til å undres på hvem det var som snakket, og ville ut og se etter. Men da de kom i døren, kastet Smørbukk tyriroten og steinen i hodet på dem og slo dem i hjel. Så tok han alt det gull og sølv som i huset var, og da ble han vel rik, kan hende; og så reiste han hjem til mor sin.</p>
 
 <?php include("../footer.php");?>

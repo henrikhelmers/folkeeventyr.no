@@ -72,7 +72,7 @@
       </a>
       <?php if(!$frontpage and !$fourofour) { ?>
         <a id="ribbon" href="#related">
-          <img src="/style/ribbon.png">
+          <img src="/style/ribbon.png" alt="Bånd med teksten 'Alle eventyr'">
         </a>
       <?php } ?>
     </div>
