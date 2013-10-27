@@ -21,7 +21,7 @@
   background: -o-linear-gradient(top, $top 0%,$bottom 100%)
   background: -ms-linear-gradient(top, $top 0%,$bottom 100%)
   background: linear-gradient(top, $top 0%,$bottom 100%)
-  filter: progid:DXImageTransform.Microsoft.Gradient(GradientType=0, startColorstr='#ie-hex-str($top)', endColorstr='#ie-hex-str($bottom)')
+  filter: "progid:DXImageTransform.Microsoft.Gradient(GradientType=0, startColorstr='#ie-hex-str($top)', endColorstr='#ie-hex-str($bottom)')"
   -ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#ie-hex-str($top)', endColorstr='#ie-hex-str($bottom)')"
 
 @mixin prefix ($property, $value)
@@ -30,6 +30,11 @@
   -ms-#{$property}: $value
   -o-#{$property}: $value
   #{$property}: $value
+
+@mixin retina()
+  @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi)
+    @content
+
 
 body
   margin: 0
@@ -44,7 +49,7 @@ body
   @include prefix(transition, padding 0.2s)
   @include mobile()
     padding-top: 60px
-  &.retina
+  +retina
     #header
       background-image: url("/style/leather_bg_2x.png")
       background-size: 512px 114px
@@ -137,9 +142,9 @@ h1
 cite
   font-style: normal
   &:before
-    content: "«"
+    content: "\AB"
   &:after
-    content: "»"
+    content: "\BB"
 
 
 a

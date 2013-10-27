@@ -1,9 +1,36 @@
 <?php
+  setlocale(LC_ALL, 'no_NO.UTF-8');
+  header ('Content-type: text/html; charset=utf-8');
+
   $frontpage = false;
   $fourofour = false;
+  $output = "";
   if($subPage == "Alle eventyr") $frontpage = true;
-  if($subPage == "Side ikke funnet") $fourofour = true;
+  if($subPage == "Eventyr ikke funnet") $fourofour = true;
+
+  /* READ STORIES FROM JSON */
+  $stories = json_decode(file_get_contents(realpath($_SERVER["DOCUMENT_ROOT"] . "/stories.json")),true);
+  $tags = array();
+  $currentStory;
+  $currentTags = array();
+
+  /* FIND UNIQUE TAGS */
+  foreach($stories as $story) {
+    foreach($story["tags"] as $tag) {
+      array_push($tags, $tag);
+    }
+    // SET CURRENT STORY
+    if($story["title"] == $subPage) {
+      $currentStory = $story;
+    }
+  }
+
+  /* SORT TAGS BY FREQUENCY, REMOVE DUPLICATES */
+  $tags = array_count_values($tags);
+  arsort($tags);
+
 ?>
+
 <!doctype html>
 <html lang="no">
 <head>
@@ -19,10 +46,6 @@
 
   <!--[if lte IE 8]>
     <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <script>
-      // Adding support for .indexOf() to IE8 and below.
-      if(!Array.prototype.indexOf){Array.prototype.indexOf=function(a){var b=this.length>>>0;var c=Number(arguments[1])||0;c=c<0?Math.ceil(c):Math.floor(c);if(c<0)c+=b;for(;c<b;c++){if(c in this&&this[c]===a)return c}return-1}}
-    </script>
   <![endif]-->
   <style><?php include("style/style.css") ?></style>
 
@@ -56,6 +79,7 @@
   </div>
 
   <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
   <div class="eventyr wrapper">
     <div class="eventyr_deco">
@@ -66,16 +90,24 @@
             <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
           <?php } ?>
           <h1><?php echo $subPage; ?></h1>
-          <div id="tags"></div>
+          <? if(!$fourofour) { ?>
+            <div id="tags">
+              et eventyr om
+              <?php
+                // LIST TAGS FOR CURRENT STORY
+                $taglist = "";
+                foreach($currentStory["tags"] as $tag) {
+                  $taglist .= $tag . " og ";
+                }
+                echo substr($taglist, 0, -4);
+              ?>
+            </div>
+          <?php } ?>
         </div>
-        <?php
-        } else {
-        ?>
+        <?php } else { ?>
           <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
           <div id="index"></div>
-        <?php
-        }
-        ?>
+        <?php } ?>
 
         <div class="audio">
           <!--<audio controls style="width: 100%">
@@ -84,6 +116,5 @@
             <source src="">
           </audio> -->
         </div>
-
 
         <div class="tekst">

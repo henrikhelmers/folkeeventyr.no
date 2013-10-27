@@ -1,14 +1,30 @@
-<?php $subPage="Alle eventyr"; ?>
-<?php include("header.php");?>
-
 <?php
-$stories = json_decode(file_get_contents("stories.json"),true);
-echo '<div id="sitemap" style="visibility:hidden;font-size:0;line-height:0">';
-foreach($stories as $story) {
-  echo '<a href="'. $story['path'] .'">'. $story['title'] .'</a>';
-}
-echo '</div>';
+  $subPage="Alle eventyr";
+  include("header.php");
+
+  /* CREATE INDEX */
+  foreach($tags as $tag => $val) {
+    $output .= "<div class='category'>";
+    $output .= "<h2>" . $tag . "</h2>";
+    foreach($stories as $story) {
+      $hastag = false;
+      foreach($story["tags"] as $storytag) {
+        if ($tag == $storytag) {
+          $hastag = true;
+        }
+      }
+      if ($hastag) {
+        $output .= "<a href='" . $story["path"] . "'>" . $story["title"] . "</a>";
+      }
+    }
+    $output .= "</div>";
+  }
+
+  /* PRINT INDEX */
+  echo '<div id="index">' . $output . '</div>';
+
 ?>
+
   <br>
   <br>
 
