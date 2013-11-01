@@ -30,9 +30,7 @@
         </div>
       </div>
     </div>
-    <a class="helmersworks" href="http://www.helmersworks.com">
-      Helmersworks
-    </a>
+    <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
 
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 
