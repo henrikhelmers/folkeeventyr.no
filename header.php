@@ -86,9 +86,9 @@
       <div class="eventyr_deco_two">
         <?php if(!$frontpage) { ?>
         <div class="eventyr_header">
-          <?php if(!$fourofour) { ?>
-            <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
-          <?php } ?>
+          <?php if(!$fourofour) {
+            echo "<img src='" . $currentStory["image"] . "' alt='Illustrasjonsfoto til eventyret.'>";
+          } ?>
           <h1><?php echo $subPage; ?></h1>
           <? if(!$fourofour) { ?>
             <div id="tags">
@@ -105,7 +105,7 @@
           <?php } ?>
         </div>
         <?php } else { ?>
-          <img src="bilde.png" alt="Illustrasjonsfoto til eventyret.">
+          <img src="/bilde.png" alt="Illustrasjonsfoto til eventyret.">
         <?php } ?>
 
         <div class="audio">
