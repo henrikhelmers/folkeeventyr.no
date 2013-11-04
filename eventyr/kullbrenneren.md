@@ -1,5 +1,5 @@
 Kullbrenneren
-kongen, presten
+konger, presten
 
 Det var engang en kullbrenner som hadde en sønn, og han var også
 kullbrenner. Da faren var død, giftet sønnen seg, men han ville ikke ta

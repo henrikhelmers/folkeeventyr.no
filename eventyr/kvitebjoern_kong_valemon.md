@@ -1,5 +1,5 @@
 Kvitebjørn kong Valemon
-prinsesser
+prinsesser, konger
 
 Så var det en gang, som vel kunne være, en konge. Han hadde to døtre som
 var stygge og slemme, men den tredje var så ren og blid som klare dagen,

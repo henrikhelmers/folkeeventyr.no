@@ -1,5 +1,5 @@
 Askeladden og de gode hjelperne
-Askeladden, kongen
+Askeladden, konger
 
 Det var en gang en konge, og den kongen hadde hørt tale om et skip som
 gikk like fort til lands som til vanns; så ville han også ha slikt et,

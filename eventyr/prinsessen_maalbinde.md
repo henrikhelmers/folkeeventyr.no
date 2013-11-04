@@ -1,5 +1,5 @@
 Prinsessen som ingen kunne målbinde
-prinsesser
+prinsesser, konger, Askeladden
 
 Det var engang en konge; han hadde en datter som var så vrien og vrang i
 ord at ingen kunne målbinde henne, og derfor lovte han ut at den som

@@ -1,5 +1,5 @@
 Askeladden som stjal sølvendene til trollet
-Askeladden, troll
+Askeladden, troll, konger
 
 Det var en gang en fattigmann som hadde tre sønner. Da han døde, skulle
 de to eldste sønnene dra ut i verden og friste lykken; men den yngste
