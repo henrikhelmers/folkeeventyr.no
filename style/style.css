@@ -229,7 +229,7 @@ a {
     line-height: 1.1em;
     display: block; }
 
-#index {
+#index .category, #related .category {
   text-align: center; }
 
 @media print {
