@@ -36,11 +36,11 @@
 <head>
 
   <meta charset="utf-8">
-  <meta name="author" content="Henrik Helmers, www.helmersworks.com">
+  <meta name="author" content="Henrik Helmers, www.henrikhelmers.no">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
   <meta property="og:type" content="website">
-  <meta property="og:image" content="http://folkeventyr.com<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
+  <meta property="og:image" content="http://folkeeventyr.no<?php echo $_SERVER['REQUEST_URI'] ?>bilde.png">
 
   <title><?php if($subPage) {echo $subPage . " | ";} ?>Norske folkeeventyr for barn og voksne</title>
 
