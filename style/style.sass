@@ -35,6 +35,11 @@
   @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi)
     @content
 
+@mixin print()
+  @media print
+    @content
+
+
 
 body
   margin: 0
@@ -44,11 +49,14 @@ body
   overflow-y: scroll
   color: #1a1511
   cursor: default
-  @include prefix(text-size-adjust, 100%)
-  @include prefix(user-select, none)
-  @include prefix(transition, padding 0.2s)
-  @include mobile()
+  +prefix(text-size-adjust, 100%)
+  +prefix(user-select, none)
+  +prefix(transition, padding 0.2s)
+  +mobile
     padding-top: 60px
+  +print
+    font-size: 14px
+    line-height: 22px
   +retina
     #header
       background-image: url("/style/leather_bg_2x.png")
@@ -62,8 +70,11 @@ body
   padding: 9px 10px 9px 9px
   margin: 0 auto
   position: relative
-  @include mobile()
+  +mobile
     width: auto
+  +print
+    width: 70%
+    padding: 0 15%
 
 
 #header
@@ -74,26 +85,34 @@ body
   left: 0
   z-index: 10
   right: 0
-  @include prefix(transition, height 0.2s)
-  @include mobile()
+  +prefix(transition, height 0.2s)
+  +mobile
     height: 75px
+  +print
+    position: static
+    background: none
   #logo
     width: auto
     height: 55px
     margin-top: 10px
     border: 0
-    @include prefix(transition, (height 0.2s, margin 0.2s))
-    @include mobile()
+    +prefix(transition, (height 0.2s, margin 0.2s))
+    +mobile
       height: 32px
       margin-top: 5px
+    +print
+      height: 15px
+      float: right
   #ribbon
     position: absolute
     right: 20px
     top: 0
     width: 48px
-    @include prefix(transition, 0.2s)
-    @include mobile()
+    +prefix(transition, 0.2s)
+    +mobile
       width: 33px
+    +print
+      display: none
     &:hover
 
 
@@ -102,16 +121,26 @@ body
   background: #e3c5a1 url(/style/bg_eventyr.gif) 0 0
   box-shadow:  0 0 6px 1px rgba(0,0,0,0.6), 0 0 4px 2px rgba(128,73,26,0.5) inset
   border: 1px solid #22130d
+  +print
+    border: none
+    box-shadow: none
+    background: none
   .eventyr_deco
     border: 1px dashed #a87d53
     border-color: rgba(128,73,26,0.3)
     margin-right: -1px
+    +print
+      border: none
+      box-shadow: none
     .eventyr_deco_two
       padding: 30px 30px 30px 29px
       box-shadow: 0 0 6px rgba(128,73,26,0.5), 0 0 20px 10px rgba(128,73,26,0.2) inset
       text-shadow: 0 0 10px rgba(0,0,0,0.5)
-      @include mobile()
+      +mobile
         padding: 20px 20px 20px 19px
+      +print
+        box-shadow: none
+        padding: 0
 
 
 img
@@ -134,7 +163,7 @@ h1
 .tekst p
   &:first-of-type:first-letter
     font: 80px/84px "Initials TFB"
-    @include prefix(font-smoothing, antialiased)
+    +prefix(font-smoothing, antialiased)
     float: left
     margin-right: 10px
 
@@ -186,7 +215,7 @@ a
   vertical-align: top
   &:nth-child(2n)
     margin-left: 10px
-  @include mobile()
+  +mobile()
     margin-left: 0 !important
     width: 100%
   h2
@@ -206,11 +235,17 @@ a
   text-align: center
 
 
+#related
+  +print
+    display: none
+
 .eventyr-ad
   width: 500px
   height: 60px
   margin: 15px auto
   display: block
   overflow: hidden
-  @include mobile()
+  +mobile
     width: auto !important
+  +print
+    display: none
