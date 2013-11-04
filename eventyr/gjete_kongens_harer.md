@@ -1,5 +1,5 @@
 Gjete kongens harer
-Askeladden, konger, kjerringer, prinsesser
+Askeladden, kongen, kjerringer, prinsesser
 
 Det var engang en livørsmann som hadde gitt opp gården sin til
 odelsmannen. Men han hadde tre sønner til, og de hette Per og Pål og

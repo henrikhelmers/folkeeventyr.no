@@ -1,5 +1,5 @@
 Bamse Brakar
-reven, bjørnen
+reven, bjørnen, presten
 
 Det var en gang en bonde som reiste til fjells etter et løvlass til
 buskapen sin om vinteren. Da han kom til løvhesjene, rygget han sleden

@@ -1,5 +1,5 @@
 Tyrihans som fikk kongsdatteren til å le
-konger, prinsesser
+kongen, prinsesser
 
 Det var engang en konge som hadde en datter, og hun var så vakker at hun
 var navngjeten både vidt og bredt; men hun var så alvorlig av seg at hun

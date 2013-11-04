@@ -1,5 +1,5 @@
 Tommeliten
-konger, prinsesser
+kongen, prinsesser
 
 Det var engang en kone som hadde en eneste sønn, og han var ikke lenger
 enn en tommelfinger; derfor kalte de ham også Tommeliten.
