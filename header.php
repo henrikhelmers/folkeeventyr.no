@@ -97,9 +97,17 @@
                 // LIST TAGS FOR CURRENT STORY
                 $taglist = "";
                 foreach($currentStory["tags"] as $tag) {
-                  $taglist .= $tag . " og ";
+                  if ($tag == $currentStory["tags"][0]) {
+                    $taglist .=  $tag;
+                  }
+                  else if ($tag == end($currentStory["tags"])) {
+                    $taglist .= " og " . $tag;
+                  }
+                  else {
+                    $taglist .= ", " . $tag;
+                  }
                 }
-                echo substr($taglist, 0, -4);
+                echo $taglist;
               ?>
             </div>
           <?php } ?>
