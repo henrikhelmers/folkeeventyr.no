@@ -229,9 +229,13 @@ a {
     line-height: 1.1em;
     display: block; }
 
-#index .category, #related .category {
-  text-align: center; }
+#index {
+  margin-bottom: 100px; }
+  #index .category {
+    text-align: center; }
 
+#related .category {
+  text-align: center; }
 @media print {
   #related {
     display: none; } }
