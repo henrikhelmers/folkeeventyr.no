@@ -1,5 +1,5 @@
 ## 404 handling
-ErrorDocument 404 /404.php
+ErrorDocument 404 /404.html
 
 
 ## CACHE - 7 DAYS
