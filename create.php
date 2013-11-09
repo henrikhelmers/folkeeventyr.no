@@ -153,8 +153,7 @@
                 if(!$fourofour) {
                   $output .= "<img src='/eventyr/" . $storyImage . "' alt='Illustrasjonsfoto til eventyret.'>";
                 }
-                $output .= '
-                <h1><?php echo $storyTitle; ?></h1>';
+                $output .= '<h1>' . $storyTitle . '</h1>';
                 if(!$fourofour) {
                   $output .= '<div id="tags">
                     et eventyr om ';
