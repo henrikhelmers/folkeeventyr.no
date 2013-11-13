@@ -37,9 +37,72 @@
   }
 
 
+  /* READ STORIES FROM JSON */
+  $stories = $feed;
+  $tags = array();
+
+  foreach($stories as $storyItem) {
+    foreach($storyItem["tags"] as $tag) {
+      array_push($tags, $tag);
+    }
+  }
+
+
+  /* SORT TAGS BY FREQUENCY, REMOVE DUPLICATES */
+  $tags = array_count_values($tags);
+  arsort($tags);
+
+
+  /* CREATE TAG PAGES */
+  $tagpages = array();
+  foreach($tags as $tag => $val) {
+    array_push($tagpages, $tag);
+  }
+  foreach($tagpages as $tag) {
+    $output = printHeader("Eventyr om " . $tag);
+    $output .= '
+    <body>
+      <div id="header">
+        <div class="wrapper">
+          <a href="/">
+            <img id="logo" src="/style/logo.png" alt="Logo">
+          </a>';
+          if(!$frontpage and !$fourofour) {
+            $output .= '<a id="ribbon" href="#related">
+              <img src="/style/ribbon.png" alt="Bånd med teksten \'Alle eventyr\'">
+            </a>';
+          }
+        $output .= '</div>
+      </div>
+
+      <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+      <div class="eventyr wrapper">
+        <div class="eventyr_deco">
+          <div class="eventyr_deco_two">';
+
+    $output .= "<div class='singlecategory'>";
+    $output .= "<h1>Alle eventyr med " . $tag . "</h1>";
+    $output .= StoryLinksByTag($tagpages, $tag, $stories, true);
+    $output .= "</div>";
+    $output .= printFooter();
+
+    $tagFolder = getcwd() . "/" .  safeNorsk($tag);
+
+    if (file_exists($tagFolder) and is_dir($tagFolder));
+    else mkdir($tagFolder, 0755);
+
+    $fp = fopen($tagFolder . "/index.html", 'w');
+    fwrite($fp, $output);
+    fclose($fp);
+  }
+
+
   // $fpp = fopen(getcwd() . "/stories.json", 'w');
   // fwrite($fpp, json_encode($feed));
   // fclose($fpp);
+
 
   foreach($storyFiles as $file) {
     if ($file === '.' or $file === '..' or $file === '.DS_Store') continue;
@@ -59,6 +122,20 @@
         $storyTags = explode(",", (substr($storyLines[1], 0, -1)));
         $storyTags = array_filter(array_map('trim', $storyTags));
 
+        $currentStory;
+        $currentTags = array();
+
+        /* FIND UNIQUE TAGS */
+        foreach($stories as $storyItem) {
+          /*foreach($storyItem["tags"] as $tag) {
+            array_push($tags, $tag);
+          }*/
+          // SET CURRENT STORY
+          if($storyItem["title"] == $storyTitle) {
+            $currentStory = $storyItem;
+          }
+        }
+
         array_splice($storyLines, 0, 2);
 
         foreach($storyLines as $storyLine) {
@@ -72,62 +149,9 @@
         if($storyTitle == "Alle eventyr") $frontpage = true;
         if($storyTitle == "Eventyr ikke funnet") $fourofour = true;
 
-        /* READ STORIES FROM JSON */
-        //$stories = json_decode(file_get_contents(realpath($_SERVER["DOCUMENT_ROOT"] . "/stories.json")),true);
-        $stories = $feed;
-        $tags = array();
-        $currentStory;
-        $currentTags = array();
-
-        /* FIND UNIQUE TAGS */
-        foreach($stories as $storyItem) {
-          foreach($storyItem["tags"] as $tag) {
-            array_push($tags, $tag);
-          }
-          // SET CURRENT STORY
-          if($storyItem["title"] == $storyTitle) {
-            $currentStory = $storyItem;
-          }
-        }
-
-        /* SORT TAGS BY FREQUENCY, REMOVE DUPLICATES */
-        $tags = array_count_values($tags);
-        arsort($tags);
-
+      $output .= printHeader($storyTitle);
       $output .= '
-      <!doctype html>
-      <html lang="no">
-      <head>
-
-        <meta charset="utf-8">
-        <meta name="author" content="Henrik Helmers, www.henrikhelmers.no">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-        <meta property="og:type" content="website">
-        <meta property="og:image" content="http://folkeeventyr.no/eventyr' . $storyImage . '>
-
-        <title>' . $storyTitle . ' | Norske folkeeventyr for barn og voksne</title>
-
-        <!--[if lte IE 8]>
-          <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-        <![endif]-->
-        <link rel="stylesheet" href="/style/style.css">
-        <script type="text/javascript">
-          var _gaq = _gaq || [];
-          _gaq.push(["_setAccount", "UA-XXXXXXX-X"]);
-          _gaq.push(["_trackPageview"]);
-
-          (function() {
-            var ga = document.createElement("script"); ga.type = "text/javascript"; ga.async = true;
-            ga.src = ("https:" == document.location.protocol ? "https://ssl" : "http://www") + ".google-analytics.com/ga.js";
-            var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ga, s);
-          })();
-        </script>
-
-      </head>
-
       <body>
-
         <div id="header">
           <div class="wrapper">
             <a href="/">
@@ -194,37 +218,28 @@
               <div class="tekst">';
 
         if ($frontpage) {
-
           $output .= "<div id='index'>";
 
-          $taglist = array();
-          foreach($tags as $tag => $val) {
-            array_push($taglist, $tag);
-          }
-          foreach($taglist as $tag) {
+          foreach($tagpages as $tag) {
             $output .= "<div class='category'>";
-            $output .= "<h2>" . $tag . "</h2>";
-            $output .= StoryLinksByTag($taglist, $tag, $stories);
+            $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
+            $output .= StoryLinksByTag($tagpages, $tag, $stories);
             $output .= "</div>";
           }
 
           $output .= "</div>";
         }
 
-        $output .= SmartyPants(Markdown($story));
+        $output .= SmartyPants(Markdown(htmlentities($story)));
 
         if ($fourofour) {
 
           $output .= "<div id='index'>";
 
-          $taglist = array();
-          foreach($tags as $tag => $val) {
-            array_push($taglist, $tag);
-          }
-          foreach($taglist as $tag) {
+          foreach($tagpages as $tag) {
             $output .= "<div class='category'>";
-            $output .= "<h2>" . $tag . "</h2>";
-            $output .= StoryLinksByTag($taglist, $tag, $stories);
+            $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
+            $output .= StoryLinksByTag($tagpages, $tag, $stories);
             $output .= "</div>";
           }
 
@@ -242,7 +257,7 @@
 
           foreach($currentStory["tags"] as $tag) {
             $output .= "<div class='category'>";
-            $output .= "<h3>Flere eventyr om " . $tag . "</h3>";
+            $output .= "<a href='/" . safeNorsk($tag) . "/'><h3>Flere eventyr om " . $tag . "</h3></a>";
             $output .= StoryLinksByTag($currentStory["tags"], $tag,  $stories);
             $output .= "</div>";
           }
@@ -255,20 +270,7 @@
           </p>';
         }
 
-
-        /* PRINT INDEX */
-        //echo '<div id="related">' . $output . '</div>';
-      $output .= '
-          </div>
-        </div>
-      </div>
-    </div>
-    <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
-
-    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-
-  </body>
-</html>';
+      $output .= printFooter();
 
 
         if ($frontpage) {

@@ -1,7 +1,7 @@
 <?php
 
-#LIST STORIES PER TAG
-function StoryLinksByTag($storytags, $currenttag, $stories) {
+# LIST STORIES PER TAG
+function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false) {
 	$output = "";
 
   foreach($stories as $story) {
@@ -9,7 +9,16 @@ function StoryLinksByTag($storytags, $currenttag, $stories) {
 
     foreach($story["tags"] as $storytag) {
       if ($currenttag == $storytag) {
-	    	$output .= "<a href='" . $story["path"] . "'>" . $story["title"] . "</a>";
+        if ($showimages) {
+          $output .= "<a href='" . $story["path"] . "'>";
+          $output .= "<img src='" . $story["image"] . "' alt='Illustrasjonsfoto til " . $story["title"] . "'>";
+          $output .= "<span>" . htmlentities($story["title"]) . "</span>";
+          $output .= "</a>";
+        }
+        else {
+          $output .= "<a href='" . $story["path"] . "'>" . htmlentities($story["title"]) . "</a>";
+
+        }
 	    }
 	  }
   }
@@ -17,8 +26,78 @@ function StoryLinksByTag($storytags, $currenttag, $stories) {
 	return $output;
 }
 
+# HEADER
+function printHeader($storyTitle) {
+  $output = "";
 
+  $output .= '
+    <!doctype html>
+    <html lang="no">
+    <head>
+
+      <meta charset="utf-8">
+      <meta name="author" content="Henrik Helmers, www.henrikhelmers.no">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+
+      <meta property="og:type" content="website">
+
+      <title>' . $storyTitle . ' | Norske folkeeventyr for barn og voksne</title>
+
+      <!--[if lte IE 8]>
+        <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+      <![endif]-->
+      <link rel="stylesheet" href="/style/style.css">
+      <script type="text/javascript">
+        var _gaq = _gaq || [];
+        _gaq.push(["_setAccount", "UA-XXXXXXX-X"]);
+        _gaq.push(["_trackPageview"]);
+
+        (function() {
+          var ga = document.createElement("script"); ga.type = "text/javascript"; ga.async = true;
+          ga.src = ("https:" == document.location.protocol ? "https://ssl" : "http://www") + ".google-analytics.com/ga.js";
+          var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ga, s);
+        })();
+      </script>
+
+    </head>';
+
+  return $output;
+}
+
+
+function printFooter() {
+  $output = "";
+
+  $output .= '
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
+
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+    </body>
+    </html>';
+
+  return $output;
+}
+
+
+
+# SAFE NORSK WORDS
+function safeNorsk ($word) {
+  $word = mb_strtolower($word, "UTF-8");
+  $word = str_replace(' ', '_', $word);
+  $word = str_replace('ø', 'oe', $word);
+  $word = str_replace('æ', 'ae', $word);
+  $word = str_replace('å', 'aa', $word);
+
+  return $word;
+}
 
 
 
 ?>
+
+

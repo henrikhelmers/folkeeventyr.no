@@ -205,6 +205,32 @@ a {
   font-size: 0;
   background: url(/style/pikselert.png) 50% 50% no-repeat; }
 
+.singlecategory {
+  padding-bottom: 30px;
+  text-align: center; }
+  .singlecategory a {
+    padding: 3px 0;
+    line-height: 1.1em;
+    display: block;
+    display: inline-block;
+    width: 160px;
+    vertical-align: bottom;
+    margin-right: 10px;
+    padding: 10px; }
+    .singlecategory a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 0 10px 5px rgba(255, 255, 255, 0.2); }
+    .singlecategory a:nth-child(3n) {
+      margin-right: 0; }
+    @media (max-width: 568px) {
+      .singlecategory a {
+        margin-right: 0; } }
+    .singlecategory a img {
+      padding: 0 10px; }
+    .singlecategory a span {
+      display: block;
+      height: 50px; }
+
 .category {
   padding-bottom: 30px;
   display: inline-block;

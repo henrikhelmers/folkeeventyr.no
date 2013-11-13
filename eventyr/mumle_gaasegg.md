@@ -1,5 +1,5 @@
 Mumle Gåsegg
-konger, Gamle-Erik
+konger, kjerringer
 
 Det var engang fem kjerringer som gikk på en åker og skar; alle var de
 barnløse, og alle ønsket de at de hadde seg et barn. Rett som det var,

@@ -1,5 +1,5 @@
 Kjerringa mot strømmen
-kjerringer
+kjerringer, mannfolk
 
 Det var engang en mann som hadde en kjerring, og hun var så tverr og
 vrang at det var ikke godt å være i lag med henne; mannen, han hadde nå

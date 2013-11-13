@@ -1,5 +1,5 @@
 God dag, mann! - Økseskaft
-mannfolk
+mannfolk, lensmannen
 
 Det var en gang en ferjemann som var så tunghørt at han hverken kunne
 høre eller samle det noen sa til ham. Han hadde en kjerring og to sønner

@@ -1,5 +1,5 @@
 Veslefrikk med fela
-Veslefrikk
+lensmannen
 
 Det var engang en husmann som hadde en eneste sønn, og denne gutten var
 skrøpelig og hadde måtelig helse, så han ikke orket å gå på arbeid. Han

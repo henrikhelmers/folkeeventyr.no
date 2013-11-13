@@ -1,5 +1,5 @@
 Den syvende far i huset
-ferdesmannen
+mannfolk
 
 Det var engang en mann som var ute å ferdes. Så kom han langt om lenge
 til en stor og vakker gård; det var en herregård så gild at den gjerne
