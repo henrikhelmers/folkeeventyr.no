@@ -65,7 +65,7 @@
       <div id="header">
         <div class="wrapper">
           <a href="/">
-            <img id="logo" src="/style/logo.png" alt="Logo">
+            <img id="logo" src="/style/logo.png" alt="folkeeventyr.no - tilbake til forsiden">
           </a>';
           if(!$frontpage and !$fourofour) {
             $output .= '<a id="ribbon" href="#related">
@@ -78,7 +78,7 @@
       <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-      <div class="eventyr wrapper">
+      <article class="eventyr wrapper">
         <div class="eventyr_deco">
           <div class="eventyr_deco_two">';
 
@@ -168,18 +168,16 @@
         <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-        <div class="eventyr wrapper">
+        <article class="eventyr wrapper">
           <div class="eventyr_deco">
             <div class="eventyr_deco_two">';
             if(!$frontpage) {
-              $output .= '
-              <div class="eventyr_header">';
                 if(!$fourofour) {
-                  $output .= "<img src='/eventyr/" . $storyImage . "' alt='Illustrasjonsfoto til eventyret.'>";
+                  $output .= "<figure class=\"storyimage\"><img src='/eventyr/" . $storyImage . "' alt='Illustrasjon til " . $storyTitle . ".'></figure>";
                 }
                 $output .= '<h1>' . $storyTitle . '</h1>';
                 if(!$fourofour) {
-                  $output .= '<div id="tags">
+                  $output .= '<aside id="tags">
                     et eventyr om ';
 
                     // LIST TAGS FOR CURRENT STORY
@@ -198,13 +196,12 @@
 
                     $output .= $taglist;
 
-                  $output .= '</div>';
+                  $output .= '</aside>';
                 }
 
-              $output .= '</div>';
-
               } else {
-                $output .= "<img src='/eventyr/" . $storyImage . "' alt='Illustrasjonsfoto til eventyret.'>";
+                $output .= "<figure class=\"storyimage\"><img src='/eventyr/" . $storyImage . "' alt='Trollet marsjerer nedover Karl Johans gate. Illustrasjon.'></figure>";
+                $output .= "<p class=\"intro\">Spennende norske folkeeventyr for store og små barn med illustrasjoner fra Asbjørnsen og Moe sin tid.</p>";
               }
 
               $output .= '<div class="audio">
@@ -224,6 +221,7 @@
             $output .= "<div class='category'>";
             $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
             $output .= StoryLinksByTag($tagpages, $tag, $stories);
+            $output .= "<div class=\"flourish\"></div>";
             $output .= "</div>";
           }
 
@@ -240,6 +238,8 @@
             $output .= "<div class='category'>";
             $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
             $output .= StoryLinksByTag($tagpages, $tag, $stories);
+            $output .= "<div class=\"flourish\"></div>";
+
             $output .= "</div>";
           }
 
@@ -259,6 +259,7 @@
             $output .= "<div class='category'>";
             $output .= "<a href='/" . safeNorsk($tag) . "/'><h3>Flere eventyr om " . $tag . "</h3></a>";
             $output .= StoryLinksByTag($currentStory["tags"], $tag,  $stories);
+            $output .= "<div class=\"flourish\"></div>";
             $output .= "</div>";
           }
 

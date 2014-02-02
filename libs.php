@@ -71,7 +71,7 @@ function printFooter() {
   $output .= '
           </div>
         </div>
-      </div>
+      </article>
     </div>
     <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
 
