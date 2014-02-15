@@ -1,5 +1,5 @@
 Mannen som skulle stelle hjemme
-kjerringer
+kjerringer, grisen
 
 Det var engang en mann som var så gretten og vill, og aldri syntes han
 at kjerringa gjorde nok i huset. Så kom han hjem en kveld i slåttonna og
