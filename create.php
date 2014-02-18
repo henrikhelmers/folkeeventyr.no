@@ -253,6 +253,9 @@
             <img class="separator" src="/style/end_deco.png" alt="Separator">
           </p>';
 
+          $output .= '<ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>';
+          $output .= '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>';
+
           $output .= "<div id='related'>";
 
           foreach($currentStory["tags"] as $tag) {
