@@ -65,6 +65,7 @@
       <div id="header">
         <div class="wrapper">
           <a href="/">
+            <span id="logotext">folkeeventyr.no</span>
             <img id="logo" src="/style/logo.png" alt="folkeeventyr.no - tilbake til forsiden">
           </a>';
           if(!$frontpage and !$fourofour) {
@@ -155,6 +156,7 @@
         <div id="header">
           <div class="wrapper">
             <a href="/">
+              <span id="logotext">folkeeventyr.no</span>
               <img id="logo" src="/style/logo.png" alt="Logo">
             </a>';
             if(!$frontpage and !$fourofour) {

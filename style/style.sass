@@ -56,15 +56,14 @@ body
     padding-top: 60px
     padding-left: 0
     padding-right: 0
-  +print
-    font-size: 14px
-    line-height: 22px
   +retina
-    #header
-      background-image: url("/style/leather_bg_2x.png")
-      background-size: 512px 114px
     .eventyr .separator
       width: 120px
+  +print
+    background: white
+    font-size: 14px
+    line-height: 22px
+    padding-top: 30px
 
 
 .wrapper
@@ -90,9 +89,20 @@ body
   +prefix(transition, height 0.2s)
   +mobile
     height: 75px
+  +retina
+    background-image: url("/style/leather_bg_2x.png")
+    background-size: 512px 114px
   +print
-    position: static
     background: none
+
+
+  #logotext
+    display: none
+    +print
+      display: block
+      text-align: center
+      padding-top: 20px
+
   #logo
     width: auto
     height: 55px
@@ -103,8 +113,8 @@ body
       height: 32px
       margin-top: 5px
     +print
-      height: 15px
-      float: right
+      display: none
+
   #ribbon
     position: absolute
     right: 20px
@@ -178,6 +188,8 @@ h1
   margin: 20px 0 5px 0
   text-align: center
   text-shadow: 0 0 10px rgb(155,123,76)
+  +print
+    text-shadow: none
 
 #tags
   color: #614f42
@@ -186,6 +198,8 @@ h1
   line-height: 1
   text-align: center
   text-transform: uppercase
+  +print
+    text-shadow: none
 
 
 .tekst
@@ -194,12 +208,14 @@ h1
     padding: 0
   p
     text-shadow: 0 0 8px rgb(155,123,76)
+    +print
+      text-shadow: none
+
     &:first-of-type:first-letter
       font: 80px/84px "Initials TFB"
       +prefix(font-smoothing, antialiased)
       float: left
       margin-right: 10px
-
 
 cite
   font-style: normal
@@ -239,6 +255,11 @@ a
   color: transparent
   font-size: 0
   background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAATBAMAAABb6UOYAAAAD1BMVEUAAAD/////AgoGlf8AzxhjxZh1AAAAAXRSTlMAQObYZgAAAHFJREFUeAG90cEJwzAQBMApYUtwCS7B/VeVz4kDB6RPckKw3L4GFq7L87hvJElIVFSTFSBdxrp++d6iWD9yEuXvIs2pg00kfQ+IzIu2q8UqdHiVMyItqmYjMrAavVpf8B3TohxFkkGRmmsTw6KKJM4iHzlzH6H9Ii3/AAAAAElFTkSuQmCC") 50% 50% no-repeat
+  +print
+    background: none
+    color: black
+    font-size: inherit
+    text-align: center
 
 .singlecategory
   padding-bottom: 30px
