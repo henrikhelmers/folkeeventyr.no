@@ -1,7 +1,7 @@
 Bamse Brakar
 reven, bjørnen, presten
 
-Det var en gang en bonde som reiste til fjells etter et løvlass til
+**Det var en gang** en bonde som reiste til fjells etter et løvlass til
 buskapen sin om vinteren. Da han kom til løvhesjene, rygget han sleden
 med hesten tett inntil, og gikk opp i hesja og tok til å velte løvkjerv
 ned på sleden. Men det var en bjørn i hesja, som hadde lagt seg i hi

@@ -1,8 +1,8 @@
 De tre kongsdøtre i berget det blå
 konger, prinsesser, troll
 
-Det var engang en konge og en dronning som ingen barn hadde, og det tok
-de seg så nær av at de nesten ikke hadde en glad stund.
+**Det var en gang** en konge og en dronning som ingen barn hadde, og det
+tok de seg så nær av at de nesten ikke hadde en glad stund.
 
 En dag sto kongen ute i svalen og så utover de store jordene sine og alt
 han eide. Det var nok, og vel så det; men han syntes ikke han kunne ha
@@ -12,7 +12,7 @@ gikk og ba om litt i Guds navn. Hun hilste og neide seg, og spurde hva
 som feilte kongen, siden han så så uglad ut.
 
 "Det kan ikke du gjøre noe ved, kona mi!" sa kongen; "det nytter ikke
-åfortelle deg det."
+å fortelle deg det."
 
 "Det torde vel enda hende," sa tiggerkjerringa; "det skal ofte lite til,
 når lykka vil. Kongen tenker på det at han ingen arving har til land og

@@ -1,7 +1,7 @@
 Kvitebjørn kong Valemon
 prinsesser, konger
 
-Så var det en gang, som vel kunne være, en konge. Han hadde to døtre som
+**Så var det en gang**, som vel kunne være, en konge. Han hadde to døtre som
 var stygge og slemme, men den tredje var så ren og blid som klare dagen,
 og kongen og alle var glade i henne. Hun drømte en gang om en gullkrans,
 som var så deilig at hun kunne ikke leve om hun ikke fikk den. Men da

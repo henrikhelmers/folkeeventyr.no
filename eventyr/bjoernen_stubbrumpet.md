@@ -1,10 +1,8 @@
 Hvorfor bjørnen er stubbrumpet
 bjørnen
 
-Bjørnen møtte en gang reven, som kom luskende med et knippe fisk han
-hadde stjålet.
-
-"Hvor har du fått det fra?" spurte bjørnen.
+**Bjørnen møtte en gang** reven, som kom luskende med et knippe fisk han
+hadde stjålet. "Hvor har du fått det fra?" spurte bjørnen.
 
 "Jeg har vært ute og fisket, herr bjørn!" svarte reven.
 

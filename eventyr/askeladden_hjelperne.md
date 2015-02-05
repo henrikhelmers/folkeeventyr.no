@@ -1,7 +1,7 @@
 Askeladden og de gode hjelperne
 Askeladden, konger
 
-Det var en gang en konge, og den kongen hadde hørt tale om et skip som
+**Det var en gang** en konge, og den kongen hadde hørt tale om et skip som
 gikk like fort til lands som til vanns; så ville han også ha slikt et,
 og til den som kunne bygge det, lovte han ut kongsdatteren og halve
 kongeriket, og det lyste han opp på kirkebakken hele landet over. Det

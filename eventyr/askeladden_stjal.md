@@ -1,7 +1,7 @@
 Askeladden som stjal sølvendene til trollet
 Askeladden, troll, konger
 
-Det var en gang en fattigmann som hadde tre sønner. Da han døde, skulle
+**Det var en gang** en fattigmann som hadde tre sønner. Da han døde, skulle
 de to eldste sønnene dra ut i verden og friste lykken; men den yngste
 ville de slett ikke ha med seg. "Du da!" sa de, "du duger ikke til annet
 enn å sitte og grave i oska du."

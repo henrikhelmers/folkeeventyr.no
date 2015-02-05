@@ -1,7 +1,7 @@
 Mannen som skulle stelle hjemme
 kjerringer, grisen
 
-Det var engang en mann som var så gretten og vill, og aldri syntes han
+**Det var en gang** en mann som var så gretten og vill, og aldri syntes han
 at kjerringa gjorde nok i huset. Så kom han hjem en kveld i slåttonna og
 gren og bante så det lyste om ham.
 

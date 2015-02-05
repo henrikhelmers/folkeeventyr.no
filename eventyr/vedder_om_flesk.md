@@ -1,8 +1,8 @@
 De vedder om flesk og humlebol
 reven, bjørnen
 
-Om morgenen den andre dagen kom bjørnen gående over myra med en gjøgris:
-Mikkel satt høyt oppe på en stein ved myrbredden.
+**Om morgenen** den andre dagen kom bjørnen gående over myra med
+en gjøgris: Mikkel satt høyt oppe på en stein ved myrbredden.
 
 "God dag, bestefar," sa reven; "hva er det for godt du har der?" sa han.
 

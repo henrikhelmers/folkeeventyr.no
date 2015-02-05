@@ -1,10 +1,10 @@
 Den syvende far i huset
 mannfolk
 
-Det var engang en mann som var ute å ferdes. Så kom han langt om lenge
-til en stor og vakker gård; det var en herregård så gild at den gjerne
-kunne ha vært et lite slott. "Her skal det bli godt å få hvile ut," sa
-han ved seg selv, da han kom innenfor grinda. Tett ved sto en gammel
+**Det var en gang** en mann som var ute å ferdes. Så kom han langt om
+lenge til en stor og vakker gård; det var en herregård så gild at den
+gjerne kunne ha vært et lite slott. "Her skal det bli godt å få hvile ut,"
+sa han ved seg selv, da han kom innenfor grinda. Tett ved sto en gammel
 mann med grått hår og skjegg og hugg ved. "God kveld, far," sa
 ferdesmannen; "kan jeg få lånt hus i natt?"
 

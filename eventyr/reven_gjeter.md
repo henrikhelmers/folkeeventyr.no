@@ -1,7 +1,7 @@
 Reven som gjeter
 reven
 
-Det var engang en kone som skulle ut og leie gjeter. Så møtte hun en
+**Det var en gang** en kone som skulle ut og leie gjeter. Så møtte hun en
 bjørn.
 
 "Hvor skal du hen?" sa bjørnen.

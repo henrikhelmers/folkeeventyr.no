@@ -1,7 +1,7 @@
 De tre bukkene Bruse
 troll
 
-Det var engang tre bukker som skulle gå til seters og gjøre seg fete, og
+**Det var en gang** tre bukker som skulle gå til seters og gjøre seg fete, og
 alle tre så hette de Bukken Bruse. På veien var det en bro over en foss,
 som de skulle over, og under den broen bodde et stort, fælt troll, med
 øyne som tinntallerkener, og nese så lang som et riveskaft.

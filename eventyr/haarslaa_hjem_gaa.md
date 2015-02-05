@@ -1,7 +1,7 @@
 Hårslå, som aldri ville hjem gå
 kjerringer
 
-Det var engang en kjerring som hadde en gutt og en geit. Gutten hette
+**Det var en gang** en kjerring som hadde en gutt og en geit. Gutten hette
 Espen, og geita kalte de Hårslå. Men det var ikke riktig venner og vel
 forlikte de to; for geita var ugrei og vrang, så som geiter er, og aldri
 ville hun hjem gå til rette kveldsvordstid.

@@ -1,7 +1,7 @@
 Haren som hadde vært gift
 reven
 
-Det var engang en hare som var ute og gikk i det grønne. "Å, hurra, hei
+**Det var en gang** en hare som var ute og gikk i det grønne. "Å, hurra, hei
 og hopp!" skrek han, hoppet og sprang, og rett som det var, gjorde han
 et rundkast bortetter og sto på to-ben i groen.
 

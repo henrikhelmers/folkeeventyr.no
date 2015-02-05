@@ -1,8 +1,7 @@
 De skulle ha åker i sameie
 bjørnen, reven
 
-Det var engang bjørnen og reven skulle ha åker i sameie.
-
+**Det var en gang** bjørnen og reven skulle ha åker i sameie.
 De hadde en liten bråte oppi skogen, og det første året sådde de rug.
 
 "Nå får vi dele som rett er," sa Mikkel; "vil du ha rota, så tar jeg

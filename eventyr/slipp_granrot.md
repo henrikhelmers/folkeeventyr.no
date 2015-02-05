@@ -1,7 +1,7 @@
 Slipp granrot og ta i revefot
 reven, bjørnen
 
-Det var engang en bjørn som satt i en solbakke og sov. I det samme kom
+**Det var en gang** en bjørn som satt i en solbakke og sov. I det samme kom
 det en rev luskende forbi og fikk se den.
 
 "Sitter du der og later deg, bestefar," sa reven. "Nå skal jeg spille

@@ -1,7 +1,7 @@
 Mumle Gåsegg
 konger, kjerringer, Gamle-Erik
 
-Det var engang fem kjerringer som gikk på en åker og skar; alle var de
+**Det var en gang** fem kjerringer som gikk på en åker og skar; alle var de
 barnløse, og alle ønsket de at de hadde seg et barn. Rett som det var,
 fikk de se et urimelig stort gås-egg, mest så stort som et mannshode.
 

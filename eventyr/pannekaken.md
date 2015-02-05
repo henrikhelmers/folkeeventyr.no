@@ -1,7 +1,7 @@
 Pannekaken
 grisen
 
-Det var engang en kone som hadde syv sultne unger, og dem stekte hun
+**Det var en gang** en kone som hadde syv sultne unger, og dem stekte hun
 pannekaker til. Det var råmelks-kake, den lå i pannen og este seg så
 tykk og god, og ungene sto omkring, og gamlefar satt og så på.
 

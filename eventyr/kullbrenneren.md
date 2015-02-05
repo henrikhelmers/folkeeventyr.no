@@ -1,7 +1,7 @@
 Kullbrenneren
 konger, presten
 
-Det var engang en kullbrenner som hadde en sønn, og han var også
+**Det var en gang** en kullbrenner som hadde en sønn, og han var også
 kullbrenner. Da faren var død, giftet sønnen seg, men han ville ikke ta
 seg noe til; skrøpelig var han til å passe mila også, og til sist ville
 ingen ha ham til å brenne kull mer. Men så hadde han fått brent en mile

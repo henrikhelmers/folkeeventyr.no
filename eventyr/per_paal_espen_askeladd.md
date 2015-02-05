@@ -1,7 +1,7 @@
 Per, Pål og Espen Askeladd
 Askeladden, konger
 
-Det var en gang en mann som hadde tre sønner, Per og Pål og Espen
+**Det var en gang** en mann som hadde tre sønner, Per og Pål og Espen
 Askeladd; men annet enn de tre sønnene hadde han ikke heller, for han
 var så fattig at han eide ikke nåla på kroppen, og derfor sa han titt og
 ofte til dem, at de fikk ut i verden og se å tjene sitt brød; hjemme hos

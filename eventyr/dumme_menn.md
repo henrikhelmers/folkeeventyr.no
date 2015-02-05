@@ -1,7 +1,7 @@
 Dumme menn og troll til kjerringer
 kjerringer, mannfolk
 
-Det var engang to kjerringer som trettet, så som kjerringer gjør iblant
+**Det var en gang** to kjerringer som trettet, så som kjerringer gjør iblant
 og da de ikke hadde annet å trette om, så tok de på å kjekle om mennene
 sine, om hvem som var den dummeste av dem. Dess lenger de trettet, dess
 argere ble de; til sist var de nære på å komme i luggen på hverandre,

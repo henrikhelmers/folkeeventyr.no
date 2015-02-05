@@ -1,7 +1,7 @@
 Smørbukk
 kjerringer
 
-Det var engang en kjerring som satt og bakte. Hun hadde en liten gutt,
+**Det var en gang** en kjerring som satt og bakte. Hun hadde en liten gutt,
 han var så tykk og fet og ville så gjerne ha god mat, og derfor kalte
 hun ham Smørbukk; og så hadde hun en hund de kalte Gulltann. Rett som
 det var, satte hunden i å gjø.

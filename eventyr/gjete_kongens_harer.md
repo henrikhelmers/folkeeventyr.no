@@ -1,7 +1,7 @@
 Gjete kongens harer
 Askeladden, konger, prinsesser
 
-Det var engang en livørsmann som hadde gitt opp gården sin til
+**Det var en gang** en livørsmann som hadde gitt opp gården sin til
 odelsmannen. Men han hadde tre sønner til, og de hette Per og Pål og
 Espen Askeladd. De gikk hjemme og ville ingenting ta seg til, for de
 hadde det for godt, og selv syntes de at de var for gode til allting, og

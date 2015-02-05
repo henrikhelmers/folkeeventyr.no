@@ -1,8 +1,8 @@
 Tommeliten
 konger, prinsesser
 
-Det var engang en kone som hadde en eneste sønn, og han var ikke lenger
-enn en tommelfinger; derfor kalte de ham også Tommeliten.
+**Det var en gang** en kone som hadde en eneste sønn, og han var ikke
+lenger enn en tommelfinger; derfor kalte de ham også Tommeliten.
 
 Da han var kommet til skjels år og alder, sa mor hans til ham at han
 skulle ut og fri; for nå syntes hun det var på tide han tok til å tenke

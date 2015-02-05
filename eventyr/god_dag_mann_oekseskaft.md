@@ -1,7 +1,7 @@
 God dag, mann! - Økseskaft
 mannfolk, lensmannen
 
-Det var en gang en ferjemann som var så tunghørt at han hverken kunne
+**Det var en gang** en ferjemann som var så tunghørt at han hverken kunne
 høre eller samle det noen sa til ham. Han hadde en kjerring og to sønner
 og en datter, og de brydde seg ikke om mannen, men levde lystig og vel,
 så lenge det var noe å leve av, og siden tok de på borg hos gjestgiveren

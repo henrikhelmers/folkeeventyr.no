@@ -1,7 +1,7 @@
 Kjerringa mot strømmen
 kjerringer, mannfolk
 
-Det var engang en mann som hadde en kjerring, og hun var så tverr og
+**Det var en gang** en mann som hadde en kjerring, og hun var så tverr og
 vrang at det var ikke godt å være i lag med henne; mannen, han hadde nå
 slett ingen utkomme med henne; det han ville, ville hun støtt tvert
 imot. Så var det en søndag utpå sommeren at mannen og konen gikk ut og

@@ -1,9 +1,9 @@
 Veslefrikk med fela
 lensmannen
 
-Det var engang en husmann som hadde en eneste sønn, og denne gutten var
-skrøpelig og hadde måtelig helse, så han ikke orket å gå på arbeid. Han
-hette Frikk, og litenvoren var han også, så kalte de ham Veslefrikk.
+**Det var en gang** en husmann som hadde en eneste sønn, og denne gutten
+var skrøpelig og hadde måtelig helse, så han ikke orket å gå på arbeid.
+Han hette Frikk, og litenvoren var han også, så kalte de ham Veslefrikk.
 
 Hjemme var det lite både å bite og brekke, så gikk far hans ut på bygda
 og ville feste ham bort til gjeter eller visergutt. Men det var ingen

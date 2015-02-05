@@ -1,7 +1,7 @@
 Mikkel vil smake hestekjøtt
 reven
 
-Så var det en dag som bjørnen lå og åt på en hest han hadde slått. Da
+**Så var det en dag** som bjørnen lå og åt på en hest han hadde slått. Da
 var Mikkel ute igjen, kom luskende og siklet på en godbit av
 hestekjøttet.
 

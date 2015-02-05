@@ -1,7 +1,7 @@
 Herreper
 troll, konger
 
-Det var engang et par fattige folk; de hadde ingenting uten tre sønner.
+**Det var en gang** et par fattige folk; de hadde ingenting uten tre sønner.
 Hva de to eldste het, vet jeg ikke, men den yngste het Per.
 
 Da foreldrene var døde, skulle barna arve dem, men det var ikke annet

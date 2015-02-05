@@ -1,7 +1,7 @@
 Reve-enka
 reven
 
-Det var engang en rev og en revefrue, som bodde langt inne i skogen i
+**Det var en gang** en rev og en revefrue, som bodde langt inne i skogen i
 revehuset. De var venner og vel forlikt, og levde godt i hop, som
 parfolk kan gjøre. Men så var det en dag reven hadde vært i hønsehuset
 til bonden, og der åt han rubb og stubb, og det var for mye for ham. Så

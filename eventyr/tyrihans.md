@@ -1,8 +1,8 @@
 Tyrihans som fikk kongsdatteren til å le
 konger, prinsesser
 
-Det var engang en konge som hadde en datter, og hun var så vakker at hun
-var navngjeten både vidt og bredt; men hun var så alvorlig av seg at hun
+**Det var en gang** en konge som hadde en datter, og hun var så vakker at
+hun var navngjeten både vidt og bredt; men hun var så alvorlig av seg at hun
 aldri kunne le, og så var hun så stor på det at hun sa nei til alle som
 kom og fridde til henne, og ikke ville hun ha noen, om de var aldri så
 gilde, enten det var prinser eller herremenn. Kongen var lei av dette

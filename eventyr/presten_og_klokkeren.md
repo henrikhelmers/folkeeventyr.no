@@ -1,7 +1,7 @@
 Presten og klokkeren
 konger, presten
 
-Det var engang en prest som var slik en børste at han skrek langt unna,
+**Det var en gang** en prest som var slik en børste at han skrek langt unna,
 når han så noen kom kjørende i møte med seg i alfarveien: "Av veien av
 veien, her kommer selve presten!"
 

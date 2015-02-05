@@ -1,7 +1,7 @@
 Reven snyter bjørnen for julekosten
 reven, bjørnen
 
-Bjørnen og reven hadde en gang kjøpt seg en smørholk i hop; den skulle
+**Bjørnen og reven** hadde en gang kjøpt seg en smørholk i hop; den skulle
 de ha til jul, og derfor gjemte de den under en tykk granbuske. Så gikk
 de et stykke bort og la seg i en solbakke til å sove. Da de hadde ligget
 en stund, reiste reven seg og ropte: "Ja!"...satte avsted, og like bort

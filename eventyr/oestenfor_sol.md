@@ -1,7 +1,7 @@
 Østenfor sol og vestenfor måne
 prinsesser
 
-Det var engang en fattig husmann, som hadde stua full av barn og ikke
+**Det var en gang** en fattig husmann, som hadde stua full av barn og ikke
 stort å gi dem, hverken av mat eller klær; vakre var de alle, men den
 vakreste var den yngste datteren, som var så vakker at det ikke var måte
 på det.

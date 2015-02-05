@@ -1,7 +1,7 @@
 Følgesvennen
 konger, troll
 
-Det var engang en bondegutt som drømte han skulle få en kongsdatter langt borti landene, og hun var så rød og hvit som melk og blod, og så rik at det aldri kunne bli ende på rikdommen hennes. Da han våknet, syntes han hun sto lys levende for ham enda, og han tykte hun var så fin og vakker at han kunne ikke være til om han ikke fikk henne. Så solgte han det han eide, og reiste ut i verden for å lete henne opp.
+**Det var en gang** en bondegutt som drømte han skulle få en kongsdatter langt borti landene, og hun var så rød og hvit som melk og blod, og så rik at det aldri kunne bli ende på rikdommen hennes. Da han våknet, syntes han hun sto lys levende for ham enda, og han tykte hun var så fin og vakker at han kunne ikke være til om han ikke fikk henne. Så solgte han det han eide, og reiste ut i verden for å lete henne opp.
 
 Han gikk langt og lenger enn langt, og om vinteren kom han til et land der alle allfarveiene lå ende bent ut og ikke gjorde noen bøyning. Da han hadde vandret rett fram et fjerding-års tid, kom han til en by, og utenfor kirkedøren der lå det en stor isklump som det sto et lik inni, og den spyttet hele kirkealmuen på da de gikk forbi den.
 

@@ -1,7 +1,7 @@
 Soria Moria slott
 prinsesser, troll
 
-Det var engang et par folk som hadde en sønn, og han hette Halvor. Like
+**Det var en gang** et par folk som hadde en sønn, og han hette Halvor. Like
 fra han var smågutt, ville han aldri ta seg noe til, men satt bare og
 raket i asken. Foreldrene satte ham bort i mange slags lære; men Halvor
 stanset ikke noensteds, for når han hadde vært borte i noen dager, rømte

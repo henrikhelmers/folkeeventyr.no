@@ -1,7 +1,7 @@
 Askeladden som kappåt med trollet
 Askeladden, troll
 
-Det var engang en bonde som hadde tre sønner; han var i små kår og
+**Det var en gang** en bonde som hadde tre sønner; han var i små kår og
 gammel og skrøpelig, og sønnene ville ikke ta seg noe til. Til gården
 hørte en stor, god skog, og den ville faren at guttene skulle hugge i,
 og se å få betalt unna noe på gjelden.
