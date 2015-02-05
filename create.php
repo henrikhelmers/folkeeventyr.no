@@ -6,8 +6,9 @@
   ini_set('display_errors',1);
   error_reporting(-1);
 
-  include("markdown.php");
-  include("libs.php");
+  include("libs/smartypants.php");
+  include("libs/markdown.php");
+  include("libs/libs.php");
 
   $sourceFolder = realpath("eventyr");
   $storyFiles = scandir($sourceFolder);
@@ -237,7 +238,12 @@
           $output .= "</div>";
         }
 
-        $output .= "<div class='raw'>" . SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) ) . "</div>";
+        $storytext = htmlentities($story);
+        $storytext = defineWords($storytext, $definitionList);
+        $storytext = SmartyPants($story);
+        $storytext = Markdown($storytext);
+
+        $output .= "<div class='raw'>" . $storytext . "</div>";
 
         if ($fourofour) {
 
