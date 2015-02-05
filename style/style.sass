@@ -14,16 +14,6 @@
   @media (max-width: 680px)
     @content
 
-@mixin gradient-top($top,$bottom)
-  background: -moz-linear-gradient(top, $top 0%, $bottom 100%)
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,$top), color-stop(100%,$bottom))
-  background: -webkit-linear-gradient(top, $top 0%,$bottom 100%)
-  background: -o-linear-gradient(top, $top 0%,$bottom 100%)
-  background: -ms-linear-gradient(top, $top 0%,$bottom 100%)
-  background: linear-gradient(top, $top 0%,$bottom 100%)
-  filter: "progid:DXImageTransform.Microsoft.Gradient(GradientType=0, startColorstr='#ie-hex-str($top)', endColorstr='#ie-hex-str($bottom)')"
-  -ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#ie-hex-str($top)', endColorstr='#ie-hex-str($bottom)')"
-
 @mixin prefix ($property, $value)
   -webkit-#{$property}: $value
   -moz-#{$property}: $value
@@ -59,8 +49,7 @@ body
     padding-left: 0
     padding-right: 0
   +retina
-    .eventyr .separator
-      width: 120px
+    background-size: 128px
   +print
     background: white
     font-size: 14px
@@ -81,6 +70,8 @@ body
 
 
 ::selection
+  background: rgba(#ff0, 0.3)
+::-moz-selection
   background: rgba(#ff0, 0.3)
 
 #header
@@ -130,7 +121,6 @@ body
       width: 33px
     +print
       display: none
-    &:hover
 
 .intro
   font-size: 1.1em
@@ -155,6 +145,9 @@ body
     border: none
     box-shadow: none
     background: none
+  +retina
+    background-size: 256px
+
   .eventyr_deco
     border: 1px dashed #a87d53
     border-color: rgba(128,73,26,0.3)
@@ -166,6 +159,7 @@ body
     +print
       border: none
       box-shadow: none
+
     .eventyr_deco_two
       padding: 30px 30px 30px 29px
       box-shadow: 0 0 5px 6px rgba(128,73,26,0.3), 0 0 20px 10px rgba(128,73,26,0.3) inset
@@ -188,9 +182,10 @@ img
 
 h1
   font-weight: normal
-  font-size: 2em
-  line-height: 1
-  margin: 30px 0 5px 0
+  font-size: 2.2em
+  line-height: 0.9
+  margin: 20px auto 10px auto
+  max-width: 9em
   text-align: center
   text-shadow: 0 0 10px rgb(155,123,76)
   +prefix(user-select, text)
@@ -201,7 +196,8 @@ h1
 #tags
   color: #614f42
   text-shadow: 0 0 6px rgb(155,123,76), 0 0 5px rgba(155,123,76, 0.5)
-  font-size: 0.8em
+  font-size: 0.75em
+  letter-spacing: 0.1em
   line-height: 1
   text-align: center
   text-transform: uppercase
@@ -222,12 +218,16 @@ h1
 
   .raw
     +prefix(user-select, text)
+
     p:first-of-type:first-letter
       font: 84px/83px "Initials TFB"
       +prefix(font-smoothing, antialiased)
       float: left
       margin-right: 6px
 
+    strong
+      text-transform: uppercase
+      font-weight: inherit
 a
   color: #403326
   text-decoration: none
@@ -248,6 +248,8 @@ a
   height: auto
   display: block
   margin: 10px auto 0 auto
+  +retina
+    width: 120px
 
 
 .pikselert
