@@ -60,7 +60,7 @@ Om en stund så møtte han fattigkjerringa.
 "Har du møtt noen hest og slede?" sa han til kjerringa.
 
 "Nei", sa kjerringa; "men jeg møtte presten nedpå her; han skulle visst
-i sognebud, for han fór så fort, og bondeskyss hadde 'n.\<(cite\>
+i sognebud, for han fór så fort, og bondeskyss hadde 'n.
 
 En stund etter møtte bonden reven.
 
