@@ -28,7 +28,7 @@ Den eldste ville i veien først; så strøk han av gårde, og da han kom til
 kongsgården, sa han til kongen at han ville nok friste å få
 kongsdatteren til å le.
 
-"Ja, det er vel nok," sa kongen, "men det kan visst lite nytte, min
+"Ja, det er vel nok", sa kongen, "men det kan visst lite nytte, min
 mann, for her har vært så mange som har prøvd seg; datter min er så
 sorgfull at det ikke nytter, og jeg ville nødig at flere skulle komme i
 ulykke."
@@ -49,7 +49,7 @@ han riktig svær.
 
 Ja, han dro da til kongsgården og sa han ville friste å få kongsdatteren
 til å le; det var ikke så rent ulikt enda, mente kongen; "men gud trøste
-deg, får du henne ikke til," sa han; "remmene skjærer vi bredere for
+deg, får du henne ikke til", sa han; "remmene skjærer vi bredere for
 hver som prøver seg."
 
 Skolemesteren strøk ut på tråkka; der stilte han seg opp utenfor vinduet
@@ -84,7 +84,7 @@ kongsgården, møtte han en gammel kjerring, som leide en gullgås.
 
 "God dag, bestemor!" sa Tyrihans. "Det var en ven fugl du har; og så
 gilde fjør da! Det lyser av dem lang vei; - hadde en slike fjør, kunne
-en slippe å spikke tyristikker," sa han.
+en slippe å spikke tyristikker", sa han.
 
 Kjerringa syntes vel så godt om fisken Tyrihans hadde i bøtta si, og sa
 at ville han gi henne fisken, skulle han få gullgåsa, og den var slik at
@@ -92,14 +92,14 @@ når noen rørte ved den, ble han hengende fast, bare en sa: "Vil du være
 med så heng på."
 
 Ja, det byttet ville Tyrihans gjerne gjøre. "Fugl er vel så bra som
-fisk," sa han med seg sjøl; "er den slik som du sier, kan jeg gjerne
-bruke den til fiskekrok," sa han til kjerringa, og var vel fornøyd med
+fisk", sa han med seg sjøl; "er den slik som du sier, kan jeg gjerne
+bruke den til fiskekrok", sa han til kjerringa, og var vel fornøyd med
 gåsa. Han hadde ikke gått langt, før han møtte en gammel kjerring. Da
 hun så den fine gullgåsa, måtte hun bort og kramse på den. Hun gjorde
 seg så søt og lekker, og så ba hun Tyrihans om hun fikk lov til å klappe
 den pene gullgåsa hans.
 
-"Kan så," sa Tyrihans; "men du får ikke nappe fjøra av henne!"
+"Kan så", sa Tyrihans; "men du får ikke nappe fjøra av henne!"
 
 I det samme hun klappet på fuglen, sa han:
 

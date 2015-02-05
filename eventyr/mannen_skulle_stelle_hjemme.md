@@ -5,7 +5,7 @@ kjerringer, grisen
 at kjerringa gjorde nok i huset. Så kom han hjem en kveld i slåttonna og
 gren og bante så det lyste om ham.
 
-"Kjære vene, vær ikke så vond, far," sa kjerringa; "i morgen skal vi
+"Kjære vene, vær ikke så vond, far", sa kjerringa; "i morgen skal vi
 bytte arbeid; jeg skal gå med slåttekarene, så kan du stelle hjemme."
 
 Ja, det var mannen vel nøyd med, og det ville han gjerne.

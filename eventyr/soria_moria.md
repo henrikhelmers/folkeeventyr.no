@@ -42,14 +42,14 @@ nok best du går igjen, dersom ikke trollet skal sluke deg; for her bor
 et troll med tre hoder."
 
 "Jeg er like glad om han hadde fire òg, så skulle jeg ha lyst til å se
-den karen," sa gutten, "og jeg går ikke, jeg har ikke noe vondt gjort;
+den karen", sa gutten, "og jeg går ikke, jeg har ikke noe vondt gjort;
 men mat får du gi meg, for jeg er fælt sulten."
 
 Da Halvor hadde spist seg mett, sa prinsessen til ham at han fikk prøve
 om han kunne svinge sverdet som hang på veggen; nei, han kunne ikke
 svinge det, han kunne ikke løfte det engang.
 
-"Ja," sa prinsessen, "så får du ta deg en slurk av den flasken som
+"Ja", sa prinsessen, "så får du ta deg en slurk av den flasken som
 henger ved siden, for deg gjør trollet når han skal ut og bruke
 sverdet."
 
@@ -61,7 +61,7 @@ Rett som det var, kom trollet susende; Halvor bakom døren.
 "Huttetu! her lukter så kristen manns blod!" sa trollet, og satte hodet
 inn igjennom døren.
 
-"Ja, det skal du bli var," sa Halvor, og hugg alle hodene av det.
+"Ja, det skal du bli var", sa Halvor, og hugg alle hodene av det.
 
 Prinsessen ble så glad for det hun var frelst, at hun både danset og
 sang; men så kom hun til å tenkte på søstrene sine, og så sa hun: "Gi nå
@@ -73,7 +73,7 @@ Ja, så fortalte hun det; den ene var inntatt av et troll på et slott som
 var seks mil borte, og den andre var inntatt på et slott som var ni mil
 bortenfor det igjen.
 
-"Men nå," sa hun, "må du først hjelpe meg å få ut dette skrovet her."
+"Men nå", sa hun, "må du først hjelpe meg å få ut dette skrovet her."
 
 Ja, Halvor var så sterk; han subbet allting bort og gjorde det ryddig og
 rent i en ruff.
@@ -89,9 +89,9 @@ ikke hvor lenge det er siden jeg kom hit; men i all den tid har jeg ikke
 sett et kristent menneske. Det er nok best du ser å komme avsted igjen,
 for her bor et troll som har seks hoder."
 
-"Nei, jeg går ikke," sa Halvor, "om han så hadde seks til."
+"Nei, jeg går ikke", sa Halvor, "om han så hadde seks til."
 
-"Han tar og sluker deg levende," sa prinsessen.
+"Han tar og sluker deg levende", sa prinsessen.
 
 Men det hjalp ikke: Halvor ville ikke gå, han var ikke redd for trollet;
 men mat og drikke ville han ha, for han var sulten etter reisen.
@@ -99,10 +99,10 @@ men mat og drikke ville han ha, for han var sulten etter reisen.
 Ja, han fikk så mye han ville ha; men så ville prinsessen ha ham til ågå
 igjen.
 
-"Nei," sa Halvor, "jeg går ikke, for jeg har ikke noe vondt gjort, og
+"Nei", sa Halvor, "jeg går ikke, for jeg har ikke noe vondt gjort, og
 jeg har ikke noe å være redd for."
 
-"Han spør ikke etter det," sa prinsessen, "for han tar deg uten både lov
+"Han spør ikke etter det", sa prinsessen, "for han tar deg uten både lov
 og rett; men siden du ikke vil gå, så prøv om du kan svinge det sverdet
 som trollet bruker i krigen."
 
@@ -130,7 +130,7 @@ Hun sa nå like ens som de andre, at der ikke hadde vært kristne folk
 siden hun kom der, og ba ham gå igjen, for ellers slukte trollet ham
 levende; det hadde ni hoder, sa hun.
 
-"Ja, om det har ni til de ni, og enda ni til, så går ikke jeg," sa
+"Ja, om det har ni til de ni, og enda ni til, så går ikke jeg", sa
 Halvor og ga seg til å stå ved ovnen.
 
 Prinsessen ba ham så vakkert at han skulle gå, men Halvor ble ved sitt,
@@ -158,7 +158,7 @@ likte å være hos dem. Jo, det likte han nok, for de hadde jo nok å leve
 av, og han hadde det godt og vel i alle måter, men han stundet så hjem,
 for han hadde foreldre i live, og dem hadde han slik hug til å se igjen.
 Det mente de vel kunne la seg gjøre; "du skal komme uskadd både fram og
-tilbake igjen, dersom du vil lyde vårt råd," sa prinsessene. Ja, han
+tilbake igjen, dersom du vil lyde vårt råd", sa prinsessene. Ja, han
 skulle ikke gjøre annet enn det de ville. Så kledde de ham opp, så han
 ble så gild som en kongssønn, og så satte de en ring på fingeren hans,
 og den var slik at han kunne ønske seg både fram og tilbake med den; men
@@ -173,7 +173,7 @@ forfjamset og tok til både å bukke og neie.
 
 Halvor spurte om han ikke kunne bli der og få hus natten over.
 
-Nei, det kunne han slett ikke; "vi har det ikke slik," sa de, "vi har
+Nei, det kunne han slett ikke; "vi har det ikke slik", sa de, "vi har
 hverken det ene eller det andre som en sånn herre kan være tjent med;
 men det er best han går opp på gården; det er ikke lange stykket, han
 kan se skorsteinspipa herfra - der har de fullt opp av allting."
@@ -182,7 +182,7 @@ Halvor var ikke mye for det, han ville bli; men folkene ble ved sitt, at
 han skulle gå opp til gården, for der kunne han få både mat og drikke,
 mens de ikke hadde en stol å by ham å sitte på engang.
 
-"Nei," sa Halvor, "der opp vil jeg ikke før i morgen tidlig; la meg nå
+"Nei", sa Halvor, "der opp vil jeg ikke før i morgen tidlig; la meg nå
 få være her i natt, jeg kan da få sitte i peisen."
 
 Det kunne de da ikke si noe imot, og så satte Halvor seg i peisen og til
@@ -196,7 +196,7 @@ vandret, og ikke visste de enten han var død eller levende heller.
 
 "Kunne det ikke være meg da?" sa Halvor.
 
-"Det vet jeg visst," sa kjerringa og lettet på seg; "han Halvor var så
+"Det vet jeg visst", sa kjerringa og lettet på seg; "han Halvor var så
 lat og doven at han aldri gjorde noen verdens ting, og så var han så
 fillete at den ene filla slo den andre i svime på 'n; det kunne aldri
 blitt slik kar av han, som du er, far."
@@ -215,7 +215,7 @@ Hun gikk da føre og Halvor etter. Da hun kom der opp, fortalte hun at
 han Halvor var kommet hjem igjen, og nå skulle de bare se hvor gild han
 var; han så ut som en prins, sa hun.
 
-"Det vet jeg visst," sa jentene og slo på nakken, "han er vel den samme
+"Det vet jeg visst", sa jentene og slo på nakken, "han er vel den samme
 fillefanten han alltid har vært."
 
 I det samme kom Halvor inn, og så ble jentene så forfjamset at de glemte
@@ -226,7 +226,7 @@ før.
 
 "Ja, De har nå alltid syns De var så fine og vakre, De, at ingen kunne
 være liken Deres; men De skulle bare se den eldste prinsessen som jeg
-har frelst," sa Halvor; "mot henne ser De ut som gjeterjenter, og den
+har frelst", sa Halvor; "mot henne ser De ut som gjeterjenter, og den
 mellomste er enda vakrere; men den yngste, som er kjæresten min, er
 vakrere enn både sol og måne, gi de bare var her; så skulle De se!" sa
 Halvor.
@@ -234,7 +234,7 @@ Halvor.
 Han hadde ikke før sagt det, før de sto der; men da ble han så ille ved,
 for nå kom han i hug det de hadde sagt. På gården ble det både holdt
 gjestebud for prinsessene og gjort stas av dem; men de ville ikke bli
-der. "Vi vil ned til foreldrene dine," sa de til Halvor, "og så vil vi
+der. "Vi vil ned til foreldrene dine", sa de til Halvor, "og så vil vi
 ut og se oss om." Han fulgte da med dem. Så kom de til et stort vann
 utenfor gården. Tett ved vannet var det slik en vakker grønn bakke; der
 ville de sitte og hvile en stund, for de syntes det var så vakkert å
@@ -257,14 +257,14 @@ Tre hundre daler hadde han igjen; dem tok han i lommen og ga seg på
 veien. Da han hadde gått et stykke, møtte han en mann med en skikkelig
 hest; den ville han kjøpe, og tok på å tinge med mannen.
 
-"Ja, jeg har riktignok ikke tenkt å selge den," sa mannen, "men når vi
+"Ja, jeg har riktignok ikke tenkt å selge den", sa mannen, "men når vi
 kunne bli forlikt, så -"
 
 Halvor spurte da hva han ville ha for den.
 
 "Ikke mye har jeg gitt for den, og ikke mye er den verd heller; det er
 bra hest å ri på, men til å dra duger den ikke stort, men alltid så
-orker den nok matsekken din og deg også, når du går stykkomtil," sa
+orker den nok matsekken din og deg også, når du går stykkomtil", sa
 mannen.
 
 Til sist ble de da forlikt om prisen, og Halvor la sekken sin på hesten,
@@ -297,17 +297,17 @@ hun; "her har ikke vært kristne folk på over hundre år."
 Ja, Halvor fortalte da at han skulle til Soria Moria slott, og spurte om
 hun kjente veien dit.
 
-"Nei," sa kjerringa, "men rettnå kommer månen, så skal jeg spørre ham,
+"Nei", sa kjerringa, "men rettnå kommer månen, så skal jeg spørre ham,
 og han vet det nok, han må vel se det, for han skinner på allting."
 
 Da så månen sto lys og blank over tretoppene, gikk kjerringa ut. "Du
 måne! du måne!" skrek hun, "kan du vise meg veien til Soria Moria
 slott?"
 
-"Nei," sa månen, "det kan jeg ikke, for den gangen jeg skinte der, sto
+"Nei", sa månen, "det kan jeg ikke, for den gangen jeg skinte der, sto
 det en sky for meg."
 
-"Vent litt ennå," sa kjerringa til Halvor, "rettnå kommer vestenvinden;
+"Vent litt ennå", sa kjerringa til Halvor, "rettnå kommer vestenvinden;
 han vet det visst, for han guster og blåser i hver krok."
 
 "Nei! nei! har du hest også du?" sa kjerringa, da hun kom inn igjen; "å
@@ -318,11 +318,11 @@ med, dem skal du få for hesten, så komme du før til Soria Moria slott."
 
 Det var Halvor straks villig til, og kjerringa var så glad i hesten at
 hun var ferdig til å danse, "for nå kan jeg komme til å ri til kirken,
-jeg også," sa hun.
+jeg også", sa hun.
 
 Halvor hadde ingen ro på seg og ville straks avsted, men kjerringa sa
 det hadde ingen hast. "Legg deg på krakken du, og sov litt, for noen
-seng har vi ikke til deg," sa kjerringa; "jeg skal nok passe på når
+seng har vi ikke til deg", sa kjerringa; "jeg skal nok passe på når
 vestenvinden kommer."
 
 Rett som det var, så kom vestenvinden durende så det pep og knaket i
@@ -331,17 +331,17 @@ veggen. Kjerringa ut.
 "Du vestenvind! du vestenvind! kan du si meg veien til Soria Moria
 slott? Her er én som skal dit."
 
-"Ja, den vet jeg vel," sa vestenvinden, "nå skal jeg nettopp dit og
+"Ja, den vet jeg vel", sa vestenvinden, "nå skal jeg nettopp dit og
 tørke klær til bryllupet som skal stå; er han rask til bens, kan han
 være med meg."
 
 Halvor ut.
 
-"Du får skynde deg, vil du ha følge," sa vestenvinden, og avsted bar det
+"Du får skynde deg, vil du ha følge", sa vestenvinden, og avsted bar det
 langt bort over heier og åser og fjell og fjære, og Halvor hadde nok med
 åfølge.
 
-"Ja, nå har jeg ikke tid til å være med deg lenger," sa vestenvinden,
+"Ja, nå har jeg ikke tid til å være med deg lenger", sa vestenvinden,
 "for jeg skal bort og rive ned et røfte med granskog først, før jeg
 kommer til blekvollen og tørker klærne. Men når du går langs med
 åskanten, så kommer du til noen jenter som står og vasker klær, og da
@@ -349,8 +349,8 @@ har du ikke langt igjen til Soria Moria slott."
 
 En stund etter kom Halvor til jentene som sto og vasket, og de spurte om
 han ikke hadde sett noe til vestenvinden; han skulle komme dit og tørke
-klær til bryllupet. "Jo," sa Halvor, "han er bare borte og bryter ned et
-røfte med granskog, det varer ikke lenge før han er her," og så spurte
+klær til bryllupet. "Jo", sa Halvor, "han er bare borte og bryter ned et
+røfte med granskog, det varer ikke lenge før han er her", og så spurte
 han dem om veien til Soria Moria slott. De satte ham da på veien, og da
 han kom fram mot slottet, var det så fullt av hester og folk at det
 yrte. Men Halvor var så fillete og sundreven av det han hadde fulgt
@@ -363,7 +363,7 @@ riddere og svenner, så kom han da langt om lenge til Halvor også. Han
 drakk skålen, slapp ringen som prinsessen hadde satt på fingeren hans da
 han lå ved vannet, oppi glasset, og ba skjenkeren skulle hilse bruden og
 bære den fram til henne. Da sto prinsessen opp fra bordet med én gang.
-"Hvem har vel best fortjent å få en av oss," sa hun, "enten den som har
+"Hvem har vel best fortjent å få en av oss", sa hun, "enten den som har
 frelst oss, eller den som sitter brudgom?"
 
 Det kunne det ikke være mer enn én mening om, mente alle, og da Halvor

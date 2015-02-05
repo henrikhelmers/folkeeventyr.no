@@ -5,10 +5,10 @@ mannfolk
 lenge til en stor og vakker gård; det var en herregård så gild at den
 gjerne kunne ha vært et lite slott. "Her skal det bli godt å få hvile ut,"
 sa han ved seg selv, da han kom innenfor grinda. Tett ved sto en gammel
-mann med grått hår og skjegg og hugg ved. "God kveld, far," sa
+mann med grått hår og skjegg og hugg ved. "God kveld, far", sa
 ferdesmannen; "kan jeg få lånt hus i natt?"
 
-"Jeg er ikke far i huset," sa gamlingen; "gå inn i kjøkkenet og snakk
+"Jeg er ikke far i huset", sa gamlingen; "gå inn i kjøkkenet og snakk
 til far min!"
 
 Ferdesmannen gikk inn i kjøkkenet; der traff han en mann som var enda
@@ -16,7 +16,7 @@ eldre, og han lå på kne fremfor peisen og blåste på varmen.
 
 "God kveld, far, får jeg lånt hus i natt?" sa ferdesmannen.
 
-"Jeg er ikke far i huset," sa den gamle; "men gå inn og snakk til far
+"Jeg er ikke far i huset", sa den gamle; "men gå inn og snakk til far
 min; han sitter ved bordet i stua."
 
 Så gikk ferdesmannen inn i stua og snakket til den som satt ved bordet;
@@ -26,16 +26,16 @@ ristet og skalv, og leste i en stor bok, nesten som et lite barn.
 "God kveld, far, vil I låne meg hus i natt?" sa mannen.
 
 "Jeg er ikke far i huset; men snakk til far min, han som sitter i
-benken," sa mannen som satt ved bordet og hakket tenner og ristet og
+benken", sa mannen som satt ved bordet og hakket tenner og ristet og
 skalv.
 
 Så gikk ferdesmannen til ham som satt i benken, og han holdt på og
 skulle få seg en pipe tobakk: men han var så sammenkrøpen og ristet slik
 på hendene at han nesten ikke kunne holde på pipen.
 
-"God kveld, far," sa ferdesmannen igjen. "Kan jeg få lånt hus i natt."
+"God kveld, far", sa ferdesmannen igjen. "Kan jeg få lånt hus i natt."
 
-"Jeg er ikke far i huset," svarte den gamle sammenkrøpne kallen; "men
+"Jeg er ikke far i huset", svarte den gamle sammenkrøpne kallen; "men
 snakk til far min, som ligger i senga."
 
 Ferdesmannen gikk til sengen, og der lå en gammel, gammel kall, som det
@@ -43,7 +43,7 @@ ikke var noe annet levende å se på enn et par store øyne.
 
 "God kveld, far, kan jeg få lånt hus i natt?" sa ferdesmannen.
 
-"Jeg er ikke far i huset; men snakk til far min, som ligger i vogga," sa
+"Jeg er ikke far i huset; men snakk til far min, som ligger i vogga", sa
 kallen med de store øynene.
 
 Ja, ferdesmannen gikk til vuggen; der lå en eldgammel kall, så

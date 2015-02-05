@@ -23,15 +23,15 @@ møtte han en gammel mann, som var så kroket og gudnådslig.
 "Hvor skal du hen?" sa mannen.
 
 "Jeg skal bort i skogen og gjøre trau til far min, han liker ikke å ete
-i lag med oss andre," sa han Per.
+i lag med oss andre", sa han Per.
 
 "Trau skal det bli!" sa mannen.
 
 "Hva har du i sekken din?" spurte mannen.
 
-"Møkk," sa han Per.
+"Møkk", sa han Per.
 
-"Møkk skal det bli," sa mannen.
+"Møkk skal det bli", sa mannen.
 
 Så strøk han Per bort i eikeskogen og hugg og tømret alt det han vant;
 men alt han hugg, og alt han tømret, så ble det ikke annet enn trau og
@@ -50,13 +50,13 @@ gudnådslig.
 "Hvor skal du hen?" sa mannen.
 
 "Å, jeg skal bort i skogen og gjøre grisetrau til den vesle grisungen
-vår," sa han Pål.
+vår", sa han Pål.
 
 "Grisetrau skal det bli!" sa mannen.
 
 "Hva har du i sekken din?" spurte mannen.
 
-"Møkk," sa han Pål.
+"Møkk", sa han Pål.
 
 "Møkk skal det bli!" sa mannen.
 
@@ -70,9 +70,9 @@ den mot en stubbe, tok øksen og strøk av skogen og hjem med det samme.
 
 Da Pål var kommet hjem, ville Askeladden i veien og ba moren om niste.
 "Kanskje kunne jeg være kar til å få bygd skipet og vinne kongsdatteren
-og halve riket," sa han.
+og halve riket", sa han.
 
-"Ja, det var likt til det," sa moren; "du som aldri gjør annet enn å
+"Ja, det var likt til det", sa moren; "du som aldri gjør annet enn å
 rote og rake i oska! Nei, du får ikke noen niste!" sa kjerringa.
 
 Askeladden ga seg ikke for det, han ba så lenge at han fikk lov til
@@ -85,18 +85,18 @@ kroket og ussel og gudnådslig.
 "Hvor skal du hen?" sa mannen.
 
 "Å, jeg skulle til skogs, om det kunne høve seg, og bygge skip som går
-like godt til vanns som til lands," sa Askeladden; "for kongen har lyst
+like godt til vanns som til lands", sa Askeladden; "for kongen har lyst
 opp at den som kan bygge et slikt skip, skal få kongsdatteren og halve
-riket," sa han.
+riket", sa han.
 
 "Hva har du i sekken din?" spurte mannen.
 
-"Å, det er ikke stort å tale om, det skulle nå være niste," svarte
+"Å, det er ikke stort å tale om, det skulle nå være niste", svarte
 Askeladden.
 
-"Gir du meg litt av nista di, skal jeg hjelpe deg," sa mannen.
+"Gir du meg litt av nista di, skal jeg hjelpe deg", sa mannen.
 
-"Gjerne det," sa Askeladden, "men det er ikke annet enn to havrelefser
+"Gjerne det", sa Askeladden, "men det er ikke annet enn to havrelefser
 og en doven øltår."
 
 Det var det samme hva det var; bare han fikk det, skulle han nok hjelpe
@@ -108,7 +108,7 @@ har gjort det, kan du legge deg til å sove." Ja, Askeladden gjorde som
 han sa, han la seg til å sove, og i søvne syntes han han hørte det hugg
 og hamret og tømret og saget og snekret, men våken kunne han ikke bli
 før mannen vekket ham; da sto skipet fullt ferdig jevnsides med eika.
-"Nå skal du stige oppi, og alle dem du møter, skal du ta med deg," sa
+"Nå skal du stige oppi, og alle dem du møter, skal du ta med deg", sa
 kallen. Ja, Espen Askeladd takket for skipet, seilte avsted, og sa det
 skulle han gjøre.
 
@@ -120,7 +120,7 @@ Jo, han var så kjøttsulten at han aldri kunne få metta si, derfor var
 han nødt til å ete gråstein, sa han, og så ba han om han kunne få lov
 til åvære med på skipet.
 
-"Ja, vil du være med, så stig på," sa Askeladden.
+"Ja, vil du være med, så stig på", sa Askeladden.
 
 Ja, det ville han, og så tok han med noen store gråsteiner til niste.
 
@@ -130,11 +130,11 @@ pattet på en ture.
 "Hva er du for en?" sa Espen Askeladd, "og hva skal det være godt for at
 du ligger og patter på denne tønneturen?"
 
-"Å, når en ikke har tønna, får en ta til takke med turen," sa mannen;
-"jeg er så øltørst, så jeg aldri kan drikke meg mett på øl og vin," sa
+"Å, når en ikke har tønna, får en ta til takke med turen", sa mannen;
+"jeg er så øltørst, så jeg aldri kan drikke meg mett på øl og vin", sa
 han, og så ba han om han fikk lov til å være med på skipet.
 
-"Vil du være med, så stig på," sa Askeladden.
+"Vil du være med, så stig på", sa Askeladden.
 
 Ja, det ville han, han steg på og tok med seg turen for tørstens skyld.
 
@@ -147,7 +147,7 @@ bakken?" sa Espen Askeladd.
 "Jeg lyer etter graset, for jeg har slik hørsel at jeg hører det gror,"
 sa han, og så ba han om han fikk lov til å være med på skipet.
 
-Det var ikke nei til det. "Vil du være med, så stig oppi," sa
+Det var ikke nei til det. "Vil du være med, så stig oppi", sa
 Askeladden.
 
 Ja, det ville han, og han steg oppi, han også.
@@ -158,10 +158,10 @@ siktet.
 "Hva er du for en, og ha skal det være til at du står og sikter slik?"
 sa Askeladden.
 
-"Jeg ser så skarpt," sa han, "så jeg ratt kan skyte like til verdens
-ende," og så ba han om han fikk lov til å være med på skipet.
+"Jeg ser så skarpt", sa han, "så jeg ratt kan skyte like til verdens
+ende", og så ba han om han fikk lov til å være med på skipet.
 
-"Vil du være med, så stig på," sa Askeladden.
+"Vil du være med, så stig på", sa Askeladden.
 
 Ja, det ville han, og steg opp.
 
@@ -171,11 +171,11 @@ ett ben, og det andre hadde han syv skippundslodder på.
 "Hva er du for en?" sa Askeladden, "og hva skal det være godt for at du
 farer og hopper på ett ben, og har syv skippundslodder på det andre?"
 
-"Jeg er så lettfør til å flyge," sa han. "Gikk jeg på begge føttene, kom
-jeg til verdens ende på mindre enn fem minutter," og så ba han om han
+"Jeg er så lettfør til å flyge", sa han. "Gikk jeg på begge føttene, kom
+jeg til verdens ende på mindre enn fem minutter", og så ba han om han
 fikk lov til å være med på skipet.
 
-"Vil du være med, så stig på," sa Askeladden.
+"Vil du være med, så stig på", sa Askeladden.
 
 Ja, det ville han, og steg opp i skipet til Askeladden og følgesvennene
 hans.
@@ -186,12 +186,12 @@ truten.
 "Hva er du for en?" sa Askeladden, "og hva skal det være godt for at du
 står slik og holder deg for truten?" sa han.
 
-"Å, jeg har syv somrer og femten vintrer i kroppen på meg," sa han, "så
+"Å, jeg har syv somrer og femten vintrer i kroppen på meg", sa han, "så
 jeg har vel bo å holde meg for truten; for slapp de ut alle sammen, så
-gjorde de kål på hele verden med det samme," sa han, og så ba han om han
+gjorde de kål på hele verden med det samme", sa han, og så ba han om han
 fikk lov å være med.
 
-"Vil du være med, så stig på," sa Askeladden.
+"Vil du være med, så stig på", sa Askeladden.
 
 Ja, han ville være med, og så steg han opp i skipet til de andre.
 
@@ -204,10 +204,10 @@ Kongen likte ikke dette noe videre, for Askeladden så ikke rar ut, han
 var både svart og sotet, og kongen ville nødig gi datter si til slik en
 fant. Så sa han han fikk vente litt; han kunne ikke få kongsdatteren før
 han hadde tømt en kjøttbu kongen hadde, med tre hundre tønner kjøtt;
-"det er det samme, kan du gjøre det til i morgen, skal du få henne," sa
+"det er det samme, kan du gjøre det til i morgen, skal du få henne", sa
 kongen.
 
-"Jeg får friste," sa Askeladden; "men jeg får vel lov til å ta med en av
+"Jeg får friste", sa Askeladden; "men jeg får vel lov til å ta med en av
 kameratene mine?"
 
 Ja, det kunne han få lov til, om han så ville ta dem alle seks, sa
@@ -224,12 +224,12 @@ Askeladden var både svart og sotet, og kongen syntes det var altfor ille
 at slik en fant skulle ha datter hans. Så sa han at han hadde en kjeller
 full med øl og gammel vin, tre hundre tønner av hvert slag, som han
 ville ha drukket opp først. "Og det er det samme, er du kar til å drikke
-dem opp til i morgen dette leite, så skal du få henne," sa kongen.
+dem opp til i morgen dette leite, så skal du få henne", sa kongen.
 
-"Jeg får friste," sa Askeladden; "men jeg får vel ta med meg en av
+"Jeg får friste", sa Askeladden; "men jeg får vel ta med meg en av
 kameratene mine?" sa han.
 
-"Ja, gjerne det," sa kongen; han mente han hadde så mye øl og vin at de
+"Ja, gjerne det", sa kongen; han mente han hadde så mye øl og vin at de
 skulle bli velberget alle syv.
 
 Askeladden tok med ham som pattet på turen og støtt var så øltørst, og
@@ -241,14 +241,14 @@ Om morgenen lukket de opp kjelleren, og med det samme strøk Askeladden
 inn til kongen, og sa han var ferdig med ølet og vinen, og nå fikk han
 vel datter hans, som han hadde lovt.
 
-"Ja, først får jeg ned i kjelleren og se," sa kongen, for han trodde det
+"Ja, først får jeg ned i kjelleren og se", sa kongen, for han trodde det
 ikke; da han kom ned i kjelleren, var det ikke annet enn tomme tønner.
 Men Askeladden var både svart og sotet, og kongen syntes det var ulikt å
 ha slik en måg. Så sa han det var det samme, kunne han skaffe vann fra
 verdens ende om ti minutter til prinsessens te, så skulle han få både
 henne og halve riket, for det var nå rent umulig, trodde han.
 
-"Jeg får friste," sa Askeladden.
+"Jeg får friste", sa Askeladden.
 
 Så fikk han fatt på ham som hinket på ett ben og hadde syv
 skippundslodder på det andre, og sa at han fikk spenne av loddene og
@@ -263,8 +263,8 @@ kongen var så velnøyd som han hadde fått en mark.
 Men så ropte Askeladden på ham som hørte graset gro, og sa han fikk lye
 etter hvor det ble av ham.
 
-"Han har sovnet ved brønnen," sa han; "jeg kan høre han snorker, og
-trollene lysker ham," sa han.
+"Han har sovnet ved brønnen", sa han; "jeg kan høre han snorker, og
+trollene lysker ham", sa han.
 
 Så ropte Askeladden på ham som skjøt like til verdens ende, og ba ham
 sette en kule i trollet. Ja, det gjorde han, han skjøt det midt i øyet;
@@ -277,13 +277,13 @@ vel kongsdatteren, det var vel ikke mer å snakke om det. Men kongen
 syntes han var svart og sotet nå som før, og likte ikke å ha ham til
 måg. Så sa kongen at han hadde tre hundre favner ved, som han skulle
 tørke korn med på badstua, "og det er det samme, er du kar til å sitte
-der og brenne opp den, så skal du få henne, det er ikke tvil om det," sa
+der og brenne opp den, så skal du få henne, det er ikke tvil om det", sa
 han.
 
-"Jeg får friste," sa Askeladden; "men jeg får vel lov til å ta med en av
+"Jeg får friste", sa Askeladden; "men jeg får vel lov til å ta med en av
 kameratene mine?"
 
-"Ja, om det så var alle seks," sa kongen, for han tenkte det skulle bli
+"Ja, om det så var alle seks", sa kongen, for han tenkte det skulle bli
 varmt nok til dem alle.
 
 Askeladden tok med ham som hadde de femten vintrene og de syv somrene i
@@ -303,7 +303,7 @@ siste like i fjeset på kongen, så det fløy opp en stor frostblemme.
 
 "Får jeg kongsdatteren nå?" sa Askeladden.
 
-"Ja, ta henne og ha henne og ta riket attpå," sa kongen. Da torde han
+"Ja, ta henne og ha henne og ta riket attpå", sa kongen. Da torde han
 ikke si nei lenger.
 
 Så holdt de bryllup og turte og dominerte og skjøt trollkjerringsmell.

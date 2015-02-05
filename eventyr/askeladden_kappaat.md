@@ -35,10 +35,10 @@ Da han hadde hugget en liten stund, kom trollet til ham og sa: "Dersom
 du hugger i min skog, skal jeg drepe deg!"
 
 Men gutten var ikke sen; han sprang bort i skogen etter osten og krystet
-den så mysa skvatt. "Tier du ikke still," skrek han til trollet, "skal
+den så mysa skvatt. "Tier du ikke still", skrek han til trollet, "skal
 jeg klemme deg, som jeg klemmer vannet av denne hvite steinen!"
 
-"Nei, kjære spar meg," sa trollet, "jeg skal hjelpe deg å hugge."
+"Nei, kjære spar meg", sa trollet, "jeg skal hjelpe deg å hugge."
 
 Ja, på det vilkår sparte gutten ham, og trollet var dyktig til å hugge,
 så de fikk felt og avhugget mange tylfter om dagen.
@@ -54,12 +54,12 @@ dem engang.
 Så sa gutten: "Det er ikke verdt å ta med disse fingerbølene; jeg går
 etter hele brønnen jeg."
 
-"Nei, kjære vene," sa trollet, "jeg kan ikke miste brønnen min; gjør du
+"Nei, kjære vene", sa trollet, "jeg kan ikke miste brønnen min; gjør du
 opp varme, skal jeg gå etter vann."
 
 Da han kom tilbake med vannet, kokte de opp en dugelig stor grautgryte.
 
-"Det er det samme," sa gutten, "vil du som jeg, skal vi kappete."
+"Det er det samme", sa gutten, "vil du som jeg, skal vi kappete."
 
 "Å ja!" svarte trollet; for det tenkte han alltid han skulle stå seg i.
 
@@ -69,14 +69,14 @@ skreppen var full, tok han opp tollekniven sin og rispet en flenge i
 skreppen. Trollet så på ham, men sa ikke noe.
 
 Da de hadde ett en god stund til, la trollet bort skjeen. "Nei, nå orker
-jeg ikke mer," sa han.
+jeg ikke mer", sa han.
 
 "Du skal ete!" svarte gutten; "jeg er snaut halvmett enda, jeg. Gjør du
 som jeg gjorde, og skjær hull på magen, så eter du så mye du vil."
 
 "Men det gjør vel gruelig vondt?" spurte trollet.
 
-"Å, ikke noe å tale om," svarte gutten.
+"Å, ikke noe å tale om", svarte gutten.
 
 Så gjorde trollet som gutten sa, og så kan en vel vite han satte livet
 til. Men gutten tok alt det sølv og gull som i berget fans, og gikk hjem

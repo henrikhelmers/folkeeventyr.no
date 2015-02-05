@@ -11,7 +11,7 @@ sa han: "Tror du ikke jeg ble bedt i barsel da?"
 
 "Ja så. Hva hette barnet?" spurte bjørnen.
 
-"Tatt-på," sa reven.
+"Tatt-på", sa reven.
 
 Dermed la de seg til å sove igjen. Om en liten stund sprang reven opp
 igjen og ropte: "Ja!" og strøk avsted bort til smørholken. Den gangen åt
@@ -21,7 +21,7 @@ tror du?"
 
 "Hva hette barnet nå da?" sa bjørnen.
 
-"Halv-ett," svarte reven.
+"Halv-ett", svarte reven.
 
 Bjørnen syntes det var et rart navn, men han undret seg ikke lenge på
 det, før han gjespet og sov igjen; aldri før han hadde ligget en liten
@@ -35,7 +35,7 @@ og se til smøret; men da var det ett opp. Og så skyldte bjørnen på
 reven, og reven på bjørnen; den ene sa at den andre hadde vært borte i
 smørholken, mens han selv lå og sov.
 
-"Ja, ja," sa Mikkel, "vi skal snart få vite hvem av oss har stjålet
+"Ja, ja", sa Mikkel, "vi skal snart få vite hvem av oss har stjålet
 smøret. Nå skal vi legge oss borti solbakken: den som da er fetest bak
 når vi våkner, han har stjålet det."
 

@@ -39,11 +39,11 @@ var en bratt hei; så hørte de noe som hugg og hugg oppe i heia.
 
 "Jeg undres hva det er som hugger oppe i heia, jeg?" sa Espen Askeladd.
 
-"Du er nå støtt så klok med undringene dine du," sa han Per og han Pål;
+"Du er nå støtt så klok med undringene dine du", sa han Per og han Pål;
 "det er da noe å undre seg over også, at det står en vedhugger og
 knarter oppi heia!"
 
-"Jeg har nok moro av å se hva det er likevel jeg," sa Espen Askeladd, og
+"Jeg har nok moro av å se hva det er likevel jeg", sa Espen Askeladd, og
 dermed gikk han.
 
 "Å ja, er du slikt et barn, har du godt av å lære å gå med!" ropte
@@ -54,15 +54,15 @@ han det var en øks som sto og hugg og hugg på en furulegg.
 "God dag?" sa Espen Askeladd; "står du her og hugger?"
 
 "Ja nå har jeg stått her og hugget i mange lange tider og ventet på
-deg," svarte øksen.
+deg", svarte øksen.
 
-"Ja ja, her er jeg," sa Espen, han tok øksen og slo den av skaftet og
+"Ja ja, her er jeg", sa Espen, han tok øksen og slo den av skaftet og
 stappet både øks og skaft i skreppa.
 
 Da han kom ned igjen til brødrene sine, ga de seg til å le og gjøre narr
 av ham. "Hva var det for noe rart du fikk se oppi heia da?" sa de.
 
-"Å det var bare en øks vi hørte," sa Espen.
+"Å det var bare en øks vi hørte", sa Espen.
 
 Da de så hadde gått en stund igjen, kom de under en berghammer; oppi den
 hørte de noe hakket og grov.
@@ -70,10 +70,10 @@ hørte de noe hakket og grov.
 "Jeg undres hva det er som hakker og graver oppunder denne berghammeren
 jeg?" sa Espen Askeladd.
 
-"Du er nå så klok til å undre deg du," sa han Per og han Pål igjen; "har
+"Du er nå så klok til å undre deg du", sa han Per og han Pål igjen; "har
 du aldri hørt fuglene hakke og pikke på trærne før?"
 
-"Ja, men jeg har nok moro av å se hva det er, likevel jeg," sa Espen, og
+"Ja, men jeg har nok moro av å se hva det er, likevel jeg", sa Espen, og
 alt de lo og gjorde narr av ham, så brydde han seg ikke om det, han la
 avsted opp imot berghammeren, og da han kom oppunder, så han det var et
 grev som sto og hakket og grov.
@@ -81,16 +81,16 @@ grev som sto og hakket og grov.
 "God dag!" sa Espen Askeladd; "står du her og hakker og graver så
 alene?"
 
-"Ja, jeg gjør det," sa grevet; "nå har jeg stått her og hakket og gravet
+"Ja, jeg gjør det", sa grevet; "nå har jeg stått her og hakket og gravet
 i mange lange tider og ventet på deg, " sa det.
 
-"Ja ja, her er jeg," sa Espen igjen, han tok grevet og slo det av
+"Ja ja, her er jeg", sa Espen igjen, han tok grevet og slo det av
 skaftet og gjemte det i skreppa, og så nedover til brødrene sine igjen.
 
 "Det var vel noe fælt rart du så oppunder berghammeren?" sa han Per og
 han Pål.
 
-"Å det var ikke noe videre, det var bare et grev vi hørte," sa Espen.
+"Å det var ikke noe videre, det var bare et grev vi hørte", sa Espen.
 
 Så gikk de et godt stykke sammen igjen, til de kom til en bekk; tørste
 var de nå alle tre, etter det de hadde gått så langt, og så la de seg
@@ -102,7 +102,7 @@ ned ved bekken og skulle drikke.
 Hvor bekken kommer ifra? Har du aldri sett vannet renne opp av en olle i
 jorda da?"
 
-"Ja, men jeg har nok lyst til å se hvor det kommer fra likevel jeg," sa
+"Ja, men jeg har nok lyst til å se hvor det kommer fra likevel jeg", sa
 Espen; han avsted oppmed bekken, og alt brødrene ropte på ham og lo av
 ham, så hjalp det ikke; han gikk sin gang.
 
@@ -112,19 +112,19 @@ et stykke fram, fikk han se en valnøtt; fra den sildret vannet ut.
 "God dag!" sa Espen igjen, "ligger du her og sildrer og renner så
 alene?"
 
-"Ja, jeg gjør det," sa valnøtten; "her har jeg ligget og sildret og rent
+"Ja, jeg gjør det", sa valnøtten; "her har jeg ligget og sildret og rent
 i mange lange tider og ventet på deg."
 
-"Ja ja, her er jeg," sa Espen; han tok en mosedott og dyttet i hullet,
+"Ja ja, her er jeg", sa Espen; han tok en mosedott og dyttet i hullet,
 så vannet ikke kunne komme ut, og så la han valnøtten i skreppa og satte
 nedetter til brødrene sine igjen.
 
 "Nå har du vel sett hvor vannet kommer fra? Det ser vel fælt rart ut,
 kan jeg tenke?" gjønte han Per og han Pål.
 
-"Å, det var bare et hull det rant ut av," sa Espen, og så lo de andre to
+"Å, det var bare et hull det rant ut av", sa Espen, og så lo de andre to
 og gjorde narr av ham igjen, men Espen Askeladd brydde seg ikke om det;
-"jeg hadde nå moro av å se det likevel," sa han.
+"jeg hadde nå moro av å se det likevel", sa han.
 
 Da de så hadde gått et stykke igjen, kom de til kongsgården; men da alle
 i kongeriket hadde fått høre at de kunne vinne kongsdatteren og halve
@@ -148,10 +148,10 @@ syntes han kunne lært å ta seg i vare.
 Så ville Espen Askeladd til.
 
 "Vil du endelig se ut som en merket sau, skal vi gjerne klippe av deg
-ørene med en gang, så slipper du å bry deg," sa kongen, han var sint på
+ørene med en gang, så slipper du å bry deg", sa kongen, han var sint på
 ham for brødrenes skyld.
 
-"Jeg hadde nok moro av å prøve først likevel," sa Espen, og det måtte
+"Jeg hadde nok moro av å prøve først likevel", sa Espen, og det måtte
 han da få lov til.
 
 Han tok opp øksen av skreppa og skjeftet den på skaftet igjen. "Hugg

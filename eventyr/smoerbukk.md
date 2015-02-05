@@ -6,13 +6,13 @@ han var så tykk og fet og ville så gjerne ha god mat, og derfor kalte
 hun ham Smørbukk; og så hadde hun en hund de kalte Gulltann. Rett som
 det var, satte hunden i å gjø.
 
-"Spring ut, du Smørbukken min," sa kjerringa, "og se etter hvem det er
+"Spring ut, du Smørbukken min", sa kjerringa, "og se etter hvem det er
 Gulltann gjør på."
 
 Så sprang gutten ut, og kom inn igjen og sa: "Å Gud bære meg, det kommer
 en stor, lang haugkjerring, med hodet under armen og en sekk på ryggen."
 
-"Spring under bakstefjøla og gjem deg," sa mor hans.
+"Spring under bakstefjøla og gjem deg", sa mor hans.
 
 Så kom det store trollet inn.
 
@@ -22,21 +22,21 @@ Så kom det store trollet inn.
 
 "Er ikke han Smørbukk hjemme i dag?" spurte trollet.
 
-"Nei, han er i skogen med far sin og veider ryper," svarte moren.
+"Nei, han er i skogen med far sin og veider ryper", svarte moren.
 
 "Det var troll det da!" sa haugkjerringa; "jeg har slik en fin liten
 sølvkniv jeg ville gitt 'n."
 
 "Pip, pip, her er jeg!" sa Smørbukk under bakstefjøla, og kom fram.
 
-"Jeg er så gammal og stiv i ryggen," sa trollet. "Du får smette ned i
+"Jeg er så gammal og stiv i ryggen", sa trollet. "Du får smette ned i
 sekken og ta 'n opp sjøl."
 
 Da Smørbukk vel var kommet nedi, slengte trollet sekken på ryggen og la
 på dør. Men da de hadde kommet et stykke på veien, ble trollet trett og
 spurte: "Hvor langt er det bort å sove?"
 
-"En halv fjerding," svarte Smørbukk.
+"En halv fjerding", svarte Smørbukk.
 
 Så satte trollet sekken fra seg ved veien og reiste bortigjennom
 småskogen for seg selv og la seg til å sove. Imens passet Smørbukk seg,
@@ -45,17 +45,17 @@ tyrirot isteden, og strøk hjem til mor sin. Da trollet kom hjem og fikk
 se hva hun hadde i sekken, ble hun fælt sint.
 
 Dagen etter satt kjerringa og bakte igjen. Rett som det var, tok hunden
-til å gjø. "Spring ut, du Smørbukken min," sa hun, "og se etter hva det
+til å gjø. "Spring ut, du Smørbukken min", sa hun, "og se etter hva det
 er Gulltann gjør på."
 
 "Å nei, å nei, det stygge beistet da!" sa Smørbukk; "nå kommer hun
 igjen, med hodet under armen og en stor sekk på ryggen."
 
-"Spring under bakstefjøla og gjem deg," sa mor hans.
+"Spring under bakstefjøla og gjem deg", sa mor hans.
 
 "God dag!" sa trollet; "er han Smørbukk hjemme i dag?"
 
-"Neimen er han ikke," sa moren, "han er på skogen med far sin og veider
+"Neimen er han ikke", sa moren, "han er på skogen med far sin og veider
 ryper."
 
 "Det var troll det!" sa haugkjerringa, "for jeg har en vakker liten
@@ -63,14 +63,14 @@ sølvgaffel jeg ville gitt 'n."
 
 "Pip, pip, her er jeg!" sa Smørbukk og kom fram.
 
-"Jeg er så stiv i ryggen," sa trollet, "du får smette ned i sekken og ta
+"Jeg er så stiv i ryggen", sa trollet, "du får smette ned i sekken og ta
 'n sjøl." Da Smørbukk vel var kommet i sekken, slengte trollet den på
 ryggen og la av gårde.
 
 Da de hadde kommet et godt stykke på veien, ble hun trett og spurte:
 "Hvor langt er det bort å sove?"
 
-"En halv mil," svarte Smørbukk.
+"En halv mil", svarte Smørbukk.
 
 Så satte trollet ned sekken ved veien og gikk opp igjennom skogen og la
 seg til å sove. Mens trollet gjorde det, fikk Smørbukk hull på sekken,
@@ -88,12 +88,12 @@ det er Gulltann gjør på."
 Så sprang Smørbukk ut, og kom inn igjen og sa: "Å, jeje meg! Det er
 trollet som kommer igjen med hodet under armen og en sekk på ryggen."
 
-"Spring under bakstefjøla og gjem deg," sa mor hans.
+"Spring under bakstefjøla og gjem deg", sa mor hans.
 
 "God dag!" sa trollet og steg inn igjennom døren; "er han Smørbukk
 hjemme i dag?"
 
-"Neimen er han ikke," sa moren, "han er ute i skogen med far sin og
+"Neimen er han ikke", sa moren, "han er ute i skogen med far sin og
 veider ryper."
 
 "Det var troll det da!" sa haugkjerringa, "for jeg har slik en vakker
@@ -101,7 +101,7 @@ liten sølvskje jeg ville gitt 'n."
 
 "Pip, pip, her er jeg!" sa Smørbukk, og kom fram under bakstefjøla.
 
-"Jeg er så stiv i ryggen," sa haugkjerringa, "du får smette ned i sekken
+"Jeg er så stiv i ryggen", sa haugkjerringa, "du får smette ned i sekken
 og ta den sjøl."
 
 Da Smørbukk vel var kommet nedi, slengte trollet sekken på ryggen og la
@@ -116,7 +116,7 @@ til gjestebuds."
 Da sjølfolkene hadde reist, skulle datteren ta Smørbukk og slakte ham;
 men så visste hun ikke riktig hvordan hun skulle gjøre det.
 
-"Bi, så skal jeg vise deg hvordan du skal bære deg at, jeg," sa
+"Bi, så skal jeg vise deg hvordan du skal bære deg at, jeg", sa
 Smørbukk; "legg hodet ditt på krakken, skal du se."
 
 Hun gjorde så, hun stakkar, og Smørbukk tok øksen og hakket hodet av

@@ -33,7 +33,7 @@ de hadde reist langt og lenger enn langt, så spurte kvitbjørnen:
 "Ja, på min mors fang satt jeg mjukere, i min fars gård så jeg klarere,"
 sa hun.
 
-"Ja, så er du ikke den rette," sa kvitbjørnen, og jaget henne hjem
+"Ja, så er du ikke den rette", sa kvitbjørnen, og jaget henne hjem
 igjen.
 
 Neste torsdagen kom han igjen, og da gikk det like ens. Krigsmakten var
@@ -45,10 +45,10 @@ lenger enn langt, spurte kvitbjørnen:
 
 "Har du sett klarere, har du sittet mjukere?" sa han.
 
-"Ja," sa hun, "i min fars gård så jeg klarere, på min mors fang satt jeg
+"Ja", sa hun, "i min fars gård så jeg klarere, på min mors fang satt jeg
 mjukere."
 
-"Ja, så er du ikke den rette," sa kvitbjørnen, og jaget henne hjem
+"Ja, så er du ikke den rette", sa kvitbjørnen, og jaget henne hjem
 igjen.
 
 Den tredje torsdagskvelden kom han igjen. Da sloss han enda hardere enn
@@ -60,7 +60,7 @@ andre, om hun hadde sittet mjukere og sett klarere.
 
 "Nei, aldri!" sa hun.
 
-"Ja, du er den rette," sa han.
+"Ja, du er den rette", sa han.
 
 Så kom de til et slott, som var så gildt at det slottet far hennes
 hadde, var som den usleste husmannsplass i sammenligning med det. Der
@@ -103,34 +103,34 @@ jentunge.
 Kongsdatteren spurte om de hadde sett noe til Kvitebjørn kong Valemon.
 
 "Ja, han fór her i dag tidlig; men han fór så fort at du visst aldri tar
-ham igjen," sa de.
+ham igjen", sa de.
 
 Jentungen fór om og klipte og lekte seg med en gullsaks, som var slik at
 silkefillene og fløyelsremsene fløy om henne, bare hun klipe i luften.
 Der den var, manglet det aldri klær.
 
 "Men denne konen som skal fare så vidt og så vonde veier, hun må slite
-hardt," sa jentungen; "hun kunne trenge mer til denne saksen, hun enn
-jeg, til å klippe klær til seg," sa hun, og så ba hun om hun ikke fikk
+hardt", sa jentungen; "hun kunne trenge mer til denne saksen, hun enn
+jeg, til å klippe klær til seg", sa hun, og så ba hun om hun ikke fikk
 lov til ågi henne saksen. Jo, det skulle hun ha lov til.
 
 Så reiste kongsdatteren av gårde gjennom skogen, som det aldri ville bli
 noen ende på, både dagen og natten, og neste morgen kom hun til en stue
 igjen. Der var det også to kvinnfolk, en gammel kone og en jentunge.
 
-"God dag," sa kongsdatteren. "Har dere sett noe til Kvitebjørn kong
+"God dag", sa kongsdatteren. "Har dere sett noe til Kvitebjørn kong
 Valemon?" spurte hun.
 
 "Var det du som skulle hatt ham kanskje?" sa kjerringa. Det var da det.
 "Jo, han fór framom her i går; men han fór så fort at du aldri tar ham
-igjen," sa hun.
+igjen", sa hun.
 
 Jentungen gikk på gulvet og lekte med en flaske, som var slik at den
 skjenkte alt de ville ha, og der den var, manglet det aldri drikke.
 
 "Men denne stakkars kjerringa som skal fare så vidt og så vonde veier,
-tenker jeg kan bli tørst og lide mye annet vondt," sa jentungen; "hun
-kan trenge mer til denne flasken, hun enn jeg," sa hun, og så spurte hun
+tenker jeg kan bli tørst og lide mye annet vondt", sa jentungen; "hun
+kan trenge mer til denne flasken, hun enn jeg", sa hun, og så spurte hun
 om hun ikke fikk lov til å gi henne flasken. Jo, det skulle hun få.
 
 Så fikk kongsdatteren flasken, takket for seg og reiste av gårde igjen
@@ -138,15 +138,15 @@ bort gjennom den samme skogen, både den dagen og natten med. Tredje
 morgenen kom hun til en stue, og der var det også en gammel kone og en
 jentunge.
 
-"God dag," sa kongsdatteren.
+"God dag", sa kongsdatteren.
 
-"God dag igjen," sa kjerringa.
+"God dag igjen", sa kjerringa.
 
 "Har dere sett noe til Kvitebjørn kong Valemon?" sa hun.
 
 "Kanskje det var du som skulle hatt ham?" sa kjerringa. Ja, det var da
 det. "Jo, han fór framom her i går kveld; men han fór så fort at du
-aldri tar ham igjen," sa hun.
+aldri tar ham igjen", sa hun.
 
 Jentungen gikk på gulvet og lekte med en duk som var slik at når de sa
 til den: "Duk, bred deg og red deg med alle gode retter!" så gjorde den
@@ -154,7 +154,7 @@ det, og der den var, manglet det aldri godmat.
 
 "Men denne stakkars kjerringa som skal fare så vidt og så vonde veier,"
 sa jentungen, "hun kan komme til både å sulte og lide mye annet vondt,
-så hun kan trenge mer til denne duken enn jeg," sa hun, og så spurte hun
+så hun kan trenge mer til denne duken enn jeg", sa hun, og så spurte hun
 om hun ikke fikk lov til å gi henne duken. Det skulle hun ha lov til.
 
 Så tok kongsdatteren duken og takket for seg, og reiste av gårde langt
@@ -165,21 +165,21 @@ Det var en stue der også, og da hun kom inn, var det første hun sa:
 
 "God dag, har du sett om Kvitebjørn kong Valemon har faret denne veien?"
 
-"God dag igjen," sa kjerringa; "det var kanskje du som skulle hatt ham?"
+"God dag igjen", sa kjerringa; "det var kanskje du som skulle hatt ham?"
 sa hun. Det var da det. "Ja, han fór oppetter berget her for tre dager
-siden; men der kan ikke noe uflygende slippe opp," sa hun.
+siden; men der kan ikke noe uflygende slippe opp", sa hun.
 
 I denne stua var det så fullt av småbarn, og alle sammen hang de i
 stakken på mor si og skrek på mat. Kjerringa satte på varmen en gryte
 full med runde småstein. Kongsdatteren spurte hva det skulle være godt
 for. De var så fattige, sa kjerringa, at de hverken hadde mat eller
 klær, og det var så vondt å høre barna skrike etter matbeten; men når
-hun satte gryta på varmen og sa: "Nå er eplene snart kokt," så var det
+hun satte gryta på varmen og sa: "Nå er eplene snart kokt", så var det
 som det døyvde sulten, og de ga tål en stund, sa hun. Det varte ikke
 lenge før kongsdatteren fikk fram duken og flasken, det kan en nok vite,
 og da barna var mette og glade, klipte hun klær til dem med gullsaksen.
 
-"Ja," sa kjerringa i stua, "siden du har vært så hjertelig snill mot meg
+"Ja", sa kjerringa i stua, "siden du har vært så hjertelig snill mot meg
 og barna mine, så var det skam om ikke jeg gjorde det vi kan, for å
 friste å hjelpe deg oppover berget. Mannen min er riktig en mestersmed.
 Nå får du slå deg til ro til han kommer hjem, så skal jeg ha ham til å
@@ -203,7 +203,7 @@ hun ikke kunne få talt med henne. Nei, var det likt seg, det var da rent
 umulig. Så satte hun seg utenfor vinduet, og til å klippe med
 gullsaksen, så fløyels- og silkeklærne føk som i en snøkave. Da
 trollkjerringa fikk se det, ville hun kjøpe saksen; "for alt det
-skredderne strever, så monner det ikke," sa hun; "det er for mange som
+skredderne strever, så monner det ikke", sa hun; "det er for mange som
 skal kles opp."
 
 For penger var den ikke til fals, sa kongsdatteren; men hun skulle få
@@ -216,7 +216,7 @@ Den neste dagen gikk kongsdatteren utenfor vinduene igjen, og satte seg
 til å skjenke av flasken; det fosset som en bekk både med øl og med vin,
 og aldri ble den tom. Da trollkjerringa fikk se det, ville hun kjøpe
 den; for "alt det de strever med å brygge og brenne, så monner det ikke,
-det er for mange som skal ha drikke," sa hun. For penger var den ikke
+det er for mange som skal ha drikke", sa hun. For penger var den ikke
 til fals, sa kongsdatteren; men fikk hun lov til å sove med kjæresten
 hennes i natt, skulle hun få den. Ja, det kunne hun godt få, sa
 trollkjerringa; men hun ville selv svæve ham og selv vekke ham. Da han
@@ -229,11 +229,11 @@ kongsdatteren som skulle frelst ham.
 
 Den dagen gikk det like ens med duken som med saksen og flasken; da det
 var ved middagstid, gikk kongsdatteren utenfor slottet, tok fram duken
-og sa: "Duk, bred deg og red deg med alle gode retter," så var det mat,
+og sa: "Duk, bred deg og red deg med alle gode retter", så var det mat,
 og så det var nok til hundre mann; men kongsdatteren satte seg til bords
 alene. Da trollkjerringa fikk se duken, så ville hun kjøpe den; "for alt
 det de koker og steker, så monner det ikke; det er for mange munner som
-mat skal ha," sa hun. For penger er den ikke til fals, sa kongsdatteren;
+mat skal ha", sa hun. For penger er den ikke til fals, sa kongsdatteren;
 men fikk hun lov til å sove med kjæresten hennes i natt, skulle hun få
 den. Det kunne hun godt få, sa trollkjerringa; men selv ville hun svæve
 ham, og selv ville hun vekke ham og. Da han hadde lagt seg, kom hun med

@@ -11,15 +11,15 @@ det samme han rente forbi. Bamsen var ikke sen heller, han slo etter
 Mikkel, så han fikk tippen av den røde halen i labben sin; siden den tid
 har reven hvit haletipp.
 
-"Bi nå, Mikkel, og kom hit," sa bjørnen, "så skal jeg lære deg å fange
+"Bi nå, Mikkel, og kom hit", sa bjørnen, "så skal jeg lære deg å fange
 hest."
 
 Ja, det ville Mikkel gjerne lære, men han gikk ikke nærmere enn han
 trodde seg.
 
-"Når du ser det ligger en hest i en solbakke og sover," sa bjørnen, "så
+"Når du ser det ligger en hest i en solbakke og sover", sa bjørnen, "så
 skal du binde deg vel fast med taglet i rova, og hugge tennene i låret
-på hesten," sa han.
+på hesten", sa han.
 
 Det varte ikke lenge før reven fant seg en hest som lå og sov i
 solbakken, kan du vel vite, og så gjorde han som bjørnen hadde sagt, han

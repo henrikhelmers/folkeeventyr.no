@@ -5,11 +5,11 @@ konger, kjerringer, Gamle-Erik
 barnløse, og alle ønsket de at de hadde seg et barn. Rett som det var,
 fikk de se et urimelig stort gås-egg, mest så stort som et mannshode.
 
-"Jeg så det først," sa den ene.
+"Jeg så det først", sa den ene.
 
-"Jeg så det likså tidlig som du," skrek den andre.
+"Jeg så det likså tidlig som du", skrek den andre.
 
-Jagu vil jeg ha det, for jeg var den første som så det," svor den
+Jagu vil jeg ha det, for jeg var den første som så det", svor den
 tredje. Slik drev de på, og ble så usams om egget at de nesten ville i
 luggen på hverandre.
 
@@ -19,9 +19,9 @@ første ble liggende i åtte dager, og ruget og latet seg og gjorde ingen
 ting; imens måtte de andre træle for føa både til seg og henne. Det tok
 en av dem til å gi henne fantord for.
 
-"Du kom ikke ut av egget før du kunne pipe, du heller," sa hun som lå og
+"Du kom ikke ut av egget før du kunne pipe, du heller", sa hun som lå og
 ruget; "men dette tror jeg det snarere blir folk av, for jeg tykker det
-mumler: "Sild og velling, graut og mjølk" inni det alt i ett," sa hun;
+mumler: "Sild og velling, graut og mjølk" inni det alt i ett", sa hun;
 "nå kan du ligge i åtte daer, så skal vi byttes til å slepe føa i deg."
 
 Da den femte også hadde ligget i åtte dager, hørte hun tydelig det var
@@ -36,7 +36,7 @@ varte ikke lenge før han ble så grådig at han åt opp all den mat de
 hadde. Når de kokte seg et vellingfat eller en grautgryte som de tenkte
 de skulle ha nok av alle seks, så hvelvet ungen det i seg alt i hop. Så
 ville de ikke ha ham lenger. "Jeg har ikke kjent meg mett noe mål siden
-denne byttingen krøp ut av eggeskallet," sa en av dem, og da Mumle
+denne byttingen krøp ut av eggeskallet", sa en av dem, og da Mumle
 Gåsegg hørte at de andre samstemte i dette, så sa han han kunne gjerne
 reise sin vei; trengte ikke de til ham, så trengte ikke han til dem, og
 dermed strøk han av gårde.
@@ -49,7 +49,7 @@ det var stort eller smått, så stakk han det i lommen sin. Det varte ikke
 lenge før han var ferdig med det arbeidet, og så ville han vite hva han
 skulle gjøre mer.
 
-"Du får plukke ut den steinen av åkeren," sa mannen; "du kan da ikke
+"Du får plukke ut den steinen av åkeren", sa mannen; "du kan da ikke
 være ferdig før du tar på, veit jeg."
 
 Men Mumle Gåsegg tømte lommene sine, og kastet steinen i en haug. Da
@@ -60,7 +60,7 @@ husbondsfolk og tjenere, og enda var han ikke halvmett.
 
 Det var kar til arbeidsmann, men det var farlig kar til å ete også, for
 det var ingen bunn i ham, mente bonden. "Slik en arbeidsmann kunne ete
-en stakkars bonde fra gård og grunn før en visste ordet av det," sa han.
+en stakkars bonde fra gård og grunn før en visste ordet av det", sa han.
 
 Han hadde ikke mer arbeid til ham; det var best han gikk til
 kongsgården.
@@ -78,9 +78,9 @@ det varte ikke lenge før han hadde hugget opp alt som var der, både av
 vedfang og tømmer, både sagstokker og emningsved, og da han var ferdig
 med det, kom han og spurte hva han skulle ta på med nå.
 
-"Du kan hugge fra deg veden nå," sa de.
+"Du kan hugge fra deg veden nå", sa de.
 
-"Det er ikke mer å hugge av," sa Mumle Gåsegg.
+"Det er ikke mer å hugge av", sa Mumle Gåsegg.
 
 Det var uråd, mente gårdsfuten, og så ut i skålen. Men jo, Mumle Gåsegg
 hadde hugget opp alt i hop; det var blitt ved både av sagstokker og
@@ -105,7 +105,7 @@ kom dragende hjem med halve tømmerskogen, ble kongen både arg og redd,
 og så tenkte han han fikk vel fare varlig med ham, siden han var så
 sterk.
 
-"Det var ovleg til arbeidsmann," sa kongen; "men hvor mye eter du om
+"Det var ovleg til arbeidsmann", sa kongen; "men hvor mye eter du om
 gangen?" sa han, "for nå er du vel sulten."
 
 Når han skulle ha en dugelig graut, gikk det med tolv tønner mjøl, sa
@@ -121,10 +121,10 @@ ut til å rope inn folkene. Han ropte så det svarte i alle berg og åser;
 men de kom ikke fort nok, tykte han; så ble han usams med dem og slo i
 hjel tolv.
 
-"Han slo i hjel tolv," sa kongen, "og han eter for mange ganger tolv,
+"Han slo i hjel tolv", sa kongen, "og han eter for mange ganger tolv,
 men hvor mange arbeider du for?"
 
-"Det er for mange ganger tolv det òg," sa Mumle.
+"Det er for mange ganger tolv det òg", sa Mumle.
 
 Da han hadde fått mat, skulle han på låven og treske; så tok han unna
 mønsåsen og gjorde slagvoll av, og da taket ville til å falle ned av
@@ -144,8 +144,8 @@ Dess bedre er det, dess før blir jeg kvitt ham, tenkte kongen.
 Men en dyktig klubbe måtte han ha.
 
 De sendte bud til smeden; han smidde en på fem våger. "Den kunne være
-bra til å knekke nøtter med," sa Mumle Gåsegg. Så smidde han en på
-femten våger; "den kunne være god til å plugge sko med," sa Mumle. Ja,
+bra til å knekke nøtter med", sa Mumle Gåsegg. Så smidde han en på
+femten våger; "den kunne være god til å plugge sko med", sa Mumle. Ja,
 større kunne ikke smeden smi den med sine folk. Så la han til smia sjøl,
 Mumle Gåsegg, og laget en klubbe på femten skippund, og den måtte det
 hundre mann til åvende på stedet. Den syntes Mumle Gåsegg kunne gjøre
@@ -156,20 +156,20 @@ med skreppen på ryggen og klubben på nakken.
 Da han kom så langt at krigsfolkene fikk se ham, sendte de ut én som
 spurte om han ville ta imot dem.
 
-"Bi bare til jeg får ett," sa Mumle Gåsegg, og slengte seg i bakken og
+"Bi bare til jeg får ett", sa Mumle Gåsegg, og slengte seg i bakken og
 satte seg til å ete bak den store matskreppen.
 
 Men de kunne ikke bie, de ga seg til å skyte på ham med én gang, så det
 både regnet og haglet med riflekuler.
 
-"Denne krekebæra meter jeg ikke," sa Mumle Gåsegg, og la til å ete enda
+"Denne krekebæra meter jeg ikke", sa Mumle Gåsegg, og la til å ete enda
 mer; det bet hverken bly eller jern på ham, og matskreppen sto framfor
 ham og tok av for kulene, som en hel voll.
 
 Så tok de på å kaste bomber og skyte med kanoner. Han gren litt for hver
 trykk han fikk.
 
-"Å det nauer ikke," sa han. Men så fikk han en bombe i vrangstrupen.
+"Å det nauer ikke", sa han. Men så fikk han en bombe i vrangstrupen.
 
 "Tvi!" sa han og spyttet den ut igjen, og så kom det en lenkekule og
 gjorde vei i smør-esken, og en annen tok matbeten bort mellom fingrene
@@ -184,7 +184,7 @@ Da han kom hjem igjen og ville ha mer arbeid, ble kongen rent ille ved,
 for nå tenkte han han skulle ha vært kvitt ham. Han visste ingen annen
 råd enn å sende ham til helvete.
 
-"Du får fare til Gamle-Erik og kreve landskylden," sa han. Mumle Gåsegg
+"Du får fare til Gamle-Erik og kreve landskylden", sa han. Mumle Gåsegg
 av gårde, med skreppen på ryggen og klubben på nakken; han var ikke
 lenge om veien; men da han kom fram, var Gamle-Erik på overhøring. Det
 var ingen annen hjemme enn mor hans, og hun sa hun aldri hadde hørt tale
@@ -216,7 +216,7 @@ bergtoppen over på den andre, og Gamle-Erik var så het til å sette
 etter, at han rente like imot klubben og datt ned i dalen og brøt av den
 ene foten sin - der lå han.
 
-"Der har du landskylden," sa Mumle Gåsegg, da han kom til kongsgården,
+"Der har du landskylden", sa Mumle Gåsegg, da han kom til kongsgården,
 og slengte pengeskreppen bort til kongen så det braket i svalen.
 
 Kongen takket og låt vel, og lovet ham både god lønn og hjempass, om han
@@ -242,8 +242,8 @@ aldri hatt, for han brøt og slo i fjellet så berget revnet og
 storsteinen veltet utover som hus; men da han skulle hvile til middag og
 ta på det ene matlasset, så var det oppett alt sammen.
 
-"Jeg bruker å ha god mathug sjøl," sa Mumle, "men den som har vært her,
-er verre til å ete, for han har ett bein også," sa han.
+"Jeg bruker å ha god mathug sjøl", sa Mumle, "men den som har vært her,
+er verre til å ete, for han har ett bein også", sa han.
 
 Så gikk det den første dagen, og det gikk ikke bedre den andre. Den
 tredje dagen la han i veien og skulle bryte berg igjen, og tok med det
@@ -252,7 +252,7 @@ tredje matlasset, men da la han seg bak det, liksom han sov.
 Rett som det var, kom det ut av berget et troll med syv hoder, og ga seg
 til å smatte og ete på maten hans.
 
-"Nå er det laget til, nå skal jeg ete," sa trollet.
+"Nå er det laget til, nå skal jeg ete", sa trollet.
 
 "Det skal vi knabbes om!" sa Mumle og slo med klubben så hodene trillet
 av det.
@@ -263,11 +263,11 @@ havretønne.
 
 "Hvorfor eter du ikke av havretønna?" sa Mumle Gåsegg.
 
-"Fordi jeg ikke er god for å snu meg," sa hesten.
+"Fordi jeg ikke er god for å snu meg", sa hesten.
 
-"Jeg skal nok snu deg," sa Mumle.
+"Jeg skal nok snu deg", sa Mumle.
 
-"Slit heller av meg hodet," sa hesten.
+"Slit heller av meg hodet", sa hesten.
 
 Så gjorde han det, og da ble hesten til en vakker kar. Han sa han var
 bergtatt og omskapt til en hest av trollet, og han hjalp ham til å finne
@@ -310,7 +310,7 @@ lenge før det ble slik brak og larm som de skulle snudd opp ned på hele
 slottet. Døren fór opp på vid vegg, og han så ikke annet enn en gapende
 kjeft fra dørstokken opp til dørbjelken.
 
-"Der har du en jafs, smak på den," sa Mumle og kastet legdegutten i
+"Der har du en jafs, smak på den", sa Mumle og kastet legdegutten i
 gapet. "La meg så se hva du er for en, kanskje det er kjens folk?"
 
 Det var det; for det var Gamle-Erik som var ute. De tok til å spille
@@ -323,9 +323,9 @@ Gamle-Erik gi Mumle av det gullet og sølvet som var på slottet.
 Rett som det var, gikk varmen ut for dem, så de ikke kunne skjelne
 kortene fra hverandre.
 
-"Nå får vi hugge ved," sa Mumle, og hugg telgjeøksen i furukubben og
+"Nå får vi hugge ved", sa Mumle, og hugg telgjeøksen i furukubben og
 drev inn bleien, men vriompeisen var vrang og ville ikke kløvne straks,
-enda Mumle bendte og brøt med øksen. "De sier du skal være sterk," sa
+enda Mumle bendte og brøt med øksen. "De sier du skal være sterk", sa
 han til Gamle-Erik; "spytt i neven, hugg klørne i, bend og bryt og la
 meg se hva du duger til!" sa han.
 
@@ -338,7 +338,7 @@ ufred mer; og så måtte han love at han skulle bygge bro over sundet, så
 folk kunne fare over til alle årsens tider, og den skulle være ferdig
 når isen var gått.
 
-"Det var hardt," sa Gamle-Erik.
+"Det var hardt", sa Gamle-Erik.
 
 Men det var ingen annen råd; ville han løs, måtte han love det. Men han
 tinget på at han skulle ha den første sjel som fór over broen, den
@@ -352,7 +352,7 @@ småplukket ham, måtte han vasse i penger, før han kom fram til sengen;
 de lå i dynger og sekker til langt opp på veggen, og i sengen lå Mumle
 og snorksov.
 
-"Gud hjelpe både meg og datter mi," sa han, da han skjønte Mumle var lys
+"Gud hjelpe både meg og datter mi", sa han, da han skjønte Mumle var lys
 levende. Jo, allting var godt og vel gjort, det kunne ingen nekte; men
 det var ikke verdt å tale om bryllup før broen var ferdig, sa han.
 
@@ -367,9 +367,9 @@ som en diger furukubbe - og så red han over så det dundret i broen.
 "Hvor er sundtollen? Hvor har du sjela?" skrek Gamle-Erik.
 
 "Hun sitter inne i denne furukubben; vil du ha den får du spytte i neven
-og ta den," sa Mumle Gåsegg.
+og ta den", sa Mumle Gåsegg.
 
-"Nei, helles takk - tar hun ikke meg, tar ikke jeg henne," sa
+"Nei, helles takk - tar hun ikke meg, tar ikke jeg henne", sa
 Gamle-Erik; "en klemme har du fått meg i, du skal ikke få meg i en til,"
 sa han, og dermed fløy han like hjem til gamlemor si, og siden har han
 hverken vært hørt eller spurt der.

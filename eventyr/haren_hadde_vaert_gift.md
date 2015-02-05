@@ -8,24 +8,24 @@ et rundkast bortetter og sto på to-ben i groen.
 Så kom det en rev luskende.
 
 "God dag, god dag!" sa haren. "Jeg er så glad i dag, for det jeg har
-vært gift, skal du vite," sa haren.
+vært gift, skal du vite", sa haren.
 
-"Det var vel det da," sa reven.
+"Det var vel det da", sa reven.
 
 "Å, det var ikke så vel heller, for hun skåret hardt på hornene, og så
-var det et troll til kjerring jeg fikk," sa han.
+var det et troll til kjerring jeg fikk", sa han.
 
-"Det var ille det da," sa reven.
+"Det var ille det da", sa reven.
 
-"Å, det var ikke så ille heller," sa haren, "for jeg fikk rikdom med
+"Å, det var ikke så ille heller", sa haren, "for jeg fikk rikdom med
 henne, hun hadde en stue."
 
-"Det var da vel det," sa reven.
+"Det var da vel det", sa reven.
 
-"Å, det var ikke så vel heller," sa haren, "for stua brant opp, og alt
+"Å, det var ikke så vel heller", sa haren, "for stua brant opp, og alt
 det vi eide."
 
-"Det var da riktig ille," sa reven.
+"Det var da riktig ille", sa reven.
 
-"Å, det var ikke så ille enda," sa haren, "for hun brant opp kjerringa
+"Å, det var ikke så ille enda", sa haren, "for hun brant opp kjerringa
 med."

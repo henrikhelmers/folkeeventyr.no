@@ -9,7 +9,7 @@ hadde stjålet. "Hvor har du fått det fra?" spurte bjørnen.
 Så fikk bjørnen også lyst til å lære å fiske, og ba reven si hvordan han
 skulle bære seg at.
 
-"Det er en simpel kunst for deg," sa reven, "og den er snart lært. Du
+"Det er en simpel kunst for deg", sa reven, "og den er snart lært. Du
 skal bare gå ut på isen, hugge deg et hull og stikke rumpa nedi; og så
 må du holde den der bra lenge. Du må ikke bry deg om at det svir litt i
 den; det er når fisken biter; dess lenger du kan holde den der, dess mer

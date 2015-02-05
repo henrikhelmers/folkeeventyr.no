@@ -21,9 +21,9 @@ langt og lenger enn langt, kom han til en gammel kjerring, som hadde
 fått nesen sin klemt fast i en vedkubbe, og da han så hvordan hun rykket
 og slet for åkomme løs, ga han seg til å storle.
 
-"Stå ikke der og glis," sa kjerringa, "men kom og hjelp en gammal krok;
+"Stå ikke der og glis", sa kjerringa, "men kom og hjelp en gammal krok;
 jeg skulle knerte sund litt ved, så fikk jeg nesa mi nedi her, og så har
-jeg stått og rykt og slitt og ikke smakt matsmulen på hundre år," sa
+jeg stått og rykt og slitt og ikke smakt matsmulen på hundre år", sa
 hun.
 
 Men enda mer lo han Per, han syntes bare det var moro, og sa at når hun
@@ -83,12 +83,12 @@ Da han hadde gått langt og lenger enn langt, så han tok til å bli riktig
 sulten, kom han til den gamle kjerringa som sto med nesen i vedkubben og
 rykket og slet og ville løs.
 
-"God dag, gamlemor," sa Askeladden; "står du her og bryner nesa di, din
+"God dag, gamlemor", sa Askeladden; "står du her og bryner nesa di, din
 stakkars krok du er?" sa han.
 
-"Nå har ingen kalt meg mor på hundre år," sa kjerringa; "men kom nå og
+"Nå har ingen kalt meg mor på hundre år", sa kjerringa; "men kom nå og
 hjelp meg løs, og gi meg så litt å leve av, for jeg har ikke hatt mat i
-munnen i all den tiden; så skal jeg gjøre deg et morsstykke igjen," sa
+munnen i all den tiden; så skal jeg gjøre deg et morsstykke igjen", sa
 hun.
 
 Ja, han syntes nok hun skulle trenge til både mat og drikke da, sa Espen
@@ -102,7 +102,7 @@ Da de var ferdige med det, ga hun Askeladden en pipe, som var slik at
 når han blåste i den ene enden, så spredde det seg til alle kanter, det
 som han ville ha bort, og når han blåste i den andre, så sanket det seg
 i hop igjen; og om pipa ble borte eller kom fra ham, så fikk han den
-igjen, bare han ønsket den tilbake. "Det var mye til pipe," tenkte Espen
+igjen, bare han ønsket den tilbake. "Det var mye til pipe", tenkte Espen
 Askeladd.
 
 Da han kom til kongsgården, tok de ham til gjeter med én gang, det var
@@ -125,7 +125,7 @@ enden av pipa, så de fór til alle verdens kanter, og borte var de. Men
 da han kom fram på en gammel kølabonn, så blåste han i den andre enden
 på pipa, og før han visste ordet av det, var harene der og sto i rad og
 rekke, så han kunne se dem over som en tropp soldater på en
-ekserserplass. "Det var mye til pipe," tenkte Espen Askeladd. Så la han
+ekserserplass. "Det var mye til pipe", tenkte Espen Askeladd. Så la han
 seg til å sove borti en solbakke, og harene skjente og skjøtte seg selv
 til kveldstid; så blåste han dem sammen igjen, og kom fram til
 kongsgården med dem som med en saueflokk.
@@ -149,7 +149,7 @@ igjen.
 Det var en artig pipe, syntes stuepiken; hun skulle gjerne gi hundre
 daler for den, om han ville selge den, sa hun.
 
-"Ja, det er mye til pipe," sa Espen Askeladd; for penger var den ikke
+"Ja, det er mye til pipe", sa Espen Askeladd; for penger var den ikke
 til fals, men ville hun gi ham de hundre dalerne og en kyss for hver
 daler, så skulle hun få den, sa han.
 
@@ -166,7 +166,7 @@ skulle få fra ham pipa. Hun gjorde seg blid som en lerke, og så bød hun
 ham to hundre daler, om han ville selge henne pipa og si henne hvordan
 hun skulle bære seg at for å få den vel hjem med seg.
 
-"Ja, det er mye til pipe," sa Espen Askeladd; og den var ikke til fals,
+"Ja, det er mye til pipe", sa Espen Askeladd; og den var ikke til fals,
 sa han; men det var det samme, han fikk gjøre det for hennes skyld,
 ville hun gi ham to hundre daler og en kyss på kjøpet for hver daler, så
 skulle hun få pipa, og ville hun bli ved den, fikk hun passe vel på den,
@@ -195,7 +195,7 @@ men det gikk ikke henne det granne bedre enn de andre, for da hun skulle
 ta den fram, var pipa borte, og om kvelden kom Espen Askeladd drivende
 med kongens harer som med en tam saueflokk.
 
-"Det var skrap alt i hop," sa kongen; "jeg får nok i veien sjøl, skal vi
+"Det var skrap alt i hop", sa kongen; "jeg får nok i veien sjøl, skal vi
 få fra 'n denne skarvepipa; det blir nok ikke annen råd, kan jeg
 skjønne." Og da Espen Askeladd var kommet vel til skogs med harene den
 neste dagen, så strøk kongen etter og fant ham i den samme solbakken der
@@ -206,18 +206,18 @@ både i den ene og i den andre enden på den, og kongen syntes det var en
 artig pipe, og ville endelig kjøpe den, om han så skulle gi tusen daler
 for pipa.
 
-"Ja, det er mye til pipe det," sa Espen Askeladd, "men for penger er den
-ikke til fals," sa han; "men ser du den hvite hoppa der, som går nedi
+"Ja, det er mye til pipe det", sa Espen Askeladd, "men for penger er den
+ikke til fals", sa han; "men ser du den hvite hoppa der, som går nedi
 myra bakved den store furua?" sa han og pekte bort i skogen.
 
-"Ja, det er min egen hest, det er Kvita det," sa kongen; den var han god
+"Ja, det er min egen hest, det er Kvita det", sa kongen; den var han god
 for å kjenne selv.
 
 "Ja, vil du gi meg tusen daler og kysse Kvita, så skal du få pipa mi."
 
 "Er den ikke til fals for noen annen pris?" sa kongen.
 
-"Nei, den er ikke det," sa Espen.
+"Nei, den er ikke det", sa Espen.
 
 "Ja, men jeg får vel lov å legge silkelommetørkleet mitt imellom?" sa
 kongen.
@@ -250,17 +250,17 @@ kom til ham og ville kjøpe den for hundre daler, og om alle kyssene hun
 måtte gi attpå borte i skogbakken; og så talte han om prinsessen,
 hvordan hun kom til ham og kysset ham så vel for pipa, for det ingen så
 eller hørte det, borte i skogen - "jeg må noe juge i hop, skal karet bli
-fullt," sa Espen Askeladd; så talte han om dronningen, hvor nøye hun var
+fullt", sa Espen Askeladd; så talte han om dronningen, hvor nøye hun var
 på skillingen, og hvor flongs hun var med smellkyss - "jeg må noe juge i
-hop, skal karet bli fullt," sa Espen Askeladden.
+hop, skal karet bli fullt", sa Espen Askeladden.
 
-"Nå synes jeg det er temmelig fullt, jeg," sa kongen.
+"Nå synes jeg det er temmelig fullt, jeg", sa kongen.
 
-"Å inte," sa dronningen.
+"Å inte", sa dronningen.
 
 Så tok han på å tale om at kongen kom til ham, og om den kvite hoppa som
 gikk nedi myra - og dersom han ville ha pipa, så fikk han - så fikk han
--"ja, med forlov, jeg må noe juge i hop, skal karet bli fullt," sa Espen
+-"ja, med forlov, jeg må noe juge i hop, skal karet bli fullt", sa Espen
 Askeladd.
 
 "Holdt, holdt, det er fullt, gutt!" skrek kongen; "ser du ikke at det

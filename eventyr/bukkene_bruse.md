@@ -13,14 +13,14 @@ Tripp trapp, tripp trapp, sa det i broen.
 "Hvem er det som tripper på mi bru?" skrek trollet.
 
 "Å, det er den minste Bukken Bruse; jeg skal til seters og gjøre meg
-fet," sa bukken, den var så fin i målet.
+fet", sa bukken, den var så fin i målet.
 
-"Nå kommer jeg og tar deg," sa trollet.
+"Nå kommer jeg og tar deg", sa trollet.
 
 "Å nei, ta ikke meg, for jeg er så liten jeg; bi bare litt, så kommer
 den mellomste Bukken Bruse, han er mye større."
 
-"Ja nok," sa trollet.
+"Ja nok", sa trollet.
 
 Om en liten stund så kom den mellomste Bukken Bruse og skulle over
 broen.
@@ -30,14 +30,14 @@ Tripp trapp, tripp trapp, tripp trapp, sa det i broen.
 "Hvem er det som tripper på mi bru?" skrek trollet.
 
 "Å, det er den mellomste Bukken Bruse, som skal til seters og gjøre seg
-fet," sa bukken; den var ikke fin i målet, den.
+fet", sa bukken; den var ikke fin i målet, den.
 
-"Nå kommer jeg og tar deg," sa trollet.
+"Nå kommer jeg og tar deg", sa trollet.
 
 "Å nei, ta ikke meg, men bi litt, så kommer den store Bukken Bruse, han
 er mye, mye større."
 
-"Ja nok da," sa trollet.
+"Ja nok da", sa trollet.
 
 Rett som det var, så kom den store Bukken Bruse.
 
@@ -46,9 +46,9 @@ at broen både knaket og braket under den!
 
 "Hvem er det som tramper på mi bru?" skrek trollet.
 
-"Det er den store Bukken Bruse," sa bukken, den var så grov i målet.
+"Det er den store Bukken Bruse", sa bukken, den var så grov i målet.
 
-"Nå kommer jeg og tar deg," skrek trollet.
+"Nå kommer jeg og tar deg", skrek trollet.
 
 "Ja, kom du! Jeg har to spjut, med dem skal jeg stinge dine øyne ut! Jeg
 har to store kampestene, med dem skal jeg knuse både marg og bene!"

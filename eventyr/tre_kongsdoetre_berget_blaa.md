@@ -14,9 +14,9 @@ som feilte kongen, siden han så så uglad ut.
 "Det kan ikke du gjøre noe ved, kona mi!" sa kongen; "det nytter ikke
 å fortelle deg det."
 
-"Det torde vel enda hende," sa tiggerkjerringa; "det skal ofte lite til,
+"Det torde vel enda hende", sa tiggerkjerringa; "det skal ofte lite til,
 når lykka vil. Kongen tenker på det at han ingen arving har til land og
-rike; men det trenger han ikke sørge for," sa hun; - han skulle ha tre
+rike; men det trenger han ikke sørge for", sa hun; - han skulle ha tre
 døtre med dronningen sin, men han måtte akte dem vel, så de ikke kom
 under bar himmel før de ble femten år gamle; ellers kom det en snefloke
 og tok dem.
@@ -66,7 +66,7 @@ Så var det en soldat som bodde sammen med mor si i en liten stue
 bortenfor kongsgården. Han drømte en natt at han skulle ut og lete etter
 prinsessene han med. Om morgenen sanset han ennå det han hadde drømt, og
 talte om det for moren. "Det kan gjerne være noe fanteskap som er kommet
-for deg," sa kjerringa; "du må drømme det samme tre netter på rad,
+for deg", sa kjerringa; "du må drømme det samme tre netter på rad,
 ellers er det ikke sætende."
 
 Men det gikk like ens de neste nettene, begge ganger kom den samme
@@ -75,11 +75,11 @@ drømmen igjen: han syntes han skulle ut.
 Så vasket han seg og dro på seg munderingen sin, og gikk opp i kjøkkenet
 på kongsgården; det var enda dagen etter at de to hadde dratt avsted.
 
-"Gå du hjem igjen," sa kongen; "prinsessene henger nå vel for høyt for
-deg," sa han. "Og så har jeg gitt ut så mange reisepenger, så det er
+"Gå du hjem igjen", sa kongen; "prinsessene henger nå vel for høyt for
+deg", sa han. "Og så har jeg gitt ut så mange reisepenger, så det er
 ikke flere igjen i dag. Du får heller komme igjen en annen dag."
 
-"Skal jeg gå, vil jeg gå i dag," sa soldaten; "reisepenger er jeg ikke
+"Skal jeg gå, vil jeg gå i dag", sa soldaten; "reisepenger er jeg ikke
 nødig om, jeg vil ikke ha annet enn en dram på flaska og mat i taska,"
 sa han; men en dyktig matsekk måtte han ha, så mye kjøtt og flesk som
 han kunne bære.
@@ -91,10 +91,10 @@ igjen kapteinen og løytnanten.
 
 "Hvor skal du hen?" sa kapteinen da han så munderingen.
 
-"Jeg skal ut og friste om jeg kunne finne kongsdøtrene," svarte
+"Jeg skal ut og friste om jeg kunne finne kongsdøtrene", svarte
 soldaten.
 
-"Vi skal så, vi med," sa kapteinen; "og siden du har samme ærendet, kan
+"Vi skal så, vi med", sa kapteinen; "og siden du har samme ærendet, kan
 du få lov å slå følge med oss; for finner ikke vi dem, så finner visst
 ikke du dem, gutten min!" sa han.
 
@@ -104,7 +104,7 @@ en gangsti i skogen.
 "Nei, hvor vil du hen?" sa kapteinen; "det er best å følge allfarveien,"
 sa han.
 
-"Det lar seg tro det," sa soldaten; "men her faller min vei."
+"Det lar seg tro det", sa soldaten; "men her faller min vei."
 
 Han holdt stien han, og da de andre så det, snudde de og kom etter, de
 også. Det bar langt og lenger enn langt bortigjennom, over svære moer og
@@ -115,17 +115,17 @@ dem.
 
 "Hva gjør vi nå?" sa kapteinen.
 
-"De sier bjørnen skal være vill etter kjøtt," sa soldaten, og kastet til
+"De sier bjørnen skal være vill etter kjøtt", sa soldaten, og kastet til
 den en framfjerding.
 
 Så slapp de fremom. Men ved den andre enden av kloppen sto en løve, og
 den brølte og kom imot dem med gapende kjeft som den ville sluke dem.
 
 "Nå er det best vi snur nesen hjemmetter; her kommer vi aldri levende
-forbi," sa kapteinen.
+forbi", sa kapteinen.
 
-"Å, den er vel ikke så farlig, den heller," sa soldaten; "jeg har hørt
-løven skal være fus etter flesk, og i skreppen har jeg en halv gris," sa
+"Å, den er vel ikke så farlig, den heller", sa soldaten; "jeg har hørt
+løven skal være fus etter flesk, og i skreppen har jeg en halv gris", sa
 han. Så kastet han en skinke til løven; den til å gnage og ete, og så
 slapp de fremom der også.
 
@@ -150,13 +150,13 @@ Jo, så fortalte han at straks de hadde gått, kom det en ørliten kall med
 sidt skjegg, som gikk på krykker, og ba så vakkert om en skilling; men
 vel han hadde fått den, falt den i gulvet for ham, og alt han karet
 etter den, var han ikke kar til å få tak i den, så støl og skjev var
-han. "Jeg syntes synd på den gamle kroken," sa løytnanten, "og så bukket
+han. "Jeg syntes synd på den gamle kroken", sa løytnanten, "og så bukket
 jeg meg og ville ta opp skillingen; men da var han hverken støl eller
 stiv lenger, han ga seg til å bruke krykkene sine på meg, til jeg mest
 ikke kunne lee et lem."
 
 "Du måtte skamme deg, du som er kongens kar, at du har latt en gammel
-krøpling rundjule deg, og at du taler om det på kjøpet," sa kapteinen.
+krøpling rundjule deg, og at du taler om det på kjøpet", sa kapteinen.
 "Pøh! I morgen skal jeg bli hjemme, så skal det spørres annet."
 
 Ja, neste dagen gikk løytnanten og soldaten på jakt, og kapteinen ble
@@ -173,25 +173,25 @@ eller gape.
 
 Tredje dagen skulle soldaten bli hjemme, mens de andre to gikk på
 skytteri. Kapteinen sa han fikk akte seg vel, "for deg slår vel
-gamlingen kvekk i hjel, gutten min," sa han. "Å, livet måtte sitte løst,
-når en skulle la en slik en gammel krok ta det," mente soldaten.
+gamlingen kvekk i hjel, gutten min", sa han. "Å, livet måtte sitte løst,
+når en skulle la en slik en gammel krok ta det", mente soldaten.
 
 De var ikke mer enn vel ute av porten, før kallen var der og ba om en
 skilling igjen.
 
-"Penger har jeg aldri eid," sa soldaten, "men mat skal du få, først den
-blir ferdig," sa han; "men skal vi få på varmen, så må du hugge ved."
+"Penger har jeg aldri eid", sa soldaten, "men mat skal du få, først den
+blir ferdig", sa han; "men skal vi få på varmen, så må du hugge ved."
 
-"Det kan jeg ikke," sa kallen.
+"Det kan jeg ikke", sa kallen.
 
-"Kan du ikke, så kan du vel lære," sa soldaten; "det skal snart være
+"Kan du ikke, så kan du vel lære", sa soldaten; "det skal snart være
 gjort, følg bare med ned i skålen."
 
 Der drog han fram en svær stokk, hugg en sprunge i den og drev inn en
 blei, så det ble en stor, dyp sprekk.
 
 "Nå må du legge deg ned og sikte vel langs etter sprekken, så skal du
-snart lære hvordan det er å hugge ved," sa soldaten; "imens skal jeg
+snart lære hvordan det er å hugge ved", sa soldaten; "imens skal jeg
 hugge og slå."
 
 Ja, gamlingen var ikke fulere enn at han gjorde som han ba ham, han la
@@ -202,7 +202,7 @@ kløve skallen på ham, om han ikke straks på timen sa hvor kongsdøtrene
 var henne.
 
 "Spar livet, spar livet, skal jeg si deg det!" ropte kallen. "Østenfor
-gården her er det en stor haug," sa han; "øverst på haugen skal du grave
+gården her er det en stor haug", sa han; "øverst på haugen skal du grave
 løs en firkantet torve, så ser du en svær steinhelle, og under den er
 det et dypt hull. I det hullet må du vinde deg ned, så kommer du til en
 annen verden, og der er prinsessene hos bergtrollene. Men det er langt
@@ -225,7 +225,7 @@ skjøte i hop alt de hadde, både det grove og det granne; da kjente de at
 det rakk ned.
 
 Kapteinen ville først i veien, måvite; "men når jeg rykker i tauet, må
-dere svinte dere og dra meg opp igjen," sa han. Det var både mørkt og
+dere svinte dere og dra meg opp igjen", sa han. Det var både mørkt og
 stygt nedigjennom; men han tenkte han fikk herde på, om det bare ikke
 ble verre. Men rett som det var, sto kalde vasspruten om ørene på ham;
 dermed ble han livredd, og ga seg til å rykke i repet.
@@ -253,20 +253,20 @@ blankskurt kobber.
 "Å, nei, kommer det kristent folk hit!" sa prinsessen. "Bære meg for
 deg, hva vil du her?"
 
-"Jeg vil fri deg ut av berget," svarte soldaten.
+"Jeg vil fri deg ut av berget", svarte soldaten.
 
 "Kjære vene, gå! Kommer trollet hjem, så gjør han ende på deg med det
-samme. Han har tre hoder," sa hun.
+samme. Han har tre hoder", sa hun.
 
-"Jeg er like glad om han så hadde fire, jeg," sa soldaten; "er jeg
+"Jeg er like glad om han så hadde fire, jeg", sa soldaten; "er jeg
 kommet, så vil jeg bli."
 
-"Ja, når du er så stri, så får jeg vel se om jeg kan hjelpe deg," sa
+"Ja, når du er så stri, så får jeg vel se om jeg kan hjelpe deg", sa
 kongsdatteren. Så sa hun at han skulle krype bakom det store bryggekaret
 som sto i forstuen; imens skulle hun ta imot trollet og lyske ham til
 han sovnet; "men når jeg går ut og lokker på hønene, at de skal komme
 inn og plukke opp det som faller av hodet hans, så får du skynde deg å
-komme," sa hun. "Men gå nå først ut og prøv om du kan svinge sverdet som
+komme", sa hun. "Men gå nå først ut og prøv om du kan svinge sverdet som
 ligger på bordet."
 
 Nei, det var for tungt, han kunne ikke så mye som rugge det. Så måtte
@@ -277,15 +277,15 @@ lett det skulle være.
 
 Rett som det var, kom trollet susende så det ristet i slottet.
 
-"Tvi, tvi! Her lukter kristenmanns blod og bein i mitt hus," sa han.
+"Tvi, tvi! Her lukter kristenmanns blod og bein i mitt hus", sa han.
 
-"Ja, her fløy en ravn i sta," sa kongsdatteren, "og hadde et manneben i
+"Ja, her fløy en ravn i sta", sa kongsdatteren, "og hadde et manneben i
 nebbet, som han slapp ned i pipen; jeg kastet det nok ut, og sopte lenge
 og vel etter også, men det lukter vel ennå."
 
-"Jeg kjenner vel det," sa trollet.
+"Jeg kjenner vel det", sa trollet.
 
-"Men kom nå, skal jeg lyske deg," sa prinsessen, "så tør det være bedre
+"Men kom nå, skal jeg lyske deg", sa prinsessen, "så tør det være bedre
 når du våkner."
 
 Det var trollet straks villig til, og det varte ikke lang stunden før
@@ -297,21 +297,21 @@ med ett hugg.
 Prinsessen var så glad som en fele, og fulgte med ham til søstrene sine,
 forat han kunne fri dem ut av berget også. Først gikk de over et tun og
 siden inn igjennom mange lange rom, til de kom til en svær dør. "Ja, her
-får du gå inn," sa kongsdatteren, "her er det."
+får du gå inn", sa kongsdatteren, "her er det."
 
 Da han åpnet døren, var det en stor sal innenfor, og der var allting av
 pure sølv; der satt den mellomste og spant på en sølvrokk.
 
 "Å trøste deg!" sa hun, "hva vil du her?"
 
-"Fri deg fra trollet," sa soldaten.
+"Fri deg fra trollet", sa soldaten.
 
 "Å kjære vene, bare gå!" sa prinsessen; "finner han deg her, tar han
 livet ditt på flekken!"
 
-"Det er von det, - tar ikke jeg hans først," sa soldaten.
+"Det er von det, - tar ikke jeg hans først", sa soldaten.
 
-"Ja, vil du endelig," sa hun, "så får du krype bak det store karet ute i
+"Ja, vil du endelig", sa hun, "så får du krype bak det store karet ute i
 forstuen. Men du må skynde deg å komme, straks du hører jeg lokker på
 hønene."
 
@@ -328,11 +328,11 @@ det et troll med seks hoder.
 kristenmanns blod og bein i mitt hus."
 
 "Ja tenk, for litt siden kom her en ravn flygende med et lårben og slapp
-ned igjennom pipen," sa kongsdatteren; "jeg kastet det ut, og han kastet
+ned igjennom pipen", sa kongsdatteren; "jeg kastet det ut, og han kastet
 det inn. Til sist fikk jeg det nå vekk og skyndte meg å røke etter; men
-lukten gikk vel ikke bort så snart likevel den," sa hun.
+lukten gikk vel ikke bort så snart likevel den", sa hun.
 
-"Nei, jeg kjenner vel det," sa trollet.
+"Nei, jeg kjenner vel det", sa trollet.
 
 Men så var han trett og la hodene sine i fanget til prinsessen, og hun
 lysket dem til de snorksov alle sammen; så lokket hun på hønene, og så
@@ -367,18 +367,18 @@ gjøre det av med ham.
 Best det var, kom det en dur og en dirring, som vegger og tak skulle
 ramle sammen.
 
-"Tvi, tvi! Her lukter kristenmanns blod og bein i mitt hus," sa trollet
+"Tvi, tvi! Her lukter kristenmanns blod og bein i mitt hus", sa trollet
 og været med alle ni nesene sine.
 
 "Ja, du skulle aldri sett slikt: rettnå fløy en ravn og slapp et
 manneben ned gjennom pipen; jeg kastet det ut, og han inn, og det varte
-og det rakk," sa prinsessen. Hun fikk da gravet det ned til slutt, sa
+og det rakk", sa prinsessen. Hun fikk da gravet det ned til slutt, sa
 hun, og hadde nok både sopt og røket etter; men det satt vel igjen litt
 av lukten enda likevel.
 
-"Jeg kjenner vel det," sa trollet.
+"Jeg kjenner vel det", sa trollet.
 
-"Kom her og legg deg i fanget mitt, skal jeg lyske deg," sa prinsessen;
+"Kom her og legg deg i fanget mitt, skal jeg lyske deg", sa prinsessen;
 "så blir det vel bra til du har sovet."
 
 Ja, han gjorde så; og da han snorket som best, stødde hun oppunder
@@ -389,7 +389,7 @@ røk av med én gang - sverdet var for kort og rakk ikke lenger.
 Det niende hodet våknet og ga seg til å brøle: "Tvi, tvi, her lukter
 kristent!"
 
-"Ja, her er den som er kristnet," svarte soldaten; og før trollet fikk
+"Ja, her er den som er kristnet", svarte soldaten; og før trollet fikk
 reist på seg og kunne få tak i noen, ga soldaten ham et hugg til, så det
 siste hodet trillet bortetter.
 
@@ -405,7 +405,7 @@ at det var dumt at han ikke satte seg på og fór opp før kongsdøtrene,
 for han trodde ikke kameratene sine mer enn som så. Nå ville han prøve
 dem, og la en svær gullklump i kurven og smatt vel til side. Da den
 hadde kommet vel halvveis, hugg de av tauet, så kurven dunket i berget
-og stykkene spratt om ørene på ham. "Nå er vi kvitt ham," sa de. Så
+og stykkene spratt om ørene på ham. "Nå er vi kvitt ham", sa de. Så
 truet de prinsessene på livet, om de ikke sa at det var de som hadde
 frelst dem fra trollene. De var nødige til det, og aller mest den
 yngste; men livet er dyrt å miste, så de fikk nå rå, de to som hadde
@@ -440,7 +440,7 @@ gullnøkkel. Så prøvde han seg fram med denne nøkkelen på alle de låser
 som var; men det var ingen som den passet til, før han kom til et lite
 veggskap over sengen, og inne i det fant han en gammel rusten pipe.
 
-"Det kunne være rart å prøve om det er låt i den," tenkte han og stakk
+"Det kunne være rart å prøve om det er låt i den", tenkte han og stakk
 den i munnen. Så visste han ikke ordet av, før det tok til å suse og
 bruse fra alle kanter, og med det samme slo det ned en fugleflokk så
 svær at hele marken var svart.
@@ -459,22 +459,22 @@ husimellom som en høydott på tunet, og hadde han ikke fått tak i
 skigarden, så var han vel blåst bort med én gang. Dermed dusket det ned
 en ørn framfor ham, så diger at det ikke var måte på det.
 
-"Du kommer kvast du," sa soldaten.
+"Du kommer kvast du", sa soldaten.
 
-"Jeg kommer som du blåser til," svarte ørnen.
+"Jeg kommer som du blåser til", svarte ørnen.
 
 Så spurte han om hun visste råd for ham til å komme opp igjen fra den
 verden de var i.
 
-"Det slipper ikke uflygende herifra," sa ørnen. "Men vil du slakte tolv
+"Det slipper ikke uflygende herifra", sa ørnen. "Men vil du slakte tolv
 okser til meg, så jeg får ete meg vel mett, så skal jeg friste å hjelpe
 deg, jeg. Har du kniv?"
 
-"Nei, men jeg har sverd," sa soldaten.
+"Nei, men jeg har sverd", sa soldaten.
 
 Da ørnen hadde satt til livs de tolv oksene, ba hun ham slakte én til og
 ha med til niste. "Hver gang jeg gaper, må du være kjapp og slenge i meg
-et stykke," sa hun, "for ellers orker jeg ikke opp med deg."
+et stykke", sa hun, "for ellers orker jeg ikke opp med deg."
 
 Ja, han gjorde som hun ba om, og hengte to store kjøttsekker om halsen
 på henne, og selv smatt han inn imellom fjærene. Så skaket ørnen
@@ -524,8 +524,8 @@ mine vil ha?" spurte han.
 
 Ja, det var ingen løgn, svarte smeden; det sto han ved.
 
-"Det er godt," sa kongen; "her har du gull til å arbeide det, av; men
-kan du ikke, så skal du miste livet, siden du selv byr deg til," og om
+"Det er godt", sa kongen; "her har du gull til å arbeide det, av; men
+kan du ikke, så skal du miste livet, siden du selv byr deg til", og om
 tre dager skulle det være ferdig.
 
 Neste morgenen, da gullsmeden hadde sovet av seg rusen, var han ikke
@@ -535,8 +535,8 @@ kortet seg med det samme, sa han, for livet var det ikke å spørre om;
 når ikke de beste og fornemste gullsmedene kunne gjøre slikt et spill,
 var det ikke likt seg at han skulle gjøre det til.
 
-"Syt ikke for det, men kom med gullet," sa soldaten; "jeg skal nok
-skaffe spillet jeg. Men jeg vil ha et rom for meg selv å arbeide i," sa
+"Syt ikke for det, men kom med gullet", sa soldaten; "jeg skal nok
+skaffe spillet jeg. Men jeg vil ha et rom for meg selv å arbeide i", sa
 han.
 
 Det fikk han med det samme, og takk attpå.
@@ -545,7 +545,7 @@ Men det rakk og det varte; ingenting tok han seg til, annet enn å drive,
 og gullsmeden gikk og ga seg, for det han aldri ville ta på med
 arbeidet.
 
-"Aldri bry deg om det, du," sa soldaten, "det er langt til
+"Aldri bry deg om det, du", sa soldaten, "det er langt til
 klokkeslettet. Er du ikke nøyd med det jeg har lovt, så kan du gjøre
 spillet selv."
 
@@ -558,17 +558,17 @@ Men da det led utpå natten, lukket soldaten opp vinduet og blåste i
 pipen sin.
 
 Så kom ørnen, og spurte hva det var han ville. "Det gullbrikkespillet
-som kongsdøtrene hadde i berget det blå," sa soldaten. "Men du vil vel
+som kongsdøtrene hadde i berget det blå", sa soldaten. "Men du vil vel
 ha noe å leve av først? Borte på låven har jeg liggende to okseskrotter
-til deg, dem får du ta," sa han. Da ørnen hadde fått i seg dem, gjorde
+til deg, dem får du ta", sa han. Da ørnen hadde fått i seg dem, gjorde
 hun ikke veien lang, og lenge før solen rant, var hun tilbake igjen med
 spillet; så satte soldaten det innunder sengen og la seg til å sove.
 
 I otta neste morgenen kom gullsmeden og bultet på døren til ham.
 
-"Det var farlig til renn på deg," sa soldaten; "dagen lang flyr du
+"Det var farlig til renn på deg", sa soldaten; "dagen lang flyr du
 sommersgalen; skal en nå ikke få sengefred heller, så skulle da noen
-være læregutt her," sa han.
+være læregutt her", sa han.
 
 Men det hjalp hverken bud eller bønn den gangen, gullsmeden måtte inn og
 skulle inn, og til sist fikk han da lettet av kroken.
@@ -580,10 +580,10 @@ kongsgården med spillet, og gladest av dem alle var den yngste.
 
 "Har du arbeidet det spillet selv du?" spurte hun.
 
-"Nei, sant å si, så har jeg nok ikke det," sa han, "det er en læregutt
+"Nei, sant å si, så har jeg nok ikke det", sa han, "det er en læregutt
 jeg har."
 
-"Den læregutten hadde jeg lyst til å se," sa kongsdatteren.
+"Den læregutten hadde jeg lyst til å se", sa kongsdatteren.
 
 Ja, ham ville de ha fatt i alle tre, og hvis han ville nyte livet, så
 skulle han komme. Han var ikke redd hverken kvinnfolk eller storfolk,
@@ -592,7 +592,7 @@ gjerne få den lysten styret. Den yngste kongsdatteren dro kjensel på ham
 med det samme; hun skubbet til side vakten, løp bort og bød ham hånden
 og sa: "Goddag og takk for sist!"
 
-"Her er den som frelste oss fra trollene i berget," sa hun til kongen;
+"Her er den som frelste oss fra trollene i berget", sa hun til kongen;
 "ham vil jeg ha!" Og så strøk hun av ham luen og viste dem ringen hun
 hadde bundet i håret hans.
 

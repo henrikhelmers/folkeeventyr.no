@@ -19,14 +19,14 @@ kunne det ikke være, sa lensmannen; så fikk han tre skilling i alt.
 Veslefrikk syntes nok det var store penger, for han hadde aldri eid så
 mye; men han spurte om han ikke skulle ha noe mer.
 
-"Du har fått mer enn du skal ha," sa lensmannen.
+"Du har fått mer enn du skal ha", sa lensmannen.
 
 "Skal jeg ikke ha noe til klær da?" sa Veslefrikk. "Det jeg hadde da jeg
-kom hit, har jeg slitt av meg, og jeg har ikke fått noe igjen," og nå
+kom hit, har jeg slitt av meg, og jeg har ikke fått noe igjen", og nå
 var han så fillete at fillene hang og slang om ham, sa han.
 
 "Når du har fått det vi er forlikt om, og tre skilling attpå, så har jeg
-ikke mere med deg," sa lensmannen. Men han skulle da få lov til å gå ut
+ikke mere med deg", sa lensmannen. Men han skulle da få lov til å gå ut
 i kjøkkenet og få litt mat i nisteskreppen sin, og så gikk han på
 byveien og skulle kjøpe klær. Han var både lystig og glad, for han hadde
 aldri sett en skilling før, og rett som det var, så kjente han etter om
@@ -45,16 +45,16 @@ han visste av det, kom det til ham en fattigmann, og han var så stor og
 lang at gutten satte i å skrike, da han riktig fikk se hvor stor og lang
 han var.
 
-"Vær ikke redd du," sa fattigmannen, "jeg gjør deg ikke noe, jeg ber
+"Vær ikke redd du", sa fattigmannen, "jeg gjør deg ikke noe, jeg ber
 bare om en skilling i Guds navn!"
 
-"Bære meg," sa gutten, "jeg har bare tre skilling, og dem skulle jeg til
-byen og kjøpe klær for," sa han.
+"Bære meg", sa gutten, "jeg har bare tre skilling, og dem skulle jeg til
+byen og kjøpe klær for", sa han.
 
-"Det er verre for meg enn for deg," sa fattigmannen; "jeg har ingen
+"Det er verre for meg enn for deg", sa fattigmannen; "jeg har ingen
 skilling, og jeg er enda mer fillete enn du."
 
-"Ja, så får du få den da," sa gutten.
+"Ja, så får du få den da", sa gutten.
 
 Da han hadde gått en stund, ble han trett og satte seg til å hvile
 igjen. Da han så opp, så var det en fattigmann der igjen, men han var
@@ -62,15 +62,15 @@ enda større og styggere enn den første, og da gutten riktig fikk se hvor
 stygg og lang han var, så satte han i å skrike.
 
 "Vær ikke redd for meg, jeg gjør deg ikke noe, jeg ber bare om en
-skilling i Guds navn," sa fattigmannen.
+skilling i Guds navn", sa fattigmannen.
 
-"Bære meg så sant," sa gutten; "jeg har bare to skilling, og dem skal
+"Bære meg så sant", sa gutten; "jeg har bare to skilling, og dem skal
 jeg til byen og kjøpe klær for, hadde jeg møtt deg før, så -."
 
-"Det er verre for meg enn for deg," sa fattigmannen; "jeg har ingen
+"Det er verre for meg enn for deg", sa fattigmannen; "jeg har ingen
 skilling og større kropp og mindre klær."
 
-"Ja, så får du få den da," sa gutten.
+"Ja, så får du få den da", sa gutten.
 
 Så gikk han en stund igjen til han ble trett, og så satte han seg og
 hvilte, og da han vel hadde satt seg, kom det til ham en fattigmann
@@ -78,32 +78,32 @@ igjen; men han var så stor og stygg og lang, at gutten så oppetter og
 oppetter til han så like til himmels, og da han riktig fikk se hvor
 stygg og fillete han var, satte han i å skrike.
 
-"Vær ikke redd for meg du, gutten min," sa mannen; "jeg gjør deg ikke
+"Vær ikke redd for meg du, gutten min", sa mannen; "jeg gjør deg ikke
 noe, for jeg er bare en fattigmann som ber om en skilling i Guds navn."
 
-"Bære meg, så sant," sa Veslefrikk, "jeg har bare én skilling igjen, og
+"Bære meg, så sant", sa Veslefrikk, "jeg har bare én skilling igjen, og
 den skal jeg til byen og kjøpe klær for; hadde jeg møtt deg før, så -."
 
 "Ja, jeg har ingen skilling jeg, og større kropp og mindre klær, så det
-er verre for meg enn for deg," sa fattigmannen.
+er verre for meg enn for deg", sa fattigmannen.
 
 Så fikk han få skillingen da, sa Veslefrikk, det var ingen råd for det;
 for så hadde hver sin og han hadde ingen.
 
 "Ja, siden du har slikt et godt hjertelag at du har gitt bort alt det du
-åtte," sa fattigmannen, "så skal jeg gi deg et ønske for hver skilling."
+åtte", sa fattigmannen, "så skal jeg gi deg et ønske for hver skilling."
 -det var den samme fattigmannen som hadde fått dem alle tre; han hadde
 bare skapt seg om for hver gang, så gutten ikke kunne kjenne ham igjen.
 
 "Jeg har støtt hatt slik hug til å høre fela låte, og se at folk var så
-lystige og glade at de danset," sa gutten, "så - får jeg ønske det jeg
+lystige og glade at de danset", sa gutten, "så - får jeg ønske det jeg
 vil, så vil jeg ønske meg en fele, som er slik at alt som har liv, må
-danse etter den," sa han.
+danse etter den", sa han.
 
 Det skulle han få, men det var et skrøpelig ønske, sa fattigmannen; "du
 får ønske bedre for de andre skillingene."
 
-"Jeg har støtt hatt slik hug til å jakte og skyte," sa Veslefrikk, "så
+"Jeg har støtt hatt slik hug til å jakte og skyte", sa Veslefrikk, "så
 får jeg ønske det jeg vil, så vil jeg ønske en børse, som er slik at jeg
 treffer alt jeg sikter etter, om det er aldri så langt borte."
 
@@ -111,10 +111,10 @@ Det skulle han få, men det var et skrøpelig ønske, sa fattigmannen; "du
 får ønske bedre for den siste skillingen."
 
 "Jeg har støtt hatt hug til å være i lag med folk som var snille og
-godhjertet," sa Veslefrikk, "så fikk jeg det som jeg ønsker, ville jeg
+godhjertet", sa Veslefrikk, "så fikk jeg det som jeg ønsker, ville jeg
 ha det så, at ingen kan nekte meg det første jeg ber om."
 
-"Det ønsket var ikke så skrøpelig," sa fattigmannen, og så strøk han inn
+"Det ønsket var ikke så skrøpelig", sa fattigmannen, og så strøk han inn
 mellom haugene og ble borte, og gutten la seg til å sove, og neste dagen
 kom han ned av fjellet med fela og børsa si.
 
@@ -127,22 +127,22 @@ bygda som en staselig storkar og hadde både hest og slede.
 Da han hadde reiste et stykke, møtte han lensmannen som han hadde tjent
 hos.
 
-"God dag, husbond," sa Veslefrikk med fela, han stanset og hilste.
+"God dag, husbond", sa Veslefrikk med fela, han stanset og hilste.
 
-"God dag," sa lensmannen; "har jeg vært din husbond?" spurte han.
+"God dag", sa lensmannen; "har jeg vært din husbond?" spurte han.
 
 "Ja, kommer du ikke i hug det, at jeg tjente hos deg i tre år for tre
 skilling?" sa Veslefrikk.
 
-"Du verden, så du har kommet deg i en hast da," sa lensmannen. "Hvordan
+"Du verden, så du har kommet deg i en hast da", sa lensmannen. "Hvordan
 har det gått til, at du er blitt slik en storkar?"
 
-"Å, det var nå så det," sa veslen.
+"Å, det var nå så det", sa veslen.
 
 "Er du så vellystig at du farer med fele også?" sa lensmannen.
 
-"Ja, jeg har støtt hatt hug til å få folk til å danse," sa gutten; "men
-det gjeveste jeg har, er denne børsa her," sa han; "for det faller mest
+"Ja, jeg har støtt hatt hug til å få folk til å danse", sa gutten; "men
+det gjeveste jeg har, er denne børsa her", sa han; "for det faller mest
 alt det jeg peker på den med, om det er aldri så langt borte. Ser du den
 skjæra som sitter i grana der borte?" sa Veslefrikk. "Hva setter du, at
 jeg kniper den her vi står?" sa han.
@@ -159,7 +159,7 @@ gråt og ba for seg, til fillene føk av ham og han nesten ikke hadde en
 tråd på seg.
 
 "Ja, nå tenker jeg du er så fillete som jeg var da jeg reiste av
-tjenesten hos deg," sa gutten, "så nå får du slippe med det;" men først
+tjenesten hos deg", sa gutten, "så nå får du slippe med det;" men først
 måtte lensmannen gi ham det han hadde veddet på at han ikke skulle
 treffe skjæra.
 

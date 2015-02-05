@@ -13,12 +13,12 @@ skulle hun få annen sin til å gjøre det, når hun sa det skulle være så;
 for han var slik at han hverken kunne finne nål eller nøste.
 
 "Ja, la oss prøve hvem av oss som kan få narret dem best, så får vi se
-hvem som er den dummeste," sa de da, og det ble de forlikte om.
+hvem som er den dummeste", sa de da, og det ble de forlikte om.
 
 Da så mannen kom hjem av skogen, sa den ene kjerringa: "Gud bære meg for
 deg! Det er da altfor ille, du er visst sjuk, om du ikke er feig."
 
-"Det vanter ikke annet enn mat og drikke," sa mannen.
+"Det vanter ikke annet enn mat og drikke", sa mannen.
 
 "Gud bære meg så sant!" skrålte kjerringa; "det blir nok verre og verre,
 du ser mest ut som lik i synet. Du får legge deg! Å, dette kan aldri
@@ -34,18 +34,18 @@ Den andre kjerringa, hun tok seg et par karder og satte seg til å karde,
 men hun hadde ingen ull på dem. Mannen kom inn og så dette apespillet.
 
 "Det er lite hjelp i rokk uten hjul, men karder uten ull er bare
-kjerringtull," sa mannen.
+kjerringtull", sa mannen.
 
 "Uten ull?" sa kjerringa; "jo jeg har ull; men du ser den ikke, for den
-er av det fine slaget," sa hun.
+er av det fine slaget", sa hun.
 
 Da hun hadde kardet fra seg, fikk hun rokken fram og tok på å spinne.
 
-"Nei, dette går reint på ska'e," sa mannen; "du sitter jo og surrer og
+"Nei, dette går reint på ska'e", sa mannen; "du sitter jo og surrer og
 skjemmer ut rokken din, når du ikke har noe på 'n."
 
 "Ikke noe på 'n?" sa kjerringa; "tråden er så fin at det skal andre øyne
-til å se den," sa hun.
+til å se den", sa hun.
 
 Da hun var ferdig med spinningen, så bommet hun, satte opp veven, rente
 og spolte og vevde tøyet. Så tok hun det ut av veven, stampet det og
@@ -65,13 +65,13 @@ Da han kom opp i gravølsgården, hadde de alt drukket både stivt og
 sterkt der; sorgen ble ikke større da de fikk se han med de nye
 kirkeklærne, skal jeg tro. Men da det bar avsted til kirkegården, og den
 døde kikket ut gjennom pustehullet, slo han opp hele latterdøra: "Nei,
-nå må jeg storle," sa han; "går ikke han Ola Sør-i-garden splittnaken i
+nå må jeg storle", sa han; "går ikke han Ola Sør-i-garden splittnaken i
 gravølet mitt!"
 
 Da følget hørte det, var de ikke sene om å få lokket av kisten, og han
 med de nye kirkeklærne, han spurte hvordan det gikk til at han lå i
 kisten og pratet og lo, han som de holdt gravøl over; det var da likere
-om han gråt. "Gråt graver ingen opp av grava," sa den andre. Men hvordan
+om han gråt. "Gråt graver ingen opp av grava", sa den andre. Men hvordan
 de snakket da, så kom det for dagen at det var kjerringene som hadde
 stelt det til. Så gikk mennene hjem og gjorde det klokeste de noen tid
 hadde gjort, og er det noen som vil vite hva det var, så får han spørre

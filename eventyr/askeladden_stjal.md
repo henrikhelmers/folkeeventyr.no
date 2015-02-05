@@ -6,7 +6,7 @@ de to eldste sønnene dra ut i verden og friste lykken; men den yngste
 ville de slett ikke ha med seg. "Du da!" sa de, "du duger ikke til annet
 enn å sitte og grave i oska du."
 
-"Så får jeg gå alene, jeg," sa Askeladden.
+"Så får jeg gå alene, jeg", sa Askeladden.
 
 Det to gikk, og kom til kongsgården; der fikk de tjeneste, den ene hos
 stallmesteren og den andre hos hagemesteren. Askeladden gikk også avsted
@@ -30,11 +30,11 @@ var lenge før stallmesteren sa det til kongen. Kongen ropte da
 Askeladden inn til seg og sa: "Brødrene dine forteller at du kan skaffe
 meg sølvendene, og nå skal du gjøre det."
 
-"Det har jeg hverken tenkt eller sagt," sa gutten.
+"Det har jeg hverken tenkt eller sagt", sa gutten.
 
-Men kongen ble ved sitt: "Du har sagt det, og du skal," sa han.
+Men kongen ble ved sitt: "Du har sagt det, og du skal", sa han.
 
-"Ja, ja," sa gutten, "når det ikke kan være annet, så la meg få et
+"Ja, ja", sa gutten, "når det ikke kan være annet, så la meg få et
 kvartel rug og et kvartel hvete, så får jeg vel prøve." Det fikk han og
 la i kna-trauget, han hadde tatt med hjemmefra, og rodde over med det.
 Da han kom på den andre siden, ga han seg til å gå på strandkanten og
@@ -49,7 +49,7 @@ Da han var midt utpå, kom trollet og fikk se ham.
 
 "Kommer du igjen?" spurte trollet.
 
-"Kan vel hende," sa gutten.
+"Kan vel hende", sa gutten.
 
 Da han kom tilbake til kongen med de syv sølvendene, ble han enda bedre
 likt i kongsgården, og selve kongen sa det var godt gjort; men brødrene
@@ -80,7 +80,7 @@ sølvrute og en gullrute i også?"
 
 "Kommer du igjen oftere du?"
 
-"Kan nok hende det," sa gutten.
+"Kan nok hende det", sa gutten.
 
 Da han kom tilbake med gull- og sølvteppet, holdt alle enda mer av ham
 enn før, og han ble tjener hos kongen selv. For det ble de andre to enda
@@ -93,7 +93,7 @@ Ja, stallmesteren han fortalte det straks til kongen igjen, og han sa
 til gutten: "Har du sagt det, så skal du gjøre det. kan du, så skal du
 få prinsessen og halve riket; men kan du ikke, skal du miste livet."
 
-"Jeg har hverken tenkt eller sagt det," svarte Askeladden; "men det er
+"Jeg har hverken tenkt eller sagt det", svarte Askeladden; "men det er
 vel ingen annen råd, jeg får vel friste. Men seks dager vil jeg ha å
 områ meg i." Ja det skulle han få; men da de var omme, måtte han i
 veien. Han tok en spiker, en bjørkepinne og en lys-stubb i lommen og
@@ -109,7 +109,7 @@ da?" spurte trollet.
 
 "Ja-a!" sa gutten.
 
-Så grep trollet ham og tok ham med seg inn i berget. "Nå, datter mi," sa
+Så grep trollet ham og tok ham med seg inn i berget. "Nå, datter mi", sa
 han, "nå har jeg fått tak i ham som har tatt sølvendene mine og
 sengeteppet mitt med sølv- og gullrutene i; sett ham nå på gjøstien, så
 skal vi slakte ham og be til oss skyldfolkene våre." Det var hun straks
@@ -120,21 +120,21 @@ han ville ha.
 Da de åtte dagene var omme, sa trollet til datteren at hun fikk gå ned
 og skjære ham i veslefingeren, så de kunne få se om han var feit.
 
-Hun ned til gjøstien. "Kom med veslefingeren din," sa hun; men
+Hun ned til gjøstien. "Kom med veslefingeren din", sa hun; men
 Askeladden stakk ut spikeren, og den skar hun i.
 
-"Å nei, han er hard som jern ennå," sa trolldatteren, da hun kom til far
+"Å nei, han er hard som jern ennå", sa trolldatteren, da hun kom til far
 sin igjen: "ennå er han ikke takendes."
 
 Åtte dager etter gikk det like ens, bare at Askeladden nå satte fram
-bjørkepinnen. "Litt likere er han," sa hun, da hun kom inn igjen til
+bjørkepinnen. "Litt likere er han", sa hun, da hun kom inn igjen til
 trollet, "men ennå ble han hard å tygge som tre."
 
 Men om åtte dager sa trollet igjen at datteren fikk gå ned og se om han
 ikke nå var feit. "Kom med veslefingeren din!" sa trolldatteren til han
 i gjøstien; denne gangen stakk Askeladden fram lysstubben.
 
-"Nå er han så tålelig," sa hun.
+"Nå er han så tålelig", sa hun.
 
 "Ja så!" sa trollet, "så reiser jeg bort da, og ber til gjestebuds;
 imens får du slakte ham og steike det halve og koke det halve."
@@ -146,12 +146,12 @@ kniv.
 
 "Ja du!" sa trolldatteren.
 
-"Men den er ikke kvass," sa gutten; "jeg kommer nok til å bryne den jeg,
+"Men den er ikke kvass", sa gutten; "jeg kommer nok til å bryne den jeg,
 så du kan få livet av meg mer lettvint."
 
 Ja, hun lot ham få kniven, og han til å slipe og bryne.
 
-"La meg prøve den på hårfletta di," sa gutten; "jeg tror den skal være
+"La meg prøve den på hårfletta di", sa gutten; "jeg tror den skal være
 bra nå." Det fikk han lov til; men i det samme han grep i hårfletta,
 bøyde han hodet bakover og skar det av trolldatteren, og kokte så det
 halve og stekte det halve og satte det på bordet. Så tok han på seg
@@ -161,10 +161,10 @@ Da trollet kom hjem med gjestebudsfolkene, ba han datteren - for han
 trodde det var henne, som satt der, han - at hun også skulle komme og få
 seg mat.
 
-"Nei," svarte gutten, "jeg vil ikke ha mat; jeg er så stur og lei av
+"Nei", svarte gutten, "jeg vil ikke ha mat; jeg er så stur og lei av
 meg."
 
-"Å, du vet vel råd for det," sa trollet, "ta gullharpen og spill på!"
+"Å, du vet vel råd for det", sa trollet, "ta gullharpen og spill på!"
 
 "Ja, hvor er nå den henne da?" spurte Askeladden igjen.
 
@@ -181,20 +181,20 @@ langt, langt ute på vannet.
 
 "Er det du som har tatt de syv sølvendene mine?" ropte trollet.
 
-"Ja," sa Askeladden.
+"Ja", sa Askeladden.
 
 "Det er du som har tatt teppet mitt, med en sølvrute og en gullrute i,
 også da?"
 
-"Ja," sa Askeladden.
+"Ja", sa Askeladden.
 
 "Har du nå tatt gullharpen min med?" skrek trollet.
 
-"Ja, jeg har nok det," sa gutten.
+"Ja, jeg har nok det", sa gutten.
 
 "Har jeg ikke ett deg opp likevel da?"
 
-"Nei, det var datter di du åt," svarte gutten.
+"Nei, det var datter di du åt", svarte gutten.
 
 Da trollet hørte det, ble han så harm at han sprakk; og så rodde
 Askeladden tilbake og tok med seg en hel haug gull og sølv, så mye som

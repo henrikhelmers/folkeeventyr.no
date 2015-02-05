@@ -6,7 +6,7 @@ bjørn.
 
 "Hvor skal du hen?" sa bjørnen.
 
-"Å, jeg skal ut og leie meg gjeter," sa konen.
+"Å, jeg skal ut og leie meg gjeter", sa konen.
 
 "Vil du ikke ha meg til gjeter?" spurte bjørnen.
 
@@ -14,13 +14,13 @@ bjørn.
 
 "Hø-i!" sa bjørnen.
 
-"Nei, deg vil jeg ikke ha," sa konen da hun hørte det, og gikk sin vei.
+"Nei, deg vil jeg ikke ha", sa konen da hun hørte det, og gikk sin vei.
 
 Da hun hadde gått et stykke, møtte hun en ulv.
 
 "Hvor skal du hen?" sa ulven.
 
-"Jeg skal ut og leie meg gjeter," svarte konen.
+"Jeg skal ut og leie meg gjeter", svarte konen.
 
 "Vil du ikke ha meg til gjeter?" spurte ulven.
 
@@ -28,13 +28,13 @@ Da hun hadde gått et stykke, møtte hun en ulv.
 
 "Uh-uh!" sa ulven.
 
-"Nei, deg vil jeg ikke ha," sa konen.
+"Nei, deg vil jeg ikke ha", sa konen.
 
 Da hun hadde gått et stykke til, så møtte hun en rev.
 
 "Hvor skal du hen?" sa reven.
 
-"Å, jeg skal ut og leie meg gjeter," sa konen.
+"Å, jeg skal ut og leie meg gjeter", sa konen.
 
 "Vil du ikke ha meg til gjeter?" spurte reven.
 
@@ -42,7 +42,7 @@ Da hun hadde gått et stykke til, så møtte hun en rev.
 
 "Dill-dall-holom!" sa reven, så grant og fint.
 
-"Ja, deg vil jeg ha til gjeter," sa konen og så satte hun reven til
+"Ja, deg vil jeg ha til gjeter", sa konen og så satte hun reven til
 ågjete buskapen sin.
 
 Første dagen reven gjette, åt han opp alle geitene til konen; den andre
@@ -52,7 +52,7 @@ alle kuene.
 Da han så kom hjem om kvelden, spurte konen hvor han hadde gjort av
 buskapen hennes.
 
-"Skallen er i åa og kroppen i holtet," sa reven.
+"Skallen er i åa og kroppen i holtet", sa reven.
 
 Hun sto nettopp og kjernet; men hun syntes da hun likevel måtte se
 etter, og mens hun var borte, smatt reven ned i kjernen og åt opp

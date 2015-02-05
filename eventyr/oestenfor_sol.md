@@ -17,7 +17,7 @@ som var på ferde, og da han kom ut, sto der en stor, stor kvitbjørn der.
 "God kveld!" sa mannen.
 
 "Vil du gi meg den yngste datteren din, skal jeg gjøre deg likså rik som
-du nå er fattig," sa han.
+du nå er fattig", sa han.
 
 Ja, mannen syntes det var nokså gildt at han skulle bli så rik, men han
 syntes da han måtte snakke med datteren først, og gikk inn og sa at det
@@ -39,7 +39,7 @@ redd?"
 Nei, det var hun da ikke.
 
 "Ja, hold deg bare godt fast i ragget mitt, så har det ingen fare
-heller," sa den.
+heller", sa den.
 
 Hun red og hun red, og langt om lenge kom de til et stort fjell. Der
 banket kvitbjørnen på, og så gikk det opp en port, og de kom inn i et
@@ -64,7 +64,7 @@ foreldrene og søskene sine. Da kvitbjørnen spurte hva det var som feilte
 henne, sa hun at det var så stusslig der, hun gikk der så alene og
 stundet hjem til foreldrene og søskene sine, og det var for det hun ikke
 kunne komme til dem, at hun gikk og sørget så. "Det kan det nok bli råd
-til," sa kvitbjørnen; "men du skal love meg det at du ikke taler med mor
+til", sa kvitbjørnen; "men du skal love meg det at du ikke taler med mor
 din alene, men bare når de andre hører på; for hun tar deg ved hånden,"
 sa han, "og vil ha deg inn i et kammers og tale alene med deg; men det
 må du slett ikke gjøre, ellers gjør du oss ulykkelige begge to."
@@ -73,7 +73,7 @@ En søndag kom kvitbjørnen og sa, nå kunne de reise til foreldrene
 hennes. Ja, de reiste, hun satt på ryggen hans, og det gikk både langt
 og lenge; til sist kom de til en stor hvit gård; der løp søskene hennes
 ute og lekte seg, og det var så vakkert at det var en lyst å se det.
-"Der bor foreldrene dine," sa kvitbjørnen; "men glem ikke det jeg har
+"Der bor foreldrene dine", sa kvitbjørnen; "men glem ikke det jeg har
 sagt deg, ellers gjør du både deg og meg ulykkelige." Nei kors, det
 skulle hun nok ikke glemme, og da hun var kommet dit, så snudde
 kvitbjørnen om igjen, han.
@@ -89,7 +89,7 @@ greie på det.
 Men så om ettermiddagen, da de hadde spist til middag, gikkd et som
 kvitbjørnen hadde sagt: moren ville tale med henne alene inne i
 kammerset. Men hun mintes det kvitbjørnen hadde sagt, og ville ikke på
-noen måte. "Det vi har å snakke om," sa hun, "det kan vi alltid snakke
+noen måte. "Det vi har å snakke om", sa hun, "det kan vi alltid snakke
 om." Men hvordan det gikk eller ikke, så fikk da moren overtalt henne
 til sist, og så måtte hun si hvordan hun hadde det.
 
@@ -99,7 +99,7 @@ alltid borte før det ble lyst om morgenen. Det gikk hun og sørget over,
 for hun syntes hun ville så gjerne se ham, og om dagen gikk hun der
 alene og hadde det så stusselig.
 
-"Huff det kan gjerne være et troll du ligger med," sa moren; "men nå
+"Huff det kan gjerne være et troll du ligger med", sa moren; "men nå
 skal jeg lære deg en råd, så du skal få se ham; du skal få en lysestubb
 av meg, som du kan ta med deg i barmen; lys så på ham når han sover, men
 akt deg vel, så du ikke drypper talg på ham."
@@ -113,7 +113,7 @@ var gått så som han hadde sagt.
 Jo, det kunne hun ikke nekte for.
 
 "Ja har du lydd etter din mors råd, så har du gjort oss begge
-ulykkelige, og så er det ute mellom oss," sa han.
+ulykkelige, og så er det ute mellom oss", sa han.
 
 Nei, det hadde hun nå slett ikke.
 
@@ -177,7 +177,7 @@ hun ikke visste noe om det, men det var nok østenfor sol og vestenfor
 måne, "og dit kommer du sent eller aldri; men du skal få låne hesten min
 til nærmeste grannekjerringa, kanskje hun tør vite det, og når du er
 kommet dit, så kan du bare slå den under venstre øret og be den gå hjem
-igjen," og så ga hun henne hespetreet, for det kunne hun nok komme til å
+igjen", og så ga hun henne hespetreet, for det kunne hun nok komme til å
 få bruk for, sa hun.
 
 Jenta satte seg da opp på hesten, og red i langsommelig tid igjen, og
@@ -193,11 +193,11 @@ Ja, det skulle nå være det da.
 
 Men hun visste ikke bedre veien hun enn de andre to; østenfor sol og
 vestenfor måne var det, det visste hun, "og dit kommer du sent eller
-aldri," sa hun, "men du kan få låne hesten min, så mener jeg du får ri
+aldri", sa hun, "men du kan få låne hesten min, så mener jeg du får ri
 til østenvinden, og spørre ham, kanskje han er kjent der og kan blåse
 deg dit. Når du er kommet fram, så kan du bare slå hesten under øret, så
 går den hjem igjen". Og så ga hun henne gullrokken. "Kanskje du kan få
-bruk for den," sa kjerringa.
+bruk for den", sa kjerringa.
 
 Hun red i mange dager og i langsommelig tid, før hun kom dit; men langt
 om lenge kom hun da fram, og så spurte hun østenvinden om han kunne si
@@ -215,7 +215,7 @@ ha prinsen i det slottet som lå østenfor sol og vestenfor måne, nå
 reiste hun og skulle lete ham opp, og så hadde han fulgt henne dit, og
 ville gjerne høre om vestenvinden visste hvor det var henne.
 
-"Nei, så langt har jeg aldri blåst," sa vestenvinden, "men vil du, så
+"Nei, så langt har jeg aldri blåst", sa vestenvinden, "men vil du, så
 skal jeg følge deg til sønnenvinden, for han er mye sterkere enn noen av
 oss, og han har flakket både vidt og bredt; kanskje han kan si deg det.
 Du kan sette deg på ryggen min, så skal jeg bære deg dit."
@@ -225,8 +225,8 @@ veien, skal jeg tro. Da de kom fram, spurte vestenvinden om han kunne si
 jenta veien til det slottet som lå østenfor sol og vestenfor måne; det
 var hun som skulle ha prinsen der.
 
-"Ja så," sa sønnenvinden, "er det hun? Ja, jeg har nok vanket noe hvert
-sted i min tid," sa han, "men så langt har jeg aldri blåst. Men vil du,
+"Ja så", sa sønnenvinden, "er det hun? Ja, jeg har nok vanket noe hvert
+sted i min tid", sa han, "men så langt har jeg aldri blåst. Men vil du,
 så skal jeg følge deg til bror min, nordenvinden; han er den eldste og
 sterkeste av oss alle sammen, og vet ikke han hvor det er, så får du
 aldri i verden spurt det. Du kan sette deg opp på ryggen min, så skal
@@ -240,13 +240,13 @@ kald gufs av ham lang vei.
 
 "Hva vil dere?" skrek han langt borte, så det isnet i dem.
 
-"Å, du får ikke være så streng av deg du heller," sa sønnenvinden, "for
+"Å, du får ikke være så streng av deg du heller", sa sønnenvinden, "for
 det er jeg, og så er det hun som skulle hatt den prinsen som bor i
 slottet østenfor sol og vestenfor måne, og nå vil hun spørre deg om du
 har vært der og kan si henne veien, for hun ville gjerne finne ham
 igjen."
 
-"Ja, jeg vet nok hvor det er," sa nordenvinden, "jeg har blåst et
+"Ja, jeg vet nok hvor det er", sa nordenvinden, "jeg har blåst et
 ospeløv dit en eneste gang, men da var jeg så trett at jeg ikke orket
 blåse på mange dager etterpå. Men er det så at du endelig vil dit, og du
 ikke er redd for å være med meg så, skal jeg ta deg på ryggen min og
@@ -255,7 +255,7 @@ friste om jeg kan blåse deg dit."
 Ja, hun ville og hun måtte dit, hvis det på noe sett og vis var
 framkommelig, og redd var hun ikke, om det gikk aldri så galt.
 
-"Ja ja, så får du ligge over her i natt," sa nordenvinden; "for vi må ha
+"Ja ja, så får du ligge over her i natt", sa nordenvinden; "for vi må ha
 dagen for oss og vel så det, skal vi rekke fram."
 
 Tidlig den andre morgenen vekket nordenvinden henne, og blåste seg opp
@@ -286,13 +286,13 @@ ha prinsen.
 "Hva skal du ha for det gulleplet ditt, du da?" sa hun og gløttet på
 vinduet.
 
-"Det er ikke til fals hverken for gull eller penger," sa jenta.
+"Det er ikke til fals hverken for gull eller penger", sa jenta.
 
 "Er det ikke til fals for gull eller penger, hva vil du da ha for det?
-Du kan få hva du vil," sa prinsessen.
+Du kan få hva du vil", sa prinsessen.
 
 "Ja, hvis jeg kan få komme opp til prinsen som er her, og få være hos
-ham i natt, så skal du få det," sa hun som hadde kommet med
+ham i natt, så skal du få det", sa hun som hadde kommet med
 nordenvinden.
 
 Ja, det kunne hun nok, det var råd til det.
@@ -326,7 +326,7 @@ med sovesupen, lot han som han drakk, men slo den bakover seg, for han
 kunne nok skjønne det var en dvaledrikk.
 
 Da nå jenta kom inn, var prinsen våken, og så måtte hun fortelle hvordan
-hun var kommet dit. "Ja, nå kommer du riktig til pass også," sa prinsen,
+hun var kommet dit. "Ja, nå kommer du riktig til pass også", sa prinsen,
 "for i morgen skulle jeg hatt bryllup; men jeg vil ikke ha det
 nesegrevet, og du er den eneste som kan frelse meg. Jeg skal si at jeg
 vil se hva bruden min duger til, og be henne vaske av den skjorten med
@@ -350,7 +350,7 @@ Ja, det var ingen sak, mente de, og det gikk de inn på, og hun med den
 lange nesen til å vaske det beste hun kunne; men dess mer hun vasket og
 gnudde, dess større ble flekkene.
 
-"Å, du kan ikke vaske," sa gamletrollkjerringa, mor hennes, "la meg få
+"Å, du kan ikke vaske", sa gamletrollkjerringa, mor hennes, "la meg få
 den!" Men hun hadde ikke før tatt i skjorten, før den ble styggere enda,
 og dess mer hun vasket og gnudde, dess større og svartere ble flekkene.
 
@@ -358,7 +358,7 @@ Så skulle de andre trollene til å vaske; men dess lenger de led, dess
 styggere og fælere ble den, og til sist så hele skjorten ut som den
 hadde vært i skorsteinspipen.
 
-"Å, dere duger ikke noe noen av dere," sa prinsen; "det sitter en
+"Å, dere duger ikke noe noen av dere", sa prinsen; "det sitter en
 fantejente utenfor vinduene her; jeg er viss på hun er mye bedre til
 åvaske hun enn noen av dere. Kom inn, du jente!" ropte han.
 
@@ -366,12 +366,12 @@ Ja, hun kom inn.
 
 "Kan du vaske ren denne skjorten du?" sa han.
 
-"Å, jeg vet ikke jeg," sa hun, "jeg får prøve."
+"Å, jeg vet ikke jeg", sa hun, "jeg får prøve."
 
 Og aldri før hadde hun tatt i skjorten og duppet den i vannet, før den
 var drivende hvit som nysne, og hvitere enda.
 
-"Ja, deg vil jeg ha," sa prinsen.
+"Ja, deg vil jeg ha", sa prinsen.
 
 Så ble den gamle trollkjerringa så sint at hun sprakk, og prinsessen med
 den lange nesen og småtrollene sprakk nok også, for jeg har ikke hørt

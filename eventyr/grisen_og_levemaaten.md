@@ -8,7 +8,7 @@ tykke.
 
 "Hva er det du har å klage over?" spurte skriveren.
 
-"Å jeg er så lei av levemåten min, far," sa grisen. "Hesten får havre,
+"Å jeg er så lei av levemåten min, far", sa grisen. "Hesten får havre,
 og kua får meldrikke, og så ligger de tørt og godt i bås og spiltau
 attpå. Og jeg får ikke annet enn skuler og skyllevann; om dagen vasser
 jeg i søle, og om natten ligger jeg og ruller meg i lort og våt halm. Er
@@ -16,7 +16,7 @@ det rett og rettferdighet i slikt, skriver?" spurte han.
 
 Nei, det syntes skriveren kunne være noe i, og så lette han i bøkene
 sine, og ga ham dom for en annen levemåte: "Det er ulikt du skal ha det
-så mye strengere," sa han; "fra nå av skal du få hvete og erter, og sove
+så mye strengere", sa han; "fra nå av skal du få hvete og erter, og sove
 i silkeseng."
 
 Ja, grisen takket, og var så glad at han visste hverken natt eller dag.
@@ -37,5 +37,5 @@ Og til slutt så ség det i grisen, og før han visste av det, tok han til
 Da han så kom hjem, spurte de hvordan det hadde gått på tinget; "fikk du
 dom for en likere levemåte?" sa de.
 
-"Ja-vel, ja-vel," sa grisen; "skuler og rask, og ligge i boss! Skuler og
+"Ja-vel, ja-vel", sa grisen; "skuler og rask, og ligge i boss! Skuler og
 rask, og ligge i boss!"
