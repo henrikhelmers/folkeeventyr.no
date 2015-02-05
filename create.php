@@ -75,14 +75,12 @@
         <div class="wrapper">
           <a href="/">
             <span id="logotext">folkeeventyr.no</span>
-            <img id="logo" src="/style/logo.png" alt="folkeeventyr.no - tilbake til forsiden">
-          </a>';
-          if(!$frontpage and !$fourofour) {
-            $output .= '<a id="ribbon" href="#related">
-              <img src="/style/ribbon.png" alt="Bånd med teksten \'Alle eventyr\'">
-            </a>';
-          }
-        $output .= '</div>
+            <img id="logo" aria-hidden="true" src="/style/logo.png" alt="Logo for folkeeventyr.no">
+          </a>
+          <a id="ribbon" href="/">
+            <img src="/style/ribbon.png" alt="Bånd med teksten «Flere eventyr»">
+          </a>
+        </div>
       </div>
 
       <ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
@@ -165,12 +163,12 @@
         <div id="header">
           <div class="wrapper">
             <a href="/">
-              <span id="logotext">folkeeventyr.no</span>
-              <img id="logo" src="/style/logo.png" alt="Logo">
+            <span id="logotext">folkeeventyr.no</span>
+            <img id="logo" aria-hidden="true" src="/style/logo.png" alt="Logo for folkeeventyr.no">
             </a>';
             if(!$frontpage and !$fourofour) {
               $output .= '<a id="ribbon" href="#related">
-                <img src="/style/ribbon.png" alt="Bånd med teksten \'Alle eventyr\'">
+                <img src="/style/ribbon.png" alt="Bånd med teksten «Flere eventyr»">
               </a>';
             }
           $output .= '</div>
@@ -239,7 +237,7 @@
           $output .= "</div>";
         }
 
-        $output .= "<span class='raw'>" . SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) ) . "</span>";
+        $output .= "<div class='raw'>" . SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) ) . "</div>";
 
         if ($fourofour) {
 

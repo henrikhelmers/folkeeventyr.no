@@ -86,13 +86,13 @@ function printFooter() {
   $output = "";
 
   $output .= '
+            </div>
           </div>
         </div>
       </article>
-    </div>
-    <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
+      <a class="pikselert" href="http://pikselert.no">pikselert.no</a>
 
-    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+      <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 
     </body>
     </html>';
