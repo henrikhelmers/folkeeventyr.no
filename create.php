@@ -241,7 +241,7 @@
 
         $storytext = htmlentities($story);
         $storytext = defineWords($storytext, $definitionList);
-        $storytext = SmartyPants($story);
+        $storytext = SmartyPants($storytext);
         $storytext = Markdown($storytext);
 
         $output .= "<div class='raw'>" . $storytext . "</div>";
