@@ -211,6 +211,7 @@
 
               } else {
                 $output .= "<figure class=\"storyimage\"><img src='/eventyr/" . $storyImage . "' alt='Trollet marsjerer nedover Karl Johans gate. Illustrasjon.'></figure>";
+                $output .= "<h1>folkeeventyr.no</h1>";
                 $output .= "<p class=\"intro\">Spennende norske folkeeventyr for store og små barn med illustrasjoner fra Asbjørnsen og Moe sin tid.</p>";
               }
 

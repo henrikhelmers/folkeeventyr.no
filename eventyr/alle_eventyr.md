@@ -1,6 +1,6 @@
 Alle eventyr
 
-# Om folkeeventyr.no
+## Om folkeeventyr.no
 **Dette nettstedet** er opprettet og driftes for å ivereta norske
 folkeeventyr på digitale flater. Dersom du finner feil, mangler
 eller har spørsmål, <a href="mailto:helmers@me.com">ta kontakt</a>.

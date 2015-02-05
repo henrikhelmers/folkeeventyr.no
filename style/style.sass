@@ -140,6 +140,7 @@ body
     box-shadow: none
     background: none
   +retina
+    background-image: url(/style/bg_eventyr_2x.png)
     background-size: 256px
 
   .eventyr_deco
@@ -178,7 +179,7 @@ h1
   font-weight: 700
   font-size: 2.2em
   line-height: 0.9
-  margin: 20px auto 10px auto
+  margin: 20px auto 5px auto
   max-width: 9em
   text-align: center
   text-shadow: 0 0 6px rgba(155,123,76, 0.6)
@@ -191,11 +192,8 @@ h2
   font-weight: 500
 
 h3
-  font-size: inherit
-  line-height: inherit
   margin-bottom: 0
-  font-weight: 400
-  font-family: Crimson-SC, Crimson, Georgia, serif
+  font-weight: 700
 
 ul
   margin-top: 0
@@ -224,8 +222,10 @@ ul
     +prefix(user-select, text)
 
     p:first-of-type:first-letter
-      font: 84px/90px Initials
       +prefix(font-smoothing, antialiased)
+      font-size: 84px
+      line-height: 90px
+      font-family: Initials
       float: left
       margin-right: 6px
       margin-bottom: -10px
@@ -318,6 +318,7 @@ a
     padding: 3px 20px
     line-height: 1.1em
     display: block
+
   .flourish
     display: block
     background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAAWCAMAAAAB1smsAAAADFBMVEUAAAAAAAAAAAAAAAA16TeWAAAAA3RSTlMBs2EO6QJcAAAAo0lEQVR42tWWSwrDUAwDn6T737mbNF7YoQOGQLUUI+SXj5NzyUoi+TyqsPzGrI45t57zHNONqdwyy2/CmJOUeniOc6w6Sp7CiVE4YlhmN2O6Y2aYLhfMqKBhPGIOS0+YKSaWdtiJZywsLYY5k1Yl+bOS/eV65ca/8Qhr9TJyzGxfeLVWzuSiGeGC7OV81Qdhdd7WQeIQc/P551cQg38IC+zLfQBRHQ0FQPn75gAAAABJRU5ErkJggg==")
