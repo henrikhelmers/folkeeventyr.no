@@ -2,12 +2,21 @@
   setlocale(LC_ALL, 'no_NO.UTF-8');
   header ('Content-type: text/html; charset=utf-8');
 
+  ini_set('display_startup_errors',1);
+  ini_set('display_errors',1);
+  error_reporting(-1);
+
   include("markdown.php");
   include("libs.php");
 
   $sourceFolder = realpath("eventyr");
   $storyFiles = scandir($sourceFolder);
   $feed = array();
+
+  $definitionList = array();
+  if (file_exists("definisjoner.json")) {
+    $definitionList = json_decode(file_get_contents("definisjoner.json"));
+  }
 
   foreach($storyFiles as $file) {
     if ($file === '.' or $file === '..' or $file === '.DS_Store') continue;
@@ -230,7 +239,7 @@
           $output .= "</div>";
         }
 
-        $output .= SmartyPants(Markdown(htmlentities($story)));
+        $output .= SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) );
 
         if ($fourofour) {
 

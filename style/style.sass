@@ -40,6 +40,8 @@
     @content
 
 
+$text-color: #1a1511
+
 
 body
   margin: 0
@@ -47,7 +49,7 @@ body
   font: 18px/28px "Crimson text", Georgia, serif
   padding: 100px 10px 10px 10px
   overflow-y: scroll
-  color: #1a1511
+  color: $text-color
   cursor: default
   +prefix(text-size-adjust, 100%)
   +prefix(user-select, none)
@@ -331,6 +333,24 @@ a
     text-align: center
   +print
     display: none
+
+
+// Definition lists
+dfn
+  font-style: inherit
+  position: relative
+  &:after
+    content: ""
+    position: absolute
+    //border-radius: 4px
+    left: -3px
+    right: -3px
+    bottom: 3px
+    top: 2px
+    border-bottom: 1px dotted rgba($text-color, 0.3)
+    background-color: rgba($text-color, 0)
+  &:hover:after
+    background-color: rgba($text-color, 0.1)
 
 .eventyr-ad
   width: 100%

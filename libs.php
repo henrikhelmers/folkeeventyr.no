@@ -26,6 +26,21 @@ function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false)
 	return $output;
 }
 
+
+# ADD DEFINITIONS FOR WORDS IN LIST
+function defineWords($text, $definitionList) {
+
+  foreach($definitionList as $word => $definition) {
+
+    $markup = '<dfn title="' . $definition . '">';
+    # CASE INSENSITIVE REGEX MATCHING
+    $text = preg_replace('/\b' . preg_quote($word, "/") . '\b/i', $markup . "\$0</dfn>", $text);
+
+  }
+  return $text;
+}
+
+
 # HEADER
 function printHeader($storyTitle) {
   $output = "";
