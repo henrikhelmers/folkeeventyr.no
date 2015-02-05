@@ -264,16 +264,24 @@ a
 .pikselert
   display: block
   text-decoration: none
-  margin: 40px auto 40px auto
-  height: 100px
-  color: transparent
-  font-size: 0
-  background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAATBAMAAABb6UOYAAAAD1BMVEUAAAD/////AgoGlf8AzxhjxZh1AAAAAXRSTlMAQObYZgAAAHFJREFUeAG90cEJwzAQBMApYUtwCS7B/VeVz4kDB6RPckKw3L4GFq7L87hvJElIVFSTFSBdxrp++d6iWD9yEuXvIs2pg00kfQ+IzIu2q8UqdHiVMyItqmYjMrAavVpf8B3TohxFkkGRmmsTw6KKJM4iHzlzH6H9Ii3/AAAAAElFTkSuQmCC") 50% 50% no-repeat
+  margin: 50px auto 40px auto
+  max-width: 130px
   +print
-    background: none
-    color: black
-    font-size: inherit
-    text-align: center
+    display: none
+
+  img
+    -webkit-transition: -webkit-transform 0.6s
+    -moz-transition: -moz-transform 0.6s
+    -ms-transition: -moz-transform 0.6s
+    transition: transform 0.6s
+    &:hover
+      +prefix(transition-duration, 0.2s)
+      +prefix(transform, scale(1.15))
+
+  span
+    color: transparent
+    font-size: 0
+
 
 .singlecategory
   padding-bottom: 30px
