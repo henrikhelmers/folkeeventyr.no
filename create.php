@@ -239,7 +239,7 @@
           $output .= "</div>";
         }
 
-        $output .= SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) );
+        $output .= "<span class='raw'>" . SmartyPants( Markdown( defineWords( htmlentities($story), $definitionList ) ) ) . "</span>";
 
         if ($fourofour) {
 
