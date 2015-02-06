@@ -1,6 +1,6 @@
 @font-face
   font-family: "Initials"
-  src: url("/style/initialstfb.woff") format("woff")
+  src: url("/style/initials_tfb.woff") format("woff")
   font-weight: 400
 
 @font-face
@@ -223,12 +223,19 @@ ul
 
     p:first-of-type:first-letter
       +prefix(font-smoothing, antialiased)
-      font-size: 84px
-      line-height: 90px
+      -moz-osx-font-smoothing: grayscale
       font-family: Initials
       float: left
-      margin-right: 6px
       margin-bottom: -10px
+      font-size: 114px
+      line-height: 1
+      margin-right: 6px
+      margin-top: 2px
+
+      // HACK FOR FIREFOX BEING BAD
+      @-moz-document url-prefix()
+        margin-top: 7px
+
 
     strong
       font-family: Crimson-SC, Crimson, Georgia, serif
