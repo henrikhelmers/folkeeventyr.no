@@ -33,6 +33,7 @@ function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false)
 }
 
 
+
 # ADD DEFINITIONS FOR WORDS IN LIST
 function defineWords($text, $definitionList) {
 
@@ -47,6 +48,7 @@ function defineWords($text, $definitionList) {
   }
   return $text;
 }
+
 
 
 # HEADER
@@ -88,6 +90,7 @@ function printHeader($storyTitle) {
 }
 
 
+# FOOTER
 function printFooter() {
   $output = "";
 

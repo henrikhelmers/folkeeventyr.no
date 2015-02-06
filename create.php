@@ -44,6 +44,8 @@
           $storyText .= $storyLine;
         }
 
+        // ENCODES NORWEGIAN CHARACTERS, ADDS DEFINITIONS
+        // CONVERTS TO MARKDOWN, USES SMARTYPANTS TYPOGRAPHER
         $storyText = htmlentities($storyText, ENT_NOQUOTES);
         $storyText = defineWords($storyText, $definitionList);
         $storyText = Markdown($storyText);
