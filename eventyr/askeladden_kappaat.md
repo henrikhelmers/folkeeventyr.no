@@ -29,7 +29,7 @@ utom stuedøra!"
 
 Han svarte ikke større på det, Askeladden, men ba bare om å få dugelig
 niste med seg. Moren hadde ingen sul, og så hengte hun på gryta for
-åbreste litt til ham; det fikk han i skreppen, og la av gårde.
+å breste litt til ham; det fikk han i skreppen, og la av gårde.
 
 Da han hadde hugget en liten stund, kom trollet til ham og sa: "Dersom
 du hugger i min skog, skal jeg drepe deg!"

@@ -46,7 +46,7 @@ $text-color: #1a1511
 body
   margin: 0
   background: #3a342c url("bg_woven.png") 50% 0
-  font: 19px/28px Crimson, Georgia, serif
+  font: 400 19px/28px Crimson, Georgia, serif
   padding: 100px 10px 10px 10px
   overflow-y: scroll
   color: $text-color
@@ -376,14 +376,17 @@ dfn
   &:after
     content: ""
     position: absolute
-    left: -3px
-    right: -3px
-    bottom: 3px
+    left: 0
+    right: 0
+    bottom: -2px
     top: 2px
     border-bottom: 1px dotted rgba($text-color, 0.3)
     background-color: rgba($text-color, 0)
+    +print
+      display: none
   &:hover:after
     background-color: rgba($text-color, 0.1)
+    border-bottom-color: rgba($text-color, 0.5)
 
 .eventyr-ad
   width: 100%

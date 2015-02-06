@@ -41,8 +41,7 @@ function defineWords($text, $definitionList) {
 
       $markup = '<dfn title="' . $definition . '">';
       # CASE INSENSITIVE REGEX MATCHING
-      $text = preg_replace('/\b' . preg_quote($word, "/") . '\b/i', $markup . "\$0</dfn>", $text);
-
+      $text = preg_replace('/\b' . preg_quote($word, "/") . '/i', $markup . "\$0</dfn>", $text);
     }
   }
   return $text;
