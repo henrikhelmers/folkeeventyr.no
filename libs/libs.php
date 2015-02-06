@@ -13,10 +13,16 @@ function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false)
           $output .= "<a href='" . $story["path"] . "'>";
           $output .= "<img src='" . $story["image"] . "' alt='Illustrasjonsfoto til " . $story["title"] . "'>";
           $output .= "<span>" . htmlentities($story["title"]) . "</span>";
+
           $output .= "</a>";
         }
         else {
-          $output .= "<a href='" . $story["path"] . "'>" . htmlentities($story["title"]) . "</a>";
+          $intro = $story['raw'];
+          $intro = substr($intro, 0, strpos($intro, ' ', 200) );
+          $output .= "<a href='" . $story["path"] . "'>" .
+                     '<span>' . htmlentities($story["title"]) . '</span>' .
+                     // '<span>' . $intro) . '</span>' .
+                     "</a>";
 
         }
 	    }
@@ -30,7 +36,7 @@ function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false)
 # ADD DEFINITIONS FOR WORDS IN LIST
 function defineWords($text, $definitionList) {
 
-  if ( is_array($definitionList) && count($definitionList) > 0) {
+  if ( count($definitionList) > 0) {
     foreach($definitionList as $word => $definition) {
 
       $markup = '<dfn title="' . $definition . '">';
