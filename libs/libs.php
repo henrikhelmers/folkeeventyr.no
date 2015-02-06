@@ -12,13 +12,12 @@ function StoryLinksByTag($storytags, $currenttag, $stories, $showimages = false)
         if ($showimages) {
           $output .= "<a href='" . $story["path"] . "'>";
           $output .= "<img src='" . $story["image"] . "' alt='Illustrasjonsfoto til " . $story["title"] . "'>";
-          $output .= "<span>" . htmlentities($story["title"]) . "</span>";
+          $output .= "<h3>" . htmlentities($story["title"]) . "</h3>" .
+                     '<p>' . $story["intro"] . '...</p>';
 
           $output .= "</a>";
         }
         else {
-          $intro = $story['raw'];
-          $intro = substr($intro, 0, strpos($intro, ' ', 200) );
           $output .= "<a href='" . $story["path"] . "'>" .
                      '<span>' . htmlentities($story["title"]) . '</span>' .
                      // '<span>' . $intro) . '</span>' .

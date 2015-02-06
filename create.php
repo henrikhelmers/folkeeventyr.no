@@ -51,12 +51,16 @@
         $storyText = Markdown($storyText);
         $storyText = SmartyPants($storyText);
 
+        $intro = strip_tags($storyText);
+        $intro = substr($intro, 0, strpos($intro, ' ', 140) );
+
         $story["title"] = $storyTitle;
         $story["path"] = "/" . $filename;
         $story["tags"] = $storyTags;
         $story["text"] = $storyText;
-        $story["raw"] = strip_tags($storyText);
+        $story["intro"] = $intro;
         $story["image"] = "";
+
 
         if(file_exists( $sourceFolder . "/" . $storyImage )) {
           $story["image"] = "/eventyr/" . $storyImage;
