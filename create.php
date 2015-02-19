@@ -183,12 +183,15 @@
           $output .= $taglist;
 
         $output .= '</aside>';
+        $output .= '<div class="ornament" aria-hidden="true">RQPPOS</div>';
+
       }
 
     } else {
       $output .= "<figure class=\"storyimage\"><img src='" . $story['image'] . "' alt='Trollet marsjerer nedover Karl Johans gate. Illustrasjon.'></figure>";
       $output .= "<h1>folkeeventyr.no</h1>";
       $output .= "<p class=\"intro\">Spennende norske folkeeventyr for store og små barn med illustrasjoner fra Asbjørnsen og Moe sin tid.</p>";
+      $output .= '<div class="ornament" aria-hidden="true">ACBCD</div>';
     }
 
     $output .= '<div class="audio">
@@ -205,7 +208,7 @@
         $output .= "<div class='category'>";
         $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
         $output .= StoryLinksByTag($tagpages, $tag, $stories);
-        $output .= "<div class=\"flourish\"></div>";
+        $output .= '<div class="ornament" aria-hidden="true">S</div>';
         $output .= "</div>";
       }
 
@@ -222,7 +225,7 @@
         $output .= "<div class='category'>";
         $output .= "<a href='/" . safeNorsk($tag) . "/'><h2>" . $tag . "</h2></a>";
         $output .= StoryLinksByTag($tagpages, $tag, $stories);
-        $output .= "<div class=\"flourish\"></div>";
+        $output .= '<div class="ornament separator" aria-hidden="true">S</div>';
 
         $output .= "</div>";
       }
@@ -231,10 +234,10 @@
 
 
     if (!$frontpage and !$fourofour) {
-      $output .= '<p id="finish">
-                    <span>Snipp, snapp, snute, så var eventyret ute.</span>
-                    <img class="separator" src="/style/end_deco.png" alt="Separator">
-                  </p>';
+      $output .= '<div id="finish">
+                    <p>Snipp, snapp, snute, så var eventyret ute.</p>
+                    <div class="ornament separator" aria-hidden="true">RSOPPQRS</div>
+                  </div>';
 
       $output .= '<ins class="adsbygoogle eventyr-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>';
       $output .= '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>';
@@ -244,14 +247,16 @@
         $output .= "<div class='category'>";
         $output .= "<a href='/" . safeNorsk($tag) . "/'><h3>Flere eventyr om " . $tag . "</h3></a>";
         $output .= StoryLinksByTag($story["tags"], $tag,  $stories);
-        $output .= "<div class=\"flourish\"></div>";
+        $output .= '<div class="ornament" aria-hidden="true">S</div>';
         $output .= "</div>";
       }
       $output .= "</div>";
     }
 
     else {
-      $output .= '<p id="finish"><img class="separator" src="/style/end_deco.png" alt="Separator"></p>';
+      $output .= '<div id="finish">
+                    <div class="ornament separator" aria-hidden="true">RSOPPQRS</div>
+                  </div>';
     }
 
     $output .= printFooter();
