@@ -35,6 +35,10 @@
         $storyTags = array_filter(array_map('trim', $storyTags));
         $storyText = "";
 
+        if ( file_exists($sourceFolder . "/" . $filename . ".mp3") ) {
+          $story["audio"] = "/eventyr/" . $filename . ".mp3";
+        }
+
         foreach($storyTags as $tag) {
           array_push($tags, $tag);
         }
@@ -194,12 +198,39 @@
       $output .= '<div class="ornament" aria-hidden="true">ACBCD</div>';
     }
 
-    $output .= '<div class="audio">
-      <!--<audio controls style="width: 100%">
-        <source src="">
-      </audio> -->
-    </div>
-    <div class="tekst">';
+    if ( isset($story["audio"]) ) {
+      $output .= '<div id="lydbok">
+                    <audio id="lydbok-audio">
+                      <source src="' . $story["audio"] . '">
+                    </audio>
+                    <a href="#" id="lydbok-kontroll"></a>
+                    <h2>Eventyret som lydbok</h2>
+                    <p>
+                      Hør eventyret lest av Morten Bilet. Dette er en variant av
+                      eventyret med noen språklige forenklinger.
+                    </p>
+                    <script>
+                      document.getElementById("lydbok-kontroll").onclick = function () {
+                        var lbContainer = document.getElementById("lydbok"),
+                            lbAudio = document.getElementById("lydbok-audio");
+                        if (lbContainer.className === "playing") {
+                          lbContainer.className = "paused";
+                          lbAudio.pause();
+                          _gaq.push(["_trackEvent", "Audio", "Pause", ' . $story["title"] .']);
+                        }
+                        else {
+                          lbContainer.className = "playing";
+                          lbAudio.play();
+                          _gaq.push(["_trackEvent", "Audio", "Play", ' . $story["title"] .']);
+                        }
+                        return false;
+                      };
+                    </script>
+                  </div>';
+    }
+
+
+    $output .= '<div class="tekst">';
 
     if ($frontpage) {
       $output .= "<div id='index'>";

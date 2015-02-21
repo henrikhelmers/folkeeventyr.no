@@ -1,0 +1,1 @@
+document.getElementById("lydbok-kontroll").onclick=function(){var e=document.getElementById("lydbok"),l=document.getElementById("lydbok-audio");return"playing"===e.className?(e.className="paused",l.pause()):(e.className="playing",l.play()),!1};

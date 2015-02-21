@@ -43,12 +43,32 @@
                 <article class="eventyr wrapper">
                   <div class="eventyr_deco">
                     <div class="eventyr_deco_two"><figure class="storyimage"><img src='/eventyr/bjoernen_stubbrumpet.png' alt='Illustrasjon til Hvorfor bjørnen er stubbrumpet.'></figure><h1>Hvorfor bjørnen er stubbrumpet</h1><aside id="tags">
-          et eventyr om bjørnen</aside><div class="ornament" aria-hidden="true">RQPPOS</div><div class="audio">
-      <!--<audio controls style="width: 100%">
-        <source src="">
-      </audio> -->
-    </div>
-    <div class="tekst"><div class='raw'><p><strong>Bj&oslash;rnen m&oslash;tte en gang</strong> reven, som kom luskende med et knippe fisk han
+          et eventyr om bjørnen</aside><div class="ornament" aria-hidden="true">RQPPOS</div><div id="lydbok">
+                    <audio id="lydbok-audio">
+                      <source src="/eventyr/bjoernen_stubbrumpet.mp3">
+                    </audio>
+                    <a href="#" id="lydbok-kontroll"></a>
+                    <h2>Eventyret som lydbok</h2>
+                    <p>
+                      Hør eventyret lest av Morten Bilet. Dette er en variant av
+                      eventyret med noen språklige forenklinger.
+                    </p>
+                    <script>
+                      document.getElementById("lydbok-kontroll").onclick = function () {
+                        var lbContainer = document.getElementById("lydbok"),
+                            lbAudio = document.getElementById("lydbok-audio");
+                        if (lbContainer.className === "playing") {
+                          lbContainer.className = "paused";
+                          lbAudio.pause();
+                        }
+                        else {
+                          lbContainer.className = "playing";
+                          lbAudio.play();
+                        }
+                        return false;
+                      };
+                    </script>
+                  </div><div class="tekst"><div class='raw'><p><strong>Bj&oslash;rnen m&oslash;tte en gang</strong> reven, som kom luskende med et knippe fisk han
 hadde stj&aring;let. &#171;Hvor har du f&aring;tt det fra?&#187; spurte bj&oslash;rnen.</p>
 
 <p>&#171;Jeg har v&aelig;rt ute og fisket, herr bj&oslash;rn!&#187; svarte reven.</p>

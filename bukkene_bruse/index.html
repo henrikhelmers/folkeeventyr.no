@@ -43,12 +43,32 @@
                 <article class="eventyr wrapper">
                   <div class="eventyr_deco">
                     <div class="eventyr_deco_two"><figure class="storyimage"><img src='/eventyr/bukkene_bruse.png' alt='Illustrasjon til De tre bukkene Bruse.'></figure><h1>De tre bukkene Bruse</h1><aside id="tags">
-          et eventyr om troll</aside><div class="ornament" aria-hidden="true">RQPPOS</div><div class="audio">
-      <!--<audio controls style="width: 100%">
-        <source src="">
-      </audio> -->
-    </div>
-    <div class="tekst"><div class='raw'><p><strong>Det var en gang</strong> tre bukker som skulle g&aring; til seters og gj&oslash;re seg fete, og
+          et eventyr om troll</aside><div class="ornament" aria-hidden="true">RQPPOS</div><div id="lydbok">
+                    <audio id="lydbok-audio">
+                      <source src="/eventyr/bukkene_bruse.mp3">
+                    </audio>
+                    <a href="#" id="lydbok-kontroll"></a>
+                    <h2>Eventyret som lydbok</h2>
+                    <p>
+                      Hør eventyret lest av Morten Bilet. Dette er en variant av
+                      eventyret med noen språklige forenklinger.
+                    </p>
+                    <script>
+                      document.getElementById("lydbok-kontroll").onclick = function () {
+                        var lbContainer = document.getElementById("lydbok"),
+                            lbAudio = document.getElementById("lydbok-audio");
+                        if (lbContainer.className === "playing") {
+                          lbContainer.className = "paused";
+                          lbAudio.pause();
+                        }
+                        else {
+                          lbContainer.className = "playing";
+                          lbAudio.play();
+                        }
+                        return false;
+                      };
+                    </script>
+                  </div><div class="tekst"><div class='raw'><p><strong>Det var en gang</strong> tre bukker som skulle g&aring; til seters og gj&oslash;re seg fete, og
 alle tre s&aring; hette de Bukken Bruse. P&aring; veien var det en bro over en foss,
 som de skulle over, og under den broen bodde et stort, f&aelig;lt troll, med
 &oslash;yne som tinntallerkener, og nese s&aring; lang som et riveskaft.</p>
