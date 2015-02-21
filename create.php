@@ -216,12 +216,12 @@
                         if (lbContainer.className === "playing") {
                           lbContainer.className = "paused";
                           lbAudio.pause();
-                          _gaq.push(["_trackEvent", "Audio", "Pause", ' . $story["title"] .']);
+                          _gaq.push(["_trackEvent", "Audio", "Pause", "' . $story["title"] .'"]);
                         }
                         else {
                           lbContainer.className = "playing";
                           lbAudio.play();
-                          _gaq.push(["_trackEvent", "Audio", "Play", ' . $story["title"] .']);
+                          _gaq.push(["_trackEvent", "Audio", "Play", "' . $story["title"] .'"]);
                         }
                         return false;
                       };
