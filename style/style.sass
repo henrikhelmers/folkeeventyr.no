@@ -1,4 +1,10 @@
 @font-face
+  font-family: "PlainBlack"
+  src: url("/style/PlainBlackWide-Normal.woff") format("woff")
+  font-weight: 700
+
+
+@font-face
   font-family: "Initials"
   src: url("/style/initials_tfb.woff") format("woff")
   font-weight: 400
@@ -52,7 +58,7 @@ $text-color: #1a1511
 body
   margin: 0
   background: #3a342c url("bg_woven.png") 50% 0
-  font: 400 19px/1.7 FellEnglish, Georgia, serif
+  font: 400 18px/1.7 FellEnglish, Georgia, serif
   padding: 100px 10px 10px 10px
   overflow-y: scroll
   color: $text-color
@@ -190,11 +196,13 @@ img
   border: none
 
 h1
-  font-weight: inherit
   font-size: 2.2em
-  line-height: 0.9
+  font-family: PlainBlack
+  +prefix(font-smoothing, antialiased)
+  -moz-osx-font-smoothing: grayscale
+  line-height: 1.1
   margin: 20px auto 5px auto
-  max-width: 9em
+  max-width: 14em
   text-align: center
   text-shadow: 0 0 6px rgba(155,123,76, 0.6)
   +prefix(user-select, text)
@@ -202,11 +210,12 @@ h1
 
 
 h2
+  font-family: PlainBlack
   margin-bottom: 0
   line-height: 1em
-  font-weight: inherit
 
 h3
+  font-family: PlainBlack
   margin-bottom: 0
   line-height: 1em
 
@@ -339,7 +348,7 @@ a
       margin-right: auto
     h3
       padding: 0 10px
-      line-height: 1.2
+      line-height: 1.4
       overflow: hidden
       white-space: nowrap
       text-overflow: ellipsis
