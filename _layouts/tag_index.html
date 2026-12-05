@@ -31,7 +31,7 @@ type: tag
       {% for post in posts %}
         <a href="{{ post.url }}" class="forhåndsvisning">
           <span class="bilde"{% if post.image %} style="background-image: url('/images/{{ post.image | prepend: "/" | replace: "//", "/" | remove_first: "/" }}')"{% endif %}></span>
-          <h3>{{ post.title }}</h3>
+          <h2>{{ post.title }}</h2>
           <p>
             Med {% include list-sentence.html items=post.tags end="." %}
           </p>

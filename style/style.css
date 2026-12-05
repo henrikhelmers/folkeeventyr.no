@@ -651,7 +651,11 @@ p.intro {
   padding-left: 50px;
   position: relative;
 
-  h3 {
+  h2 {
+    margin-top: 1em;
+    font-family: inherit;
+    font-size: 1.17em;
+
     @media (width > 680px) {
       white-space: nowrap;
     }
@@ -764,12 +768,14 @@ p.intro {
     background: no-repeat 50% 0 / cover;
   }
 
-  h3, p {
+  h2, p {
     margin-inline: 10px;
   }
 
-  h3 {
+  h2 {
     margin-top: 0;
+    font-family: inherit;
+    font-size: 1.17em;
   }
 
   p {
