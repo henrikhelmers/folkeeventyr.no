@@ -31,7 +31,7 @@ som feilte kongen, siden han så så uglad ut.
 
 "Det torde vel enda hende", sa tiggerkjerringa; "det skal ofte lite til,
 når lykka vil. Kongen tenker på det at han ingen arving har til land og
-rike; men det trenger han ikke sørge for", sa hun; - han skulle ha tre
+rike; men det trenger han ikke sørge for", sa hun; – han skulle ha tre
 døtre med dronningen sin, men han måtte akte dem vel, så de ikke kom
 under bar himmel før de ble femten år gamle; ellers kom det en snefloke
 og tok dem.
@@ -50,9 +50,9 @@ femten år gamle alle sammen.
 Så var det en dag, ikke lenge før den yngste kongsdatteren skulle fylle
 sitt femtende år. Kongen og dronningen var ute og kjørte i godværet, og
 prinsessene sto i vinduet og så ut. Solen skinte, og alt sto så grønt og
-vakkert at de syntes de måtte ut - det fikk gå som det kunne. Så tagg og
+vakkert at de syntes de måtte ut – det fikk gå som det kunne. Så tagg og
 overhengte de vakten alle tre, og ba at han skulle slippe dem ned i
-hagen; han kunne selv se så varmt og vakkert det var, - det kunne da
+hagen; han kunne selv se så varmt og vakkert det var, – det kunne da
 aldri komme vintervær en slik dag. Ja, han syntes ikke det så likt ut
 til det, vaktmannen heller, og når de endelig skulle og måtte ut, så
 fikk de vel gå, sa han; men det skulle bare være en ørliten stund, og
@@ -326,7 +326,7 @@ pure sølv; der satt den mellomste og spant på en sølvrokk.
 "Å kjære vene, bare gå!" sa prinsessen; "finner han deg her, tar han
 livet ditt på flekken!"
 
-"Det er von det, - tar ikke jeg hans først", sa soldaten.
+"Det er von det, – tar ikke jeg hans først", sa soldaten.
 
 "Ja, vil du endelig", sa hun, "så får du krype bak det store karet ute i
 forstuen. Men du må skynde deg å komme, straks du hører jeg lokker på
@@ -372,7 +372,7 @@ det så en kunne få vondt i øynene.
 Prinsessen gråt og ba; men det hjalp ikke, han ville og han skulle bli.
 Ja, da det ikke var annet for, så skulle han friste om han kunne bruke
 trollsverdet ute på forstubordet. Men det var ikke mer enn så han rugget
-det - det var enda mye større og sværere, det sverdet, enn de andre to.
+det – det var enda mye større og sværere, det sverdet, enn de andre to.
 Så måtte han ha hornet ned av veggen og ta tre drag av det; men enda
 orket han ikke mer enn å lette sverdet; da han hadde tatt tre
 styrkedrikker til, kunne han løfte det, og da han hadde drukket enda tre
@@ -401,7 +401,7 @@ av lukten enda likevel.
 Ja, han gjorde så; og da han snorket som best, stødde hun oppunder
 hodene med benker og dyner, så hun kom seg unna, og tok til å lokke på
 hønene. Så kom soldaten på hoselesten, og hugg til trollet så åtte hoder
-røk av med én gang - sverdet var for kort og rakk ikke lenger.
+røk av med én gang – sverdet var for kort og rakk ikke lenger.
 
 Det niende hodet våknet og ga seg til å brøle: "Tvi, tvi, her lukter
 kristent!"
@@ -526,7 +526,7 @@ Til sist var det ikke flere gullsmeder igjen enn én, og det var en
 gammel skrøpelig en, som ikke hadde gjort et skikkelig arbeid på mange
 år, men bare kløtret med litt sølvarbeid, så vidt han kunne livnære seg.
 Ham gikk soldaten til og ga seg i lære hos, og han ble så glad ved å få
-en læregutt, - for det hadde han ikke hatt på år og dag - at han grov
+en læregutt, – for det hadde han ikke hatt på år og dag – at han grov
 fram en lerke av kisten sin og satte seg til å drikke med soldaten. Det
 varte ikke lenge før brennevinet gikk til hodet på ham, og da den andre
 merket det, overtalte han ham til å gå opp til kongen og si seg god for

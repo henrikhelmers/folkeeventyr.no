@@ -62,7 +62,7 @@ Rett som det var, så kom trollet. "Hvem er det som rører min skog?" sa det.
 
 "Den er likså mye min som din", sa stuten.
 "Det skal vi nappes om", skrek trollet.
-"Kan så det", sa stuten - og røk på trollet, og stanget ut øynene på det og kjørte hornene tvers igjennom det, så tarmene rant ut, men det slo like godt, og det varte i tre samfulle dager før stuten fikk livet av det. Men da var han også så ussel og oppgitt, at han med nød og neppe kunne røre seg, og så full med sår at blodet rant. Så sa han til kongsdatteren, at hun skulle ta smurningshornet som hang ved beltet til trollet og smøre ham med. Det gjorde hun, og så kom han seg; men de måtte ligge over og hvile en uke, før han orket å gå lenger.
+"Kan så det", sa stuten – og røk på trollet, og stanget ut øynene på det og kjørte hornene tvers igjennom det, så tarmene rant ut, men det slo like godt, og det varte i tre samfulle dager før stuten fikk livet av det. Men da var han også så ussel og oppgitt, at han med nød og neppe kunne røre seg, og så full med sår at blodet rant. Så sa han til kongsdatteren, at hun skulle ta smurningshornet som hang ved beltet til trollet og smøre ham med. Det gjorde hun, og så kom han seg; men de måtte ligge over og hvile en uke, før han orket å gå lenger.
 
 Endelig ga de seg på veien igjen; men stuten var skrøpelig ennå, og det gikk ikke fort i førstningen. Kongsdatteren ville spare stuten, og sa at hun var så ung og lett på foten, hun kunne gjerne gå; men det fikk hun slett ikke lov til; hun måtte sette seg opp på ryggen hans igjen.
 

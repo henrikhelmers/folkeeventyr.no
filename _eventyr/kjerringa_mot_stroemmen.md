@@ -47,7 +47,7 @@ elven, like ved en dyp høl.
 arbeid; men det trur jeg nok skal bli en rar skur som de klipper med
 sauesaks", sa han. "Skal vi slett ikke få lov å skjære åkeren nå da?"
 
-"Nei, nei - klippe, klippe, klippe!" ropte kjerringa, hoppet opp og
+"Nei, nei – klippe, klippe, klippe!" ropte kjerringa, hoppet opp og
 klippet med fingrene etter nesen på mannen. Men i ilska aktet hun seg
 ikke, og så snåvet hun i en stokk-ende på broen og dumpet i elven.
 

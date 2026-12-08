@@ -40,8 +40,8 @@ ungen.
 de om pannekake alle sammen, den ene vakrere enn den andre, for de var
 så sultne og snille.
 
-"Ja, barna mine, bi nå bare til den vender seg", sa hun - til jeg får
-vendt den, skulle hun sagt - "så skal dere få pannekake alle sammen; se
+"Ja, barna mine, bi nå bare til den vender seg", sa hun – til jeg får
+vendt den, skulle hun sagt – "så skal dere få pannekake alle sammen; se
 bare hvor tykk og velnøyd den ligger der."
 
 Da pannekaken hørte dette, ble den redd, og rett som det var, så vendte

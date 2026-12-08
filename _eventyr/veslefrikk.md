@@ -116,11 +116,11 @@ for så hadde hver sin og han hadde ingen.
 
 "Ja, siden du har slikt et godt hjertelag at du har gitt bort alt det du
 åtte", sa fattigmannen, "så skal jeg gi deg et ønske for hver skilling."
--det var den samme fattigmannen som hadde fått dem alle tre; han hadde
+– det var den samme fattigmannen som hadde fått dem alle tre; han hadde
 bare skapt seg om for hver gang, så gutten ikke kunne kjenne ham igjen.
 
 "Jeg har støtt hatt slik hug til å høre fela låte, og se at folk var så
-lystige og glade at de danset", sa gutten, "så - får jeg ønske det jeg
+lystige og glade at de danset", sa gutten, "så – får jeg ønske det jeg
 vil, så vil jeg ønske meg en fele, som er slik at alt som har liv, må
 danse etter den", sa han.
 
@@ -221,7 +221,7 @@ og spurte om de kunne nekte ham et ønske, om han ikke kunne få lov til
 én ting: han hadde slik lyst til å låte en låt og leike en leik på fela
 før de hengte ham.
 
-—Nei, det var både synd og skam å nekte ham det, sa
+– Nei, det var både synd og skam å nekte ham det, sa
 de; det var ikke nei til det han ba om. Men lensmannen ba for Guds
 skyld, at de ikke skulle la ham få lov til å klunke på en streng, ellers
 var det ute med dem alle sammen; skulle gutten ha lov til å spille,

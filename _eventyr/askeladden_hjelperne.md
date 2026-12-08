@@ -23,7 +23,7 @@ om: >
 
 **Det var en gang** en konge, som hadde hørt tale om et skip som gikk like fort til lands som til vanns, og et slikt skip ville han også ha. Til den som kunne bygge det, lovte han ut kongsdatteren og halve kongeriket, og det lyste han opp på kirkebakken over hele landet (det var slik de folk fikk vite ting I gamle dager).
 
-Det var mange som prøvde, må vite, for halve riket kunne være godt å ha, og kongsdatteren kunne være gjevt å ha attpå—men ille gikk det med de fleste.
+Det var mange som prøvde, må vite, for halve riket kunne være godt å ha, og kongsdatteren kunne være gjevt å ha attpå – men ille gikk det med de fleste.
 
 Så var det tre brødre som bodde borte i en skogbygd, den eldste het Per, den mellomste het Pål og den yngste het Espen Askeladd, det var fordi han støtt satt og grov og raket i asken i peisen.
 
@@ -66,7 +66,7 @@ Da Pål var kommet hjem, ville Askeladden i vei og ba moren om niste. "Kanskje k
 
 
 "Ja, det var likt til det," sa moren; "du som aldri gjør annet enn å rote og rake i aska! Nei, *du* får ikke noen niste!" sa moren.
-Askeladden ga seg ikke for det, han ba så lenge at han fikk lov til slutt. Men noen god niste fikk han ikke, - men han lurte med seg et par havrelefser og en doven øltår, og la av gårde.
+Askeladden ga seg ikke for det, han ba så lenge at han fikk lov til slutt. Men noen god niste fikk han ikke, – men han lurte med seg et par havrelefser og en doven øltår, og la av gårde.
 
 Da han hadde gått en stund, møtte han den samme gamle kallen, som var så kroket og ussel og stakkarslig.
 "Hvor skal du hen?" sa mannen.
@@ -75,7 +75,7 @@ Da han hadde gått en stund, møtte han den samme gamle kallen, som var så krok
 
 
 "Hva har du i sekken din?" spurte mannen.
-"Å, det er ikke stort å tale om—det skulle nå være niste," svarte Askeladden.
+"Å, det er ikke stort å tale om – det skulle nå være niste," svarte Askeladden.
 "Gir du meg litt av nista di, skal jeg hjelpe deg," sa mannen.
 "Gjerne det," sa Askeladden, "men det er ikke annet enn to havrelefser og en doven øltår."
 Det var det samme hva det var, bare han fikk litt av det, så skulle han nok hjelpe ham.

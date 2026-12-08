@@ -1,5 +1,5 @@
 ---
-title: God Dag, Mann! - Økseskaft
+title: God Dag, Mann! – Økseskaft
 tags:
   - mannfolk
   - lensmannen
@@ -60,7 +60,7 @@ enda. "God dag, mann!" sa han.
 
 "Økseskaft", sa ferjemannen.
 
-"Jaså - -" sa lensmannen. "Hvor langt er det til gjestgiveren?" spurte
+"Jaså – –" sa lensmannen. "Hvor langt er det til gjestgiveren?" spurte
 han.
 
 "Opp under denne kvisten", sa mannen og pekte et stykke opp på

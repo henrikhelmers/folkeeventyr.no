@@ -212,7 +212,7 @@ felle, finn vil ikke bjørn skyte, bjørn vil ikke gråbein slå, gråbein
 vil ikke rev rive, rev vil ikke Hårslå bite, Hårslå vil ikke hjem gå til
 rette kveldvordstid i dag, jeg er sulten, vil ha mat!"
 
-"Ja, gi meg litt melk til de små ungene mine, så -", sa kjetta.
+"Ja, gi meg litt melk til de små ungene mine, så –", sa kjetta.
 
 Ja, det skulle hun få.
 
@@ -220,9 +220,9 @@ Så bet kjetta musa, og musa skar repet og repet hengte smeden, og smeden
 smidde øksa, og øksa hugg klaven, og klaven strypte oksen, og oksen
 drakk vannet, og vannet slokket varmen, og varmen brente furua, og furua
 felte finnen, og finnen skjøt bjørnen, og bjørnen slo gråbeinen og
-gråbeinen rev reven, og reven bet Hårslå - og Hårslå på spranget: fløy
+gråbeinen rev reven, og reven bet Hårslå – og Hårslå på spranget: fløy
 hjem under låvevegg og brøt av seg både lår og legg.
 
-"Mæ-æ-æ!" sa geita ... Der lå hun, og er hun ikke dau, så hinker hun på
+"Mæ-æ-æ!" sa geita … Der lå hun, og er hun ikke dau, så hinker hun på
 tre ben. Men Espen, han sa hun kunne ha det så godt, for det hun ikke
 ville hjem gå til rette kveldvordstid.

@@ -265,9 +265,9 @@ karet bli fullt"; så talte han om pipa han fikk, og om stuepiken, som
 kom til ham og ville kjøpe den for hundre daler, og om alle kyssene hun
 måtte gi attpå borte i skogbakken; og så talte han om prinsessen,
 hvordan hun kom til ham og kysset ham så vel for pipa, for det ingen så
-eller hørte det, borte i skogen - "jeg må noe juge i hop, skal karet bli
+eller hørte det, borte i skogen – "jeg må noe juge i hop, skal karet bli
 fullt", sa Espen Askeladd; så talte han om dronningen, hvor nøye hun var
-på skillingen, og hvor flongs hun var med smellkyss - "jeg må noe juge i
+på skillingen, og hvor flongs hun var med smellkyss – "jeg må noe juge i
 hop, skal karet bli fullt", sa Espen Askeladden.
 
 "Nå synes jeg det er temmelig fullt, jeg", sa kongen.
@@ -275,8 +275,8 @@ hop, skal karet bli fullt", sa Espen Askeladden.
 "Å inte", sa dronningen.
 
 Så tok han på å tale om at kongen kom til ham, og om den kvite hoppa som
-gikk nedi myra - og dersom han ville ha pipa, så fikk han - så fikk han
--"ja, med forlov, jeg må noe juge i hop, skal karet bli fullt", sa Espen
+gikk nedi myra – og dersom han ville ha pipa, så fikk han – så fikk han
+– "ja, med forlov, jeg må noe juge i hop, skal karet bli fullt", sa Espen
 Askeladd.
 
 "Holdt, holdt, det er fullt, gutt!" skrek kongen; "ser du ikke at det

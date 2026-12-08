@@ -6,7 +6,7 @@
 
 Det var mange som prøvde, må vite, for halve riket kunne være godt å ha, mente de vel, og kongsdatteren kunne være bra å ha attpå. Men ille gikk det med de aller fleste.
 
-Så var det tre brødre borte i en skogbygd—den eldste hette Per, den andre hette Pål og den yngste Espen Askeladd, siden han støtt satt og gravde og raket i asken. Men den søndagen da det ble lyst opp om skipet som kongen ville ha, var det som ved et lykketreff at han var ved kirken han også. Da han kom hjem og fortalte det, ba Per, som var den eldste, moren sin om niste; for nå ville han i veien og prøve om han kunne bygge skipet og vinne kongsdatteren og halve riket.
+Så var det tre brødre borte i en skogbygd – den eldste hette Per, den andre hette Pål og den yngste Espen Askeladd, siden han støtt satt og gravde og raket i asken. Men den søndagen da det ble lyst opp om skipet som kongen ville ha, var det som ved et lykketreff at han var ved kirken han også. Da han kom hjem og fortalte det, ba Per, som var den eldste, moren sin om niste; for nå ville han i veien og prøve om han kunne bygge skipet og vinne kongsdatteren og halve riket.
 
 Da han hadde fått nisteskreppen på nakken, dro han av gårde. På veien møtte han en gammel mann, som var så kroket og gudnådslig.
 
@@ -44,7 +44,7 @@ Da Pål var kommet hjem, ville Askeladden legge i vei, og ba moren om niste. "Ka
 
 "Ja, det var likt til det", sa moren; "du som aldri gjør annet enn å rote og rake i aska! Nei, du får ikke noen niste!" sa kjerringa.
 
-Askeladden ga seg ikke for det, han ba så lenge at han fikk lov til sist. Niste fikk han ikke, var det likt seg det - men han lurte med seg et par havrelefser og en doven øltår, og la av gårde.
+Askeladden ga seg ikke for det, han ba så lenge at han fikk lov til sist. Niste fikk han ikke, var det likt seg det – men han lurte med seg et par havrelefser og en doven øltår, og la av gårde.
 
 Da han hadde gått en stund, møtte han den samme gamle kallen, som var så kroket og ussel og gudnådslig.
 
@@ -66,7 +66,7 @@ Det var det samme hva det var; bare han fikk det, skulle han nok hjelpe ham.
 
 Da de kom opp til gamle-eika i skogen, så sa mannen: "Nå skal du skåre ut ei flis, og den skal du sette inn igjen som den har sittet, og når du har gjort det, kan du legge deg til å sove." Ja, Askeladden gjorde som han sa, han la seg til å sove
 
-I søvne syntes han han hørte det hugg og hamret og tømret og saget og snekret, men våken kunne han ikke bli før mannen vekket ham—da sto skipet fullt ferdig jevnsides med eika. "Nå skal du stige oppi, og alle dem du møter, skal du ta med deg", sa kallen. Ja, Espen Askeladd takket for skipet, seilte avsted, og sa det skulle han gjøre.
+I søvne syntes han han hørte det hugg og hamret og tømret og saget og snekret, men våken kunne han ikke bli før mannen vekket ham – da sto skipet fullt ferdig jevnsides med eika. "Nå skal du stige oppi, og alle dem du møter, skal du ta med deg", sa kallen. Ja, Espen Askeladd takket for skipet, seilte avsted, og sa det skulle han gjøre.
 
 Da han hadde seilt et stykke, kom han til en lang, mager fant som lå bortmed et berg og åt gråstein. "Hva er du for en kar, som ligger her og eter gråstein?" sa Askeladden.
 

@@ -33,7 +33,7 @@ Den eldste ville i veien først; så strøk han av gårde, og da han kom til kon
 
 "Ja, det er vel nok", sa kongen, "men det kan visst lite nytte, min mann, for her har vært så mange som har prøvd seg; datter min er så sorgfull at det ikke nytter, og jeg ville nødig at flere skulle komme i ulykke."
 
-Men han mente det skulle nok nytte. Det kunne ikke være så farlig en sak å få en kongsdatter til å le for ham, for de hadde ledd så mange ganger av ham, både fornemme og simple, da han tjente soldat og ekserserte under Nils fløymann. - Så la han ut på tråkka, utenfor vinduet til kongsdatteren, og tok på å eksersere etter Nils fløymann. Men det hjalp ikke. Kongsdatteren var like stø og alvorlig. Så tok de ham og skar tre brede, røde remmer av ryggen hans og sendte ham hjem igjen.
+Men han mente det skulle nok nytte. Det kunne ikke være så farlig en sak å få en kongsdatter til å le for ham, for de hadde ledd så mange ganger av ham, både fornemme og simple, da han tjente soldat og ekserserte under Nils fløymann. – Så la han ut på tråkka, utenfor vinduet til kongsdatteren, og tok på å eksersere etter Nils fløymann. Men det hjalp ikke. Kongsdatteren var like stø og alvorlig. Så tok de ham og skar tre brede, røde remmer av ryggen hans og sendte ham hjem igjen.
 
 Da han vel var kommet hjem, ville den andre sønnen i veien. Han var skolemester, og en underlig figur til kar var det. Han var låghalt, og det så det forslo. Best han var liten som en guttunge, reiste han seg på det lange benet sitt, og ble så stor som et troll. Og til å legge ut var han riktig svær.
 
@@ -47,8 +47,8 @@ til kongsdatteren, og han prekte og messet etter syv prester, og leste
 og sang etter syv klokkere som hadde vært i bygda der. Kongen lo så han
 måtte holde seg i svalstolpen, og kongsdatteren ville til å dra på
 smilen, hun òg, men så var hun like stø og alvorlig igjen, og så gikk
-det ikke bedre med Pål skolemester enn det hadde gått med Per soldat -
-for Per og Pål hette de, måvite. - De tok ham og skar tre røde remmer av
+det ikke bedre med Pål skolemester enn det hadde gått med Per soldat –
+for Per og Pål hette de, måvite. – De tok ham og skar tre røde remmer av
 ryggen hans og strødde salt i, og så sendte de ham hjem igjen.
 
 Så ville den yngste i veien, og det var Tyrihans. Men brødrene lo og
@@ -73,7 +73,7 @@ bøtta si så sakte under fisken. Men da han skulle gå hjem til
 kongsgården, møtte han en gammel kjerring, som leide en gullgås.
 
 "God dag, bestemor!" sa Tyrihans. "Det var en ven fugl du har; og så
-gilde fjør da! Det lyser av dem lang vei; - hadde en slike fjør, kunne
+gilde fjør da! Det lyser av dem lang vei; – hadde en slike fjør, kunne
 en slippe å spikke tyristikker", sa han.
 
 Kjerringa syntes vel så godt om fisken Tyrihans hadde i bøtta si, og sa
@@ -116,8 +116,8 @@ er gasse og hvem som er gås av dem? Det må vel være gassen han som
 rugger i forveien. Gåsa, gåsa, gåsa, gåsa, gåsa!" lokket han og kastet
 med hånden, som om han strødde korn for gjessene.
 
-Men flokken stanset ikke - kjerringa og mannen så bare arg på smeden for
-det han gjorde narr av dem. - Så sa smeden: "Det skulle være artig å
+Men flokken stanset ikke – kjerringa og mannen så bare arg på smeden for
+det han gjorde narr av dem. – Så sa smeden: "Det skulle være artig å
 holde hele gåseflokken, så mange de er;" for han var en sterk mann, og
 så tok han tak med smietangen bak i enden på den gamle mannen, og mannen
 både skrek og vred seg, men Tyrihans sa:

@@ -21,7 +21,7 @@ om: >
 **Bjørnen og reven** hadde en gang kjøpt seg en smørholk i hop; den skulle
 de ha til jul, og derfor gjemte de den under en tykk granbuske. Så gikk
 de et stykke bort og la seg i en solbakke til å sove. Da de hadde ligget
-en stund, reiste reven seg og ropte: "Ja!"...satte avsted, og like bort
+en stund, reiste reven seg og ropte: "Ja!"…satte avsted, og like bort
 til smørholken, som han åt en god tredjepart av. Men da han kom igjen,
 og bjørnen spurte hvor han hadde vært, siden han var så feit om flabben,
 sa han: "Tror du ikke jeg ble bedt i barsel da?"

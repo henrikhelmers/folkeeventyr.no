@@ -11,7 +11,7 @@ bjørn.
 
 "Vil du ikke ha meg til gjeter?" spurte bjørnen.
 
-"Jo, bare du kan lokke, så -" sa konen.
+"Jo, bare du kan lokke, så –" sa konen.
 
 "Hø-i!" sa bjørnen.
 
@@ -25,7 +25,7 @@ Da hun hadde gått et stykke, møtte hun en ulv.
 
 "Vil du ikke ha meg til gjeter?" spurte ulven.
 
-"Ja, kan du lokke, så -" sa konen.
+"Ja, kan du lokke, så –" sa konen.
 
 "Uh-uh!" sa ulven.
 
@@ -39,7 +39,7 @@ Da hun hadde gått et stykke til, så møtte hun en rev.
 
 "Vil du ikke ha meg til gjeter?" spurte reven.
 
-"Jo, bare du kan lokke, så -" sa konen.
+"Jo, bare du kan lokke, så –" sa konen.
 
 "Dill-dall-holom!" sa reven, så grant og fint.
 

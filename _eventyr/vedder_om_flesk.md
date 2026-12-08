@@ -52,7 +52,7 @@ bite", sa han.
 
 Så skulle de til å nevne opp trærne.
 
-"Toll, furu, tyri!" brummet bjørnen - grov i målet var han.
+"Toll, furu, tyri!" brummet bjørnen – grov i målet var han.
 
 Men dette var bare ett tre, for toll er ikke annet enn furu, det heller.
 

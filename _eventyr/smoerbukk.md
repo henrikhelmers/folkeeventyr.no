@@ -15,7 +15,7 @@ om: >
   skrev det ned.
 ---
 
-**Det var en gang** en kjerring som satt og bakte. Hun hadde en liten gutt—han var så tykk og fet og ville så gjerne ha god mat. Derfor kalte hun ham Smørbukk. Hun hadde også en hund de kalte Gulltann. Rett som det var, satte hunden i å gjø.
+**Det var en gang** en kjerring som satt og bakte. Hun hadde en liten gutt – han var så tykk og fet og ville så gjerne ha god mat. Derfor kalte hun ham Smørbukk. Hun hadde også en hund de kalte Gulltann. Rett som det var, satte hunden i å gjø.
 
 "Spring ut, du Smørbukken min", sa kjerringa, "og se etter hvem det er Gulltann gjør på."
 

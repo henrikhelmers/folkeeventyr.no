@@ -191,7 +191,7 @@ Halvor spurte om han ikke kunne bli der og få hus natten over.
 Nei, det kunne han slett ikke; "vi har det ikke slik", sa de, "vi har
 hverken det ene eller det andre som en sånn herre kan være tjent med;
 men det er best han går opp på gården; det er ikke lange stykket, han
-kan se skorsteinspipa herfra - der har de fullt opp av allting."
+kan se skorsteinspipa herfra – der har de fullt opp av allting."
 
 Halvor var ikke mye for det, han ville bli; men folkene ble ved sitt, at
 han skulle gå opp til gården, for der kunne han få både mat og drikke,
@@ -259,7 +259,7 @@ De satte seg der, og da de hadde sittet en stund, sa den yngste
 prinsessen: "Jeg får vel lyske deg litt jeg, Halvor." Ja, Halvor la
 hodet i fanget hennes, så lysket hun ham, og det varte ikke lenge før
 Halvor sov. Så tok hun ringen av ham og satte en annen i stedet, og så
-sa hun: "Hold nå i meg, som jeg holder dere, - og gi vi så var på Soria
+sa hun: "Hold nå i meg, som jeg holder dere, – og gi vi så var på Soria
 Moria slott!"
 
 Da Halvor våknet, kunne han nok skjønne han hadde mistet prinsessene, og
@@ -273,7 +273,7 @@ veien. Da han hadde gått et stykke, møtte han en mann med en skikkelig
 hest; den ville han kjøpe, og tok på å tinge med mannen.
 
 "Ja, jeg har riktignok ikke tenkt å selge den", sa mannen, "men når vi
-kunne bli forlikt, så -"
+kunne bli forlikt, så –"
 
 Halvor spurte da hva han ville ha for den.
 

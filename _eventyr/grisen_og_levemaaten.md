@@ -16,7 +16,7 @@ om: >
 
 
 **Det var en gang** grisen var lei av levemåten sin, og så fikk han for seg
-at han skulle til tings og få dom for en annen levemåte - han fikk
+at han skulle til tings og få dom for en annen levemåte – han fikk
 friste lykken han som andre, enten det ble til det tynne eller det
 tykke.
 

@@ -54,7 +54,7 @@ sending da?" sa kongen.
 
 "Å, den kommer nok fra han Herreper", sa gutten.
 
-"Han Herreper?" sa kongen; "hvor skal jeg nå si han bor henne?" - for
+"Han Herreper?" sa kongen; "hvor skal jeg nå si han bor henne?" – for
 han syntes det var skam han ikke skulle kjenne så bra en mann.
 
 Men det ville gutten slett ikke ut med; han torde ikke det for husbonden
@@ -140,7 +140,7 @@ Om litt igjen kom de til en stor flokk med vakre, brandete kyr; de var
 så fete at det glinste i dem.
 
 "Vil du si at den bølingen er hans Herreper, når kongen spør deg, skal
-du få denne sølvøsen", sa katta til gjeterjenta - sølvøsen hadde hun
+du få denne sølvøsen", sa katta til gjeterjenta – sølvøsen hadde hun
 også tatt med seg fra kongsgården.
 
 "Ja, gjerne det", sa gjeterjenta.
@@ -157,7 +157,7 @@ hester: det var de vakreste hester en kunne se, store og fete, og seks
 av hver lett, både røde og blakke og blå.
 
 "Vil du si at den hestedriften er hans Herreper, når kongen spør deg,
-skal du få dette sølvstaupet", sa katta til gjeteren - staupet hadde hun
+skal du få dette sølvstaupet", sa katta til gjeteren – staupet hadde hun
 også tatt med fra kongsgården.
 
 Ja, det ville han nok, sa gutten.

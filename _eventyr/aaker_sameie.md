@@ -25,6 +25,6 @@ om: >
 Ja, det ville bjørnen.
 Men da de hadde tresket fikk reven korn, og bjørnen ikke annet enn taver og teger. Bamsen likte ikke dette, men reven sa det var slik som de var forlikt om. "I år er det jeg som har vinningen", sa reven, "et annet år er det du."  da skal du ha toppen, og jeg får nøyes med rota."
 
-Men da våronna kom, spurte Mikkel hva bjørnen mente om neper. "Jo, det var bedre kost enn korn", sa han—og det mente reven òg.
+Men da våronna kom, spurte Mikkel hva bjørnen mente om neper. "Jo, det var bedre kost enn korn", sa han – og det mente reven òg.
 
 Da høsten kom tok reven nepene, og bjørnen fikk kålen. Men da ble bamsen så harm at han skilte lag med Mikkel med det samme.

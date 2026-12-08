@@ -46,7 +46,7 @@ hadde han ikke en skilling igjen.
 *"Nå har du vel både __levemåte__ og __skillinger__?"* sa kjerringa.
 
 "Ja, nå skal det bli levemåte, mor", sa kullbrenneren, "for nå er jeg
-blitt prest!" sa han; "her ser du både kappa og kragen!" - "Det skal du
+blitt prest!" sa han; "her ser du både kappa og kragen!" – "Det skal du
 få meg til å tro; sterkt øl gjør store ord", sa kjerringa, "du er like
 sæl hva for en ende snur opp, du", sa hun.
 
@@ -70,8 +70,8 @@ han i prestlære, skulle han få kall; var det en prest, skulle han bli
 prost; var det en prost, skulle han bli bisp, og var han bisp, skulle
 han bli nest etter kongen. Så gikk kongen fra den ene til den andre og
 spurte dem alle sammen, og da han kom til kullbrenneren, så sa han:
-"Hvem er du?" - "Jeg er den vise prest og den sanne profet", sa
-kullbrenneren. - "Så kan du vel si meg hvem som har tatt ringen min da?"
+"Hvem er du?" – "Jeg er den vise prest og den sanne profet", sa
+kullbrenneren. – "Så kan du vel si meg hvem som har tatt ringen min da?"
 sa kongen.
 
 "Ja, det er ikke rent ut av von og vett at det som har skjedd i mørket,
@@ -155,16 +155,16 @@ var det så fullt av folk som ville lye på presten, at det mest ikke var
 rom til dem i kirken. Ja, han kom da òg, og reiste opp på stolen med det
 samme; der sto han en stund og sa ikke et ord; men så smelte han på med
 én gang og ropte: "Hør du gamle Bukke-Berit, hvorfor sitter du så langt
-bak i kirken?" - "Å, jeg har slike sunde skor, far", sa hun. "Å, du
+bak i kirken?" – "Å, jeg har slike sunde skor, far", sa hun. "Å, du
 kunne ta deg et gammalt purkeskinn og gjøre deg nye skor, så kunne du
-komme likeså langt fram i kirken, du som de andre dannekvinner. -
+komme likeså langt fram i kirken, du som de andre dannekvinner. –
 Forresten så må I betenke hva for vei I går på; for jeg ser, når I
 kommer til kirken, så kommer somme nordenfra og somme sønnenfra; og det
 samme er det når I reiser fra kirken igjen; men I stanser vel, og da
 spørs det hvor det blir av jer. Ja, hvem vet hvor det blir av oss alle
-sammen. - Så skal jeg lyse opp ei svart merr som er blitt borte for
+sammen. – Så skal jeg lyse opp ei svart merr som er blitt borte for
 gamle prestemor. Hun har hovskjegg og hengeman og mere slikt, som jeg
-ikke vil nevne på dette sted. - Og så har jeg et hull på min gamle
+ikke vil nevne på dette sted. – Og så har jeg et hull på min gamle
 bukselomme, det vet jeg, men ikke I; men om noen har en lapp som kunne
 høve til hullet, det vet hverken I eller jeg."
 

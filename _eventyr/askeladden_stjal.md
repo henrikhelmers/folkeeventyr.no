@@ -174,8 +174,8 @@ bøyde han hodet bakover og skar det av trolldatteren, og kokte så det
 halve og stekte det halve og satte det på bordet. Så tok han på seg
 klærne hennes og satte seg borti kroken.
 
-Da trollet kom hjem med gjestebudsfolkene, ba han datteren - for han
-trodde det var henne, som satt der, han - at hun også skulle komme og få
+Da trollet kom hjem med gjestebudsfolkene, ba han datteren – for han
+trodde det var henne, som satt der, han – at hun også skulle komme og få
 seg mat.
 
 "Nei", svarte gutten, "jeg vil ikke ha mat; jeg er så stur og lei av
@@ -185,7 +185,7 @@ meg."
 
 "Ja, hvor er nå den henne da?" spurte Askeladden igjen.
 
-"Du vet vel det du - du har jo sist brukt den; den henger jo der over
+"Du vet vel det du – du har jo sist brukt den; den henger jo der over
 døra!" sa trollet.
 
 Gutten lot seg ikke si to ganger; han tok den og gikk ut og inn og

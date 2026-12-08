@@ -116,7 +116,7 @@ lasset alene.
 
 Da han kom fram til kongsgården, sto kongen og tømmerfuten hans i svalen
 og skulle ta imot ham, for det han hadde faret så ille med skogen
--tømmerfuten hadde vært borti der og sett på det. Men da Mumle Gåsegg
+– tømmerfuten hadde vært borti der og sett på det. Men da Mumle Gåsegg
 kom dragende hjem med halve tømmerskogen, ble kongen både arg og redd,
 og så tenkte han han fikk vel fare varlig med ham, siden han var så
 sterk.
@@ -230,7 +230,7 @@ Og slik gikk det; Mumle holdt i skaftet, og Gamle-Erik kavet etter
 klubben, til de kom til en dyp dal; der sprang Mumle fra den ene
 bergtoppen over på den andre, og Gamle-Erik var så het til å sette
 etter, at han rente like imot klubben og datt ned i dalen og brøt av den
-ene foten sin - der lå han.
+ene foten sin – der lå han.
 
 "Der har du landskylden", sa Mumle Gåsegg, da han kom til kongsgården,
 og slengte pengeskreppen bort til kongen så det braket i svalen.
@@ -293,7 +293,7 @@ gamlemor til trollet og snorksov.
 Hjem igjen fór de til vanns, og da de var kommet utpå, kom
 gamlekjerringa etter. Hun kunne ikke nå dem; så ga hun seg til å drikke,
 og hun drakk så det minket og vannet falt; men havet rådde hun ikke med
-ådrikke opp - så sprakk hun.
+ådrikke opp – så sprakk hun.
 
 Da de kom til lands, sende Mumle Gåsegg bud at kongen skulle hente
 sverdet. Han sendte fire hester, nei de rugget det ikke; han sendte
@@ -377,15 +377,15 @@ skulle ha tollen han hadde tinget på.
 
 Mumle Gåsegg ville ha kongen med seg og prøve broen, men det hadde han
 ingen hug til. Så satte han seg sjøl opp på en hest, og slengte den
-digre kongsgårdsbudeia opp på sâlknappen fremfor seg - hun så mest ut
-som en diger furukubbe - og så red han over så det dundret i broen.
+digre kongsgårdsbudeia opp på sâlknappen fremfor seg – hun så mest ut
+som en diger furukubbe – og så red han over så det dundret i broen.
 
 "Hvor er sundtollen? Hvor har du sjela?" skrek Gamle-Erik.
 
 "Hun sitter inne i denne furukubben; vil du ha den får du spytte i neven
 og ta den", sa Mumle Gåsegg.
 
-"Nei, helles takk - tar hun ikke meg, tar ikke jeg henne", sa
+"Nei, helles takk – tar hun ikke meg, tar ikke jeg henne", sa
 Gamle-Erik; "en klemme har du fått meg i, du skal ikke få meg i en til,"
 sa han, og dermed fløy han like hjem til gamlemor si, og siden har han
 hverken vært hørt eller spurt der.

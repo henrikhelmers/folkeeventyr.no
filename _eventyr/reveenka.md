@@ -39,7 +39,7 @@ jenta kom ut, så sto det en bjørn på tråkka.
 
 "Hva tar hun seg til i kveld, låter hun ille eller vel?" spurte bjørnen.
 
-"Hun sørger over husbonds død, og gråter nesa sår og rød - hun vet ikke
+"Hun sørger over husbonds død, og gråter nesa sår og rød – hun vet ikke
 sin arme råd hun", sa kjetta.
 
 **"Be henne ut å gå, skal hun få et godt råd!"** sa bjørnen.
@@ -143,7 +143,7 @@ ut å gå, skulle du få gode råd."
 
 "Hva lett har kufta?" spurte reve-enka.
 
-"Ven vakker rød, - just som hans, er død", svarte kjetta.
+"Ven vakker rød, – just som hans, er død", svarte kjetta.
 
 **"Kjære, be ham inn å sjå, han har gode råd!"** sa enka.
 

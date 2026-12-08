@@ -56,7 +56,7 @@ dag", sa klokkeren.
 verd, slik som du ser meg her?"
 
 "Å, Kristus ble taksert til tredve sølvpenger, så jeg tør vel ikke sette
-deg høyere enn til - ni og tyve", sa klokkeren.
+deg høyere enn til – ni og tyve", sa klokkeren.
 
 "Nå nå!" sa kongen. "Siden du er så klok på alle slag, så si meg hva det
 er jeg tenker nå?"
@@ -64,5 +64,5 @@ er jeg tenker nå?"
 "Å, du tenker vel det er presten som står for deg, men skam få meg,
 tenker du ikke feil, for det er klokkeren", sa han.
 
-"Nå, så reis - hjem med deg, og vær du prest og la ham bli klokker", sa
+"Nå, så reis – hjem med deg, og vær du prest og la ham bli klokker", sa
 kongen, og så ble det.

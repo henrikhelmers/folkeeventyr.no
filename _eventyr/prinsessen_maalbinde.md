@@ -25,7 +25,7 @@ Grinden til kongsgården sto ikke noen stund, de kom i flokk og følge fra
 øst og vest, både ridende og gående. Men det var ingen som kunne
 ordbinde prinsessen. Til sist satte kongen ut at de som prøvde seg, men
 ikke kunne, de skulle sviemerkes på begge ørene med det store sviejernet
-hans. - Han ville ikke ha dette rennet i gården sin til ingen ting.
+hans. – Han ville ikke ha dette rennet i gården sin til ingen ting.
 
 Så var det tre brødre også som hadde fått spurt om prinsessen, og da de
 ikke hadde det for rart hjemme, ville de ut og friste lykken, og se om
@@ -101,8 +101,8 @@ eldste.
 "Jeg har slikt å gjøre, jeg har slikt å føre, jeg fører vel den", sa
 Askeladden.
 
-Da de gikk over jordene ved kongsgården - der hadde de nylig bredd
-gjødsel, - bukket han seg og tok opp en utgått skosåle.
+Da de gikk over jordene ved kongsgården – der hadde de nylig bredd
+gjødsel, – bukket han seg og tok opp en utgått skosåle.
 
 "Nei, nei, gutter, jeg fant, jeg fant!" sa han.
 
@@ -140,7 +140,7 @@ Det gikk ikke likere med den mellomste.
 "Det er fælt så hett her", sa han.
 
 "Det er hetere i glohaugen", svarte hun. Dermed så mistet han også mål
-og mæle, - og så var det fram med jernet igjen.
+og mæle, – og så var det fram med jernet igjen.
 
 Så kom Askeladden.
 

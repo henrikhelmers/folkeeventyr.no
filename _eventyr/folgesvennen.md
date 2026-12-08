@@ -59,7 +59,7 @@ Da de hadde reist langt bort igjennom landene, over åser og heier, kom de til e
 
 Så måtte hun sette seg ned, og da hun hadde satt seg, ble hun sittende der, for stolen var slik at den ikke slapp det som kom nær den. Imens gikk de omkring i berget, og følgesvennen så seg rundt til han fikk se et sverd som hang over døren. Det ville han endelig ha, og fikk han det, lovte han trollkjerringa at han skulle slippe henne av stolen.
 
-"Nei", skrek hun, "be meg om alt annet! Alt annet kan du få, men ikke det, for det er mitt tresøstersverd!" - De var tre søstre som eide det sammen.
+"Nei", skrek hun, "be meg om alt annet! Alt annet kan du få, men ikke det, for det er mitt tresøstersverd!" – De var tre søstre som eide det sammen.
 
 "Ja, så kan du sitte der til verdens ende", sa mannen.
 
