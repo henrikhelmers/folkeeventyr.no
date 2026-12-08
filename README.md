@@ -31,6 +31,8 @@ JEKYLL_ENV=production bundle exec jekyll build --baseurl ""
 bin/check
 ```
 
+Begge krever UTF-8-locale. Står ikke `LANG` eller `LC_ALL` til UTF-8 i skallet, feiler bygget med `Encoding::UndefinedConversionError`. Sett i så fall `export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8` først.
+
 `bin/check` kjører html-proofer og fanger i tillegg filnavn i feil Unicode-form, utdaterte bildestørrelser, tagger som ikke er lister, bildeinkluderinger som ikke viser noe, sider som mangler i sitemapen og feil i kildefeltene.
 
 Hver push til `main` bygges, sjekkes og publiseres via GitHub Actions.
