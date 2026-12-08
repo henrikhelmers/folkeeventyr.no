@@ -803,7 +803,7 @@ p.intro {
 
   &::before, &::after {
     position: absolute;
-    content: attr(text);
+    content: attr(text) / "";
     left: 0;
     top: 0;
   }

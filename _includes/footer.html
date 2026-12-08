@@ -57,18 +57,22 @@
   }
 
   function createIntroLine(textNode) {
+    const introText = textNode.innerText;
     const firstLetterEl = document.createElement("span");
     const textEl = document.createElement("span");
+    const spokenEl = document.createElement("span");
 
-    firstLetterEl.innerText = textNode.innerText.substring(0, 1);
+    firstLetterEl.innerText = introText.substring(0, 1);
     firstLetterEl.classList.add("gold");
     firstLetterEl.setAttribute("text", firstLetterEl.innerText);
+    textEl.innerText = introText.substring(1);
+    // The drop cap splits the first word, so screen readers get the intact text instead
+    firstLetterEl.ariaHidden = "true";
+    textEl.ariaHidden = "true";
+    spokenEl.classList.add("visually-hidden");
+    spokenEl.innerText = introText;
 
-    textEl.innerText = textNode.innerText.substring(1);
-
-    textNode.innerText = "";
-    textNode.appendChild(firstLetterEl);
-    textNode.appendChild(textEl);
+    textNode.replaceChildren(firstLetterEl, textEl, spokenEl);
   }
 
   document.querySelectorAll(".eventyr .story").forEach(story => {
