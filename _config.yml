@@ -28,7 +28,6 @@ include:
 exclude:
   - bin
   - README.md
-  - _eventyr/*.json
 
 
 # Build settings
