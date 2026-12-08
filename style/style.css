@@ -294,6 +294,10 @@ article {
     img {
       width: 100%;
     }
+
+    figcaption {
+      margin-inline: 7.5%;
+    }
   }
 
   h1, h2, h3, p {
