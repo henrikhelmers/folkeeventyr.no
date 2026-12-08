@@ -2,7 +2,7 @@
 title: Kullbrenneren
 image: gamle/kullbrenneren.png
 images:
-  gamle/kullbrenneren.png
+  - gamle/kullbrenneren.png
 tags:
   - presten
   - konger
