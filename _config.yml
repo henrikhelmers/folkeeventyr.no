@@ -18,6 +18,8 @@ defaults:
     values: { layout: post }
 
 highlighter: none
+kramdown:
+  smart_quotes: ["lsquo", "rsquo", "laquo", "raquo"]
 incremental: false
 safe: true
 strict_front_matter: true
