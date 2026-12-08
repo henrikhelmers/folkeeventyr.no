@@ -8,12 +8,11 @@ type: tag
     {% assign tag_slug = tag | downcase %}
     {% if tag_slug == page.tag %}
       {% assign posts = posts | push: post %}
-      {% assign tag_name = tag %}
       {% break %}
     {% endif %}
   {% endfor %}
 {% endfor %}
-{% assign tag_name = tag_name | default: page.tag %}
+{% capture tag_name %}{% include tag-name.html tag=page.tag %}{% endcapture %}
 
   <article class="eventyr category">
     {% assign image_post = posts | last %}
@@ -22,7 +21,7 @@ type: tag
       {% include figure.html path=tag_image class="storyimage" fallback_alt=tag_name fetchpriority="high" %}
     {% endif %}
 
-    <h1>Eventyr om {{ tag_name | slice: 0 | upcase }}{{ tag_name | slice: 1, 100 }}</h1>
+    <h1>Eventyr om {{ tag_name }}</h1>
     <div class="ornament" aria-hidden="true">
       <span>RQPPOS</span>
     </div>

@@ -1,0 +1,9 @@
+{%- comment -%} Display name for a tag slug, with the casing used in the stories and an uppercase first letter. {%- endcomment -%}
+{%- assign tag_name = include.tag -%}
+{%- for post in site.eventyr -%}
+  {%- for tag in post.tags -%}
+    {%- assign tag_slug = tag | downcase -%}
+    {%- if tag_slug == include.tag %}{% assign tag_name = tag %}{% endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{{ tag_name | slice: 0 | upcase }}{{ tag_name | slice: 1, 100 }}
