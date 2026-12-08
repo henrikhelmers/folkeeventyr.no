@@ -3,7 +3,7 @@ layout: default
 type: tag
 ---
 {% assign posts = "" | split: "" %}
-{% for post in site.eventyr reversed %}
+{% for post in site.eventyr %}
   {% for tag in post.tags %}
     {% assign tag_slug = tag | downcase %}
     {% if tag_slug == page.tag %}
@@ -12,10 +12,11 @@ type: tag
     {% endif %}
   {% endfor %}
 {% endfor %}
+{% assign image_post = posts | first %}
+{% assign posts = posts | sort_natural: "title" %}
 {% capture tag_name %}{% include tag-name.html tag=page.tag %}{% endcapture %}
 
   <article class="eventyr category">
-    {% assign image_post = posts | last %}
     {% assign tag_image = page.image | default: image_post.image %}
     {% if tag_image %}
       {% include figure.html path=tag_image class="storyimage" fallback_alt=tag_name fetchpriority="high" %}
