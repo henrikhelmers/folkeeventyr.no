@@ -1,5 +1,5 @@
 ---
-title: Grisen og levemåten hans
+title: Grisen og Levemåten Hans
 tags:
   - grisen
 kilde:

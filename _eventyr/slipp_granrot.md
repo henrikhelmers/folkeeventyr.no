@@ -1,5 +1,5 @@
 ---
-title: Slipp Granrot og ta i Revefot
+title: Slipp Granrot og Ta i Revefot
 tags:
   - reven
   - bjørnen

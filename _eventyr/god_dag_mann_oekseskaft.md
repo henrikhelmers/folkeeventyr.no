@@ -1,5 +1,5 @@
 ---
-title: God dag, mann! - Økseskaft
+title: God Dag, Mann! - Økseskaft
 tags:
   - mannfolk
   - lensmannen

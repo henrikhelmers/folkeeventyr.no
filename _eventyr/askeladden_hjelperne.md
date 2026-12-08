@@ -1,5 +1,5 @@
 ---
-title: Askeladden og De Gode Hjelperne
+title: Askeladden og de Gode Hjelperne
 image: otton_sinding-askeladden_og_de_gode_hjelperne.png
 images:
   - otton_sinding-askeladden_og_de_gode_hjelperne_2.png

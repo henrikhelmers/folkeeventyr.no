@@ -1,5 +1,5 @@
 ---
-title: Gutten med øldunken
+title: Gutten med Øldunken
 tags:
   - mannfolk
   - Gamle-Erik

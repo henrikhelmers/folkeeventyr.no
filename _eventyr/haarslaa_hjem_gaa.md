@@ -1,5 +1,5 @@
 ---
-title: Hårslå, som aldri ville hjem gå
+title: Hårslå, som Aldri Ville Hjem Gå
 tags:
   - kjerringer
 kilde:

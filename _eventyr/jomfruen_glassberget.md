@@ -1,5 +1,5 @@
 ---
-title: Jomfruen på glassberget
+title: Jomfruen på Glassberget
 tags:
   - Askeladden
   - konger

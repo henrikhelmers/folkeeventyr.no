@@ -1,5 +1,5 @@
 ---
-title: Haren som hadde vært gift
+title: Haren som Hadde Vært Gift
 tags:
   - reven
 kilde:

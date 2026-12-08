@@ -1,5 +1,5 @@
 ---
-title: Mannen som skulle stelle hjemme
+title: Mannen som Skulle Stelle Hjemme
 tags:
   - kjerringer
   - grisen

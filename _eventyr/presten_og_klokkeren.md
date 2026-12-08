@@ -1,5 +1,5 @@
 ---
-title: Presten og klokkeren
+title: Presten og Klokkeren
 tags:
   - konger
   - presten

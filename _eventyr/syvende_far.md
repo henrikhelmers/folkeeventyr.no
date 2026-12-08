@@ -1,5 +1,5 @@
 ---
-title:  Den Syvende Far i Huset
+title: Den Syvende Far i Huset
 image: gamle/syvende_far.png
 tags:
   - mannfolk

@@ -1,5 +1,5 @@
 ---
-title: Tyrihans som fikk Kongsdatteren til å Le
+title: Tyrihans som Fikk Kongsdatteren til å Le
 image: /gamle/tyrihans.png
 images:
   - gamle/kullbrenneren.png

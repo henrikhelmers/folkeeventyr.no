@@ -1,5 +1,5 @@
 ---
-title:  Herreper
+title: Herreper
 image: erik_werenskiold-herreper_2.png
 tags:
   - Per

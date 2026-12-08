@@ -1,5 +1,5 @@
 ---
-title: Mikkel vil Smake Hestekjøtt
+title: Mikkel Vil Smake Hestekjøtt
 tags:
   - reven
 kilde:

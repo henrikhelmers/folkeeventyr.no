@@ -1,5 +1,5 @@
 ---
-title: Kjerringa mot strømmen
+title: Kjerringa mot Strømmen
 tags:
   - mannfolk
 kilde:

@@ -1,5 +1,5 @@
 ---
-title:  Smørbukk
+title: Smørbukk
 image: gamle/smoerbukk_2.png
 tags:
   - kjerringer

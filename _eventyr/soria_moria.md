@@ -1,5 +1,5 @@
 ---
-title:  Soria Moria Slott
+title: Soria Moria Slott
 tags:
   - prinsesser
   - troll

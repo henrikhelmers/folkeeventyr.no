@@ -1,5 +1,5 @@
 ---
-title:  Askeladden som stjal sølvendene til trollet
+title: Askeladden som Stjal Sølvendene til Trollet
 tags:
   - Askeladden
   - troll

@@ -1,5 +1,5 @@
 ---
-title:  Hvorfor Bjørnen er Stubbrumpet
+title: Hvorfor Bjørnen Er Stubbrumpet
 tags:
   - bjørnen
 kilde:

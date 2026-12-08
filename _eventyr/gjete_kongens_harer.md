@@ -1,5 +1,5 @@
 ---
-title: Gjete kongens harer
+title: Gjete Kongens Harer
 tags:
   - Askeladden
   - konger

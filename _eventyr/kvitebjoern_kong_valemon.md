@@ -1,5 +1,5 @@
 ---
-title: Kvitebjørn kong Valemon
+title: Kvitebjørn Kong Valemon
 tags:
   - prinsesser
   - konger

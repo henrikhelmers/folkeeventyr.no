@@ -1,5 +1,5 @@
 ---
-title:  Dumme menn og troll til kjerringer
+title: Dumme Menn og Troll til Kjerringer
 tags:
   - kjerringer
   - mannfolk
