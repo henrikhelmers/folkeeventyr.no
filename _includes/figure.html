@@ -6,12 +6,14 @@
 {%- assign figure_alt = include.alt | default: figure_title | default: include.fallback_alt -%}
 <figure{% if include.class %} class="{{ include.class }}"{% endif %}>
   <img src="/images/{{ figure_path }}" alt="{{ figure_alt | escape }}" width="{{ include.width | default: figure_size.w }}" height="{{ include.height | default: figure_size.h }}"{% if include.loading %} loading="{{ include.loading }}" decoding="async"{% endif %}{% if include.fetchpriority %} fetchpriority="{{ include.fetchpriority }}"{% endif %}>
+  {%- if figure_title or figure_image.artist or figure_image.description %}
   <figcaption>
     {%- if include.credit == "full" %}
-    {% include image-credit.html image=figure_image %}
+    {% include image-credit.html image=figure_image heading=include.credit_heading %}
     {%- else %}
     <div>{{ figure_image.title }}</div>
     <div class="byline">{{ figure_image.artist }}</div>
     {%- endif %}
   </figcaption>
+  {%- endif %}
 </figure>

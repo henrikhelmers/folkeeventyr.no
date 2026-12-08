@@ -1,6 +1,7 @@
 {%- assign credit = include.image -%}
+{%- assign heading = include.heading | default: "h3" -%}
 {%- if credit.title and credit.title != "—" %}
-<h3>{{ credit.title }}</h3>
+<{{ heading }}>{{ credit.title }}</{{ heading }}>
 {%- endif -%}
 {%- if credit.description %}
 <p>{{ credit.description }}</p>
