@@ -29,9 +29,9 @@ layout: default
         </button>
 
         <h2>Hør {{ page.title }}</h2>
-        <p>
-          En variant av eventyret fortalt av Morten Bilet.
-        </p>
+        {% if page.forteller %}
+          <p>En variant av eventyret fortalt av {{ page.forteller }}.</p>
+        {% endif %}
         <script>
           const lydbokKontroll = document.getElementById("lydbok-kontroll");
           const lydbokAudio = document.getElementById("lydbok-audio");

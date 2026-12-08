@@ -2,6 +2,7 @@
 title: De Tre Bukkene Bruse
 image: /gamle/bukkene_bruse.png
 audio: bukkene_bruse.mp3
+forteller: Morten Bilet
 tags:
   - troll
 kilde:

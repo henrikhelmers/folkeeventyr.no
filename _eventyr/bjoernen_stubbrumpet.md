@@ -1,5 +1,7 @@
 ---
 title: Hvorfor Bjørnen Er Stubbrumpet
+audio: bjoernen_stubbrumpet.mp3
+forteller: Morten Bilet
 tags:
   - bjørnen
 kilde:
