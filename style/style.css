@@ -83,6 +83,11 @@ a {
   color: inherit;
 }
 
+:focus-visible {
+  outline: 2px solid currentcolor;
+  outline-offset: 2px;
+}
+
 p {
   margin-block: 0;
 }
@@ -626,7 +631,7 @@ p.intro {
   }
 
   input:focus-visible + label {
-    outline: 2px solid #4318;
+    outline: 2px solid currentcolor;
     outline-offset: 1px;
   }
 }
@@ -752,11 +757,6 @@ p.intro {
     transition-duration: 0.1s;
   }
 
-  &:focus-visible {
-    outline: 2px solid #4318;
-    outline-offset: 2px;
-  }
-
   &:active {
     box-shadow: 0 0 0 1px #3106, 0 0 2px #1006, 0 -5px 20px #3103 inset;
     transition-duration: 0s;
@@ -831,5 +831,16 @@ p.intro {
 
   figure {
     margin: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .gold::after {
+    background-position: 50% calc(var(--offsetY) * -1);
   }
 }
