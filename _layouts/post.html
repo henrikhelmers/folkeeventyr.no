@@ -38,23 +38,29 @@ layout: default
           const playGrafikk = document.querySelector(".play-grafikk");
           const playGrafikkKlasser = playGrafikk.classList;
 
+          function visSpiller() {
+            playGrafikkKlasser.remove("til-play");
+            playGrafikkKlasser.add("stopp");
+            lydbokKontroll.setAttribute("aria-pressed", "true");
+          }
+
           function visPause() {
+            if (!playGrafikkKlasser.contains("stopp")) return;
             playGrafikkKlasser.remove("stopp");
             playGrafikkKlasser.add("til-play");
             lydbokKontroll.setAttribute("aria-pressed", "false");
           }
 
           lydbokKontroll.addEventListener("click", () => {
-            if (playGrafikkKlasser.contains("stopp")) {
+            if (lydbokAudio.paused) {
+              lydbokAudio.play().catch(visPause);
+            } else {
               lydbokAudio.pause();
-              visPause();
-            } else if (!playGrafikkKlasser.contains("til-play")) {
-              playGrafikkKlasser.add("stopp");
-              lydbokKontroll.setAttribute("aria-pressed", "true");
-              lydbokAudio.play();
             }
           });
 
+          lydbokAudio.addEventListener("play", visSpiller);
+          lydbokAudio.addEventListener("pause", visPause);
           lydbokAudio.addEventListener("ended", visPause);
 
           playGrafikk.addEventListener("transitionend", () => {
