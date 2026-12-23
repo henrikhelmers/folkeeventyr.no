@@ -154,7 +154,7 @@
 
 - ord: gjure
   former: [gjure, gjuret]
-  forklaring: Juret, der melken kommer ut på en ku eller geit.
+  forklaring: Surre eller binde fast.
 
 - ord: gjøne
   former: [gjønte]
@@ -171,7 +171,7 @@
   forklaring: Litt, en smule.
 
 - ord: granne
-  former: [granne, grannen, grannene, granner, grannemannen, grannekjerringa, grannegården, grannelaget, granneteigen]
+  former: [grannen, grannene, granner, grannemannen, grannekjerringa, grannegården, grannelaget, granneteigen]
   forklaring: Nabo.
 
 - ord: grom
@@ -190,7 +190,7 @@
   forklaring: Ung purke, hunngris.
 
 - ord: helle
-  former: [helle, hellestein, dørhella, rephella]
+  former: [helle, hellestein, dørhella]
   forklaring: Flat stein. Dørhella er steinen utenfor døren.
 
 - ord: hesje
@@ -428,7 +428,7 @@
   forklaring: Ulv.
 
 - ord: skule
-  former: [skule, skuler]
+  former: [skuler]
   forklaring: Se surt eller mistenksomt opp fra under øyenbrynene.
 
 - ord: skålbrott
@@ -502,7 +502,7 @@
   forklaring: Vise fram.
 
 - ord: teig
-  former: [teig, granneteigen]
+  former: [teig]
   forklaring: Jordstykke.
 
 - ord: telgjeøks

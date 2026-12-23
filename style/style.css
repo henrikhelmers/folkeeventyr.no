@@ -274,6 +274,11 @@ article {
     }
   }
 
+  /* Keeps the number on the same line as its word */
+  .forklart-ord {
+    white-space: nowrap;
+  }
+
   p strong, .story .slutt {
     font-weight: inherit;
     font-family: FellEnglish-SC;
@@ -424,34 +429,6 @@ article {
     }
   }
 
-  .footnotes {
-    clear: both;
-
-    p {
-      margin: 0;
-
-      &:first-of-type::first-letter {
-        font: inherit;
-        margin: 0;
-        float: none;
-      }
-    }
-
-    ol {
-      margin-inline: 7em 4em;
-      padding: 0;
-
-      @media (width <= 680px) {
-        margin-inline: 0;
-      }
-    }
-
-    a {
-      text-decoration: none;
-      vertical-align: -0.15em;
-    }
-  }
-
   .uvanlige-ord, .om-eventyret {
     clear: both;
 
@@ -474,12 +451,17 @@ article {
     dt {
       font-family: var(--font-sc);
       opacity: 0.75;
+      scroll-margin-top: calc(130px + var(--safe-top));
       overflow-wrap: break-word;
       hyphens: auto;
 
       @media (width <= 480px) {
         margin-top: calc(var(--line-height) * 0.25);
       }
+    }
+
+    dt[data-nr]::before {
+      content: attr(data-nr) ". ";
     }
 
     dd {

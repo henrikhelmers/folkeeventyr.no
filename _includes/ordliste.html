@@ -12,7 +12,7 @@
     {%- for form in former -%}
       {%- assign sok = form | prepend: " " | append: " " -%}
       {%- if tekst contains sok %}
-        <dt>{{ oppslag.ord }}</dt>
+        <dt id="ord-{{ oppslag.ord | slugify }}" data-former="{{ former | join: "|" }}">{{ oppslag.ord }}</dt>
         <dd>{{ oppslag.forklaring }}</dd>
         {%- break -%}
       {%- endif -%}
@@ -28,6 +28,45 @@
       {{ ordliste }}
     </dl>
   </section>
+  <script>
+    {
+      // Number the first use of each word, and list the words in that order
+      const list = document.querySelector(".uvanlige-ord dl");
+      const terms = new Map();
+      list.querySelectorAll("dt").forEach(term => {
+        term.dataset.former.split("|").forEach(form => terms.set(form, term));
+      });
+      let count = 0;
+
+      document.querySelectorAll(".story").forEach(story => {
+        const seen = new Set();
+        const walker = document.createTreeWalker(story, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+
+        nodes.filter(node => !node.parentElement.closest("strong, figure")).forEach(node => {
+          const hits = [];
+          for (const { 0: word, index } of node.data.matchAll(/[\p{L}\p{N}]+/gu)) {
+            const term = terms.get(word.toLowerCase());
+            if (!term || seen.has(term)) continue;
+            seen.add(term);
+            if (!term.dataset.nr) {
+              term.dataset.nr = ++count;
+              list.append(term, term.nextElementSibling);
+            }
+            hits.push([index, word, term]);
+          }
+          hits.reverse().forEach(([index, word, term]) => {
+            const wrapper = document.createElement("span");
+            wrapper.className = "forklart-ord";
+            wrapper.innerHTML = `${word}<sup><a href="#${term.id}">${term.dataset.nr}</a></sup>`;
+            node.splitText(index).deleteData(0, word.length);
+            node.after(wrapper);
+          });
+        });
+      });
+    }
+  </script>
 
   <div class="ornament" aria-hidden="true">
     <span>RQPPOS</span>
