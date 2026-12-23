@@ -66,9 +66,10 @@
 }
 
 html {
-  background-color: hsl(21 30% 20%);
+  /* The average of the pattern, for the areas Safari fills with a flat color. */
+  background-color: #3b2a20;
   color: hsl(33 57% 60%);
-  background-image: url("bg_woven.png");
+  background-image: url("bg_woven.png"), linear-gradient(hsl(21 30% 20%) 0 0);
   background-size: 128px;
 }
 
