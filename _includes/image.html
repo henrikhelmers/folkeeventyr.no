@@ -5,8 +5,9 @@
 
 {% if image_paths.size > 0 %}
   {% unless image_floats %}<section class="bildeseksjon">{% endunless %}
-    {% for image_path in image_paths %}
-      {% include figure.html path=image_path class=include.class alt=include.alt width=include.width height=include.height loading=image_loading fetchpriority=include.fetchpriority %}
+    {%- comment %}Not indented, or Markdown shows a floating figure as code{% endcomment %}
+    {%- for image_path in image_paths %}
+{% include figure.html path=image_path class=include.class alt=include.alt width=include.width height=include.height loading=image_loading fetchpriority=include.fetchpriority %}
     {% endfor %}
   {% unless image_floats %}</section>{% endunless %}
 {% endif %}
