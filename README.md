@@ -48,7 +48,7 @@ Hver push til `main` bygges, sjekkes og publiseres via GitHub Actions.
 
 ### Kilder i et eventyr
 
-Med `kilde` og `om` i front matter får eventyret en seksjon «Om eventyret» nederst, med lenke til originalen hos Nasjonalbiblioteket:
+Med `kilde` og `om` i front matter får eventyret en seksjon «Om eventyret» nederst, med lenke til originalen hos Nasjonalbiblioteket. `om` vises også under eventyret på tagsidene:
 
 ```yaml
 kilde:
