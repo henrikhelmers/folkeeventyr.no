@@ -8,10 +8,10 @@ kilde:
   side: 97
   atu: "853"
 om: >
-  Prinsessen svarer alltid så godt at ingen kan målbinde henne. Askeladden tar
-  med seg det han finner på veien, og bruker hver ting til å stoppe munnen
-  hennes. Asbjørnsen og Moltke Moe skrev det ned. Det er en variant av
-  «Spurningen» fra Norske Folkeeventyr.
+  Prinsessen er så rapp i replikken at ingen kan målbinde henne. Askeladden
+  vil prøve og tar med seg alt rart han finner på veien.
+bakgrunn: >
+  Eventyret er en variant av «Spurningen» fra Norske Folkeeventyr.
 ---
 
 

@@ -12,10 +12,8 @@ kilde:
   atu: "577"
   engelsk: Boots and His Brothers
 om: >
-  Kongen lover prinsessen og halve riket til den som kan felle en eik og grave
-  en brønn. Per og Pål ler av broren som undrer seg over alt, men det er
-  Askeladden som finner en øks, en hakke og en valnøtt som gjør jobben. Jørgen
-  Moe skrev det ned.
+  Kongen vil ha felt en eik og gravd en brønn, men ingen klarer det. Per og
+  Pål ler av Askeladden, som undrer seg over alt.
 ---
 
 **Det var en gang** en mann som hadde tre sønner, Per og Pål og Espen

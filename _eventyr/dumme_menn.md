@@ -10,9 +10,8 @@ kilde:
   atu: "1406"
   engelsk: Silly Men and Cunning Wives
 om: >
-  To kjerringer krangler om hvem som har den dummeste mannen. Den ene får
-  mannen sin til å tro at han er død, den andre får sin til å gå naken til
-  gravølet i usynlige klær.
+  To kjerringer krangler om hvem av dem som har den dummeste mannen. For å
+  avgjøre det prøver de hvem som kan lure sin mann best.
 ---
 
 

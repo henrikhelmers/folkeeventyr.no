@@ -11,10 +11,11 @@ kilde:
   atu: "328"
   engelsk: Boots and the Troll
 om: >
-  Askeladden tjener på kongsgården og stjeler trollets sølvender, sengeteppe
-  og gullharpe. Da trollet fanger ham og vil slakte ham, lurer han
-  trolldatteren og slipper unna. Jørgen Moe skrev det ned. I den første
-  utgaven het helten Askepot, men i senere utgaver ble han Askeladden.
+  Brødrene til Askeladden er misunnelige og skryter til kongen på hans vegne.
+  Nå må han hente sølvendene til trollet.
+bakgrunn: >
+  I den første utgaven het helten Askepot. I senere utgaver ble han til
+  Askeladden.
 ---
 
 

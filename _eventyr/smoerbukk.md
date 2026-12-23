@@ -10,9 +10,8 @@ kilde:
   atu: "327C"
   engelsk: Buttercup
 om: >
-  En trollkjerring lokker den lille, tykke Smørbukk ned i en sekk tre ganger.
-  Den siste gangen lurer han trollene til å spise sin egen datter. Asbjørnsen
-  skrev det ned.
+  Smørbukk er liten, tykk og glad i god mat. En trollkjerring vil ha ham i
+  sekken sin og lokker med fine ting av sølv.
 ---
 
 **Det var en gang** en kjerring som satt og bakte. Hun hadde en liten gutt – han var så tykk og fet og ville så gjerne ha god mat. Derfor kalte hun ham Smørbukk. Hun hadde også en hund de kalte Gulltann. Rett som det var, satte hunden i å gjø.

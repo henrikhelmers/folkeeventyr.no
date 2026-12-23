@@ -11,9 +11,8 @@ kilde:
   atu: "570"
   engelsk: Osborn's Pipe
 om: >
-  Askeladden får en pipe som kaller alle harene sammen, og klarer å gjete
-  kongens harer. Prinsessen, dronningen og kongen prøver å kjøpe en hare av
-  ham, og til slutt må Askeladden juge et kar fullt.
+  Kongen trenger en gjeter til harene sine, men de løper til alle kanter.
+  Askeladden har en pipe som får dem til å komme tilbake.
 ---
 
 

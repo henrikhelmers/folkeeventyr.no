@@ -8,9 +8,10 @@ kilde:
   side: 107
   atu: "65"
 om: >
-  Reven dør, og enka får friere, den ene etter den andre, men hun vil bare ha
-  en som er lik mannen hennes. Moltke Moe skrev det ned. Samme type finnes hos
-  Grimm-brødrene som «Fru Revs bryllup».
+  Reven er død, og friere banker på hos enka, den ene etter den andre. Men hun
+  vil bare ha en som ligner på mannen hun hadde.
+bakgrunn: >
+  I slekt med Grimm-brødrenes «Fru Revs bryllup».
 ---
 
 **Det var en gang** en rev og en revefrue, som bodde langt inne i skogen i

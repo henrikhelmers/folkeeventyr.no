@@ -10,10 +10,10 @@ kilde:
   atu: "425"
   engelsk: King Valemon, the White Bear
 om: >
-  En prinsesse drar med en kvit bjørn som egentlig er kong Valemon. Hun tenner
-  lys for å se ham, og han må dra til en trollkjerring. Hun leter etter ham og
-  får hjelp av sine egne barn. Eventyret er i slekt med «Østenfor sol og
-  vestenfor måne».
+  En prinsesse blir med en kvitbjørn for å få gullkransen hun har drømt om. Om
+  natten er han et menneske, men hun får ikke se ham.
+bakgrunn: >
+  I slekt med «Østenfor Sol og Vestenfor Måne».
 ---
 
 

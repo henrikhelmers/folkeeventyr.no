@@ -12,9 +12,10 @@ kilde:
   atu: "545B"
   engelsk: Lord Peter
 om: >
-  Den yngste av tre brødre arver bare en katt, men katten skaffer ham både et
-  slott og en prinsesse. Jørgen Moe skrev det ned. Det er den norske utgaven
-  av Perraults «Den bestøvlede katt».
+  Per er yngst av tre brødre og arver bare en katt. Men katten kan snakke, og
+  den har store planer for ham på kongsgården.
+bakgrunn: >
+  Dette er den norske utgaven av Perraults «Den bestøvlede katt».
 ---
 
 **Det var en gang** et par fattige folk; de hadde ingenting uten tre sønner.

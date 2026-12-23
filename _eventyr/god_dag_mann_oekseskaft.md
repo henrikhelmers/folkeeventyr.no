@@ -10,9 +10,11 @@ kilde:
   atu: "1968J"
   engelsk: Goodman Axehaft
 om: >
-  En tunghørt ferjemann får besøk av lensmannen, og de snakker forbi hverandre
-  fra begynnelse til slutt. «God dag, mann! – Økseskaft» er blitt et fast
-  uttrykk for svar som ikke henger sammen med spørsmålet.
+  En tunghørt ferjemann venter besøk av lensmannen. Han gjetter hva han vil
+  bli spurt om, og øver inn svarene på forhånd.
+bakgrunn: >
+  «God dag, mann! – Økseskaft» er blitt et fast uttrykk for svar som ikke
+  passer til spørsmålet.
 ---
 
 **Det var en gang** en ferjemann som var så tunghørt at han hverken kunne

@@ -9,10 +9,10 @@ kilde:
   atu: "47A"
   engelsk: Reynard Wants to Taste Horse-Flesh
 om: >
-  Reven lurer bjørnen til å binde seg fast i halen på en hest for å fange den.
-  Det går ikke slik bjørnen hadde tenkt, og eventyret forklarer også hvorfor
-  reven har hvit haletipp. Det er det siste av fire eventyr om bjørnen og
-  reven i samlingen.
+  Reven vil gjerne ha hestekjøtt, og bjørnen lærer ham å fange hest. Han må
+  bare binde seg godt fast i halen på den først.
+bakgrunn: >
+  Eventyret forklarer også hvorfor reven har hvit haletipp.
 ---
 
 

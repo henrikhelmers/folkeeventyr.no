@@ -10,10 +10,10 @@ kilde:
   atu: "400"
   engelsk: Soria Moria Castle
 om: >
-  Halvor, som bare satt i asken, går i land på en fremmed kyst og befrir tre
-  prinsesser fra tre troll. Han vil hjem og vise seg for foreldrene, mister
-  prinsessen og må lete etter Soria Moria slott. Asbjørnsen skrev det ned.
-  Tolkien skrev at navnet Moria i Ringenes herre er et ekko av Soria Moria.
+  Halvor har bare sittet og gravd i asken. Så går han i land på en fremmed
+  kyst og finner en prinsesse som er fanget av et troll.
+bakgrunn: >
+  Tolkien skrev at navnet Moria i «Ringenes herre» er et ekko av Soria Moria.
 ---
 
 **Det var en gang** et par folk som hadde en sønn, og han hette Halvor. Like

@@ -10,9 +10,8 @@ kilde:
   atu: "5"
   engelsk: Slip Root, Catch Reynard's Foot
 om: >
-  Bjørnen biter reven i foten, men reven roper at han tar en granrot, og
-  bjørnen slipper. Det er det første av fire eventyr om bjørnen og reven i
-  samlingen.
+  Reven lurer bjørnen og rømmer, men bjørnen får tak i foten hans under en
+  granrot. Da må reven finne på noe i en fart.
 ---
 
 

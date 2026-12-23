@@ -9,8 +9,8 @@ kilde:
   atu: "96"
   engelsk: The Hare and the Heiress
 om: >
-  Haren forteller reven at han har vært gift, og at det både var godt og ille.
-  Hvert svar snur det forrige.
+  Haren forteller reven at han har vært gift, og at det var både godt og ille.
+  Hvert svar snur opp ned på det forrige.
 ---
 
 

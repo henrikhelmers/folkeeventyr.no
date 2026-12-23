@@ -11,11 +11,11 @@ kilde:
   atu: "1000"
   engelsk: The Boy Who Had an Eating Match with a Troll
 om: >
-  Askeladden møter et troll i skogen og lurer det to ganger. Først klemmer han
-  en ost og later som det er en stein. Så kappeter de, men Askeladden har
-  maten i en skreppe og skjærer hull i den, og trollet gjør det samme med
-  magen sin. Jørgen Moe skrev det ned. Osten som skal være en stein, kjennes
-  også fra Grimm-brødrenes «Det tapre lille skredderen».
+  Trollet i skogen truer med å drepe alle som hugger der. Askeladden blir ikke
+  redd, men utfordrer det til å kappete.
+bakgrunn: >
+  Osten som skal være en stein, kjennes også fra Grimm-brødrenes «Det tapre
+  lille skredderen».
 ---
 
 **Det var en gang** en bonde som hadde tre sønner; han var i små kår og

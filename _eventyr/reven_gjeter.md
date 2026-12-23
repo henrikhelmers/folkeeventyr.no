@@ -10,10 +10,10 @@ kilde:
   atu: "37"
   engelsk: The Fox as Herdsman
 om: >
-  En kone leter etter en gjeter, og reven får jobben fordi han kan lokke på
-  dyrene. Han spiser opp hele buskapen, og da hun kaster fløten etter ham, får
-  han en hvit flekk på halen. Derfor har reven hvit haletipp. Asbjørnsen skrev
-  det ned.
+  En kone leter etter en som kan gjete buskapen. Bjørnen og ulven lokker for
+  stygt på dyrene, men reven gjør det så fint.
+bakgrunn: >
+  Eventyret forklarer også hvorfor reven har hvit haletipp.
 ---
 
 

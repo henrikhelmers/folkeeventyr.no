@@ -10,9 +10,8 @@ kilde:
   atu: "530"
   engelsk: The Princess on the Glass Hill
 om: >
-  Askeladden vokter høyet på jonsoknatten og fanger tre hester med rustninger
-  av kobber, sølv og gull. Med dem rir han opp glassberget der prinsessen
-  sitter med tre gullepler. Jørgen Moe skrev det ned.
+  Prinsessen sitter øverst på et blankt glassberg med tre gullepler. Den som
+  kan ri opp og hente dem, får henne og halve riket.
 ---
 
 

@@ -11,10 +11,10 @@ kilde:
   atu: "2"
   engelsk: Why the Bear Is Stumpy-Tailed
 om: >
-  Reven lurer bjørnen til å fiske med halen gjennom et hull i isen, og da han
-  rykker den opp, ryker den av. Det er det første av to korte eventyr om
-  bjørnen og reven, skrevet ned av Jørgen Moe. Eventyret om den korte
-  bjørnehalen er et av de mest utbredte dyreeventyrene i Nord-Europa.
+  Bjørnen vil lære å fiske, og reven forklarer hvordan: Han skal stikke halen
+  ned i et hull i isen og holde den der lenge.
+bakgrunn: >
+  Eventyret er et av de mest utbredte dyreeventyrene i Nord-Europa.
 ---
 
 **Bjørnen møtte en gang** reven, som kom luskende med et knippe fisk han

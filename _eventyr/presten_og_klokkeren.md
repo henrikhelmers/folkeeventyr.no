@@ -10,10 +10,11 @@ kilde:
   atu: "922"
   engelsk: The Priest and the Clerk
 om: >
-  En hovmodig prest må svare på tre spørsmål fra kongen. Klokkeren tar på seg
-  presteklærne og svarer for ham, og kongen lar dem bytte plass. Samme
-  historie er kjent i Europa fra middelalderen, blant annet i den engelske
-  balladen om kong John og abbeden av Canterbury.
+  En hovmodig prest må svare på tre spørsmål fra kongen, ellers mister han
+  kappe og krave. Han sender klokkeren i stedet for seg.
+bakgrunn: >
+  Historien er kjent i Europa fra middelalderen, blant annet i balladen om
+  kong John og abbeden av Canterbury.
 ---
 
 

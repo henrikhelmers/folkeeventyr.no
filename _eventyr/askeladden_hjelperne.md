@@ -16,9 +16,8 @@ kilde:
   atu: "513"
   engelsk: Boots and his Crew
 om: >
-  Kongen lover prinsessen til den som bygger et skip som går like godt på land
-  som på vann. Askeladden får skipet og tar med seg hjelpere med rare evner,
-  som hjelper ham gjennom kongens prøver.
+  Kongen lover bort prinsessen til den som bygger et skip som går like godt på
+  land som på vann. Askeladden får rare hjelpere.
 ---
 
 **Det var en gang** en konge, som hadde hørt tale om et skip som gikk like fort til lands som til vanns, og et slikt skip ville han også ha. Til den som kunne bygge det, lovte han ut kongsdatteren og halve kongeriket, og det lyste han opp på kirkebakken over hele landet (det var slik de folk fikk vite ting I gamle dager).

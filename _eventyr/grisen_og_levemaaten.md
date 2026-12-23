@@ -8,10 +8,8 @@ kilde:
   atu: "211"
   engelsk: The Pig and his Way of Life
 om: >
-  Grisen er lei av livet sitt og går til tinget for å få dom for en bedre
-  levemåte, med hvete og erter og silkeseng. På veien hjem lurer reven ham til
-  å synge «skuler og rask, og ligge i boss» i stedet. Moltke Moe skrev det
-  ned.
+  Grisen er lei av skyller og søle og går til tinget. Der får han dom for
+  hvete, erter og silkeseng, hvis han bare husker den.
 ---
 
 

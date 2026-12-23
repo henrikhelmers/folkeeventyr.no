@@ -11,9 +11,8 @@ kilde:
   atu: "700"
   engelsk: Thumbikin
 om: >
-  Tommeliten er ikke lenger enn en tommelfinger, men skal likevel ut og fri.
-  Han gjemmer seg i manen og øret på hesten, får prinsessen og drukner til
-  slutt i smørøyet i bryllupsgrauten. Asbjørnsen skrev det ned.
+  Tommeliten er ikke lenger enn en tommelfinger, men nå skal han ut og fri til
+  en stor prinsesse. På veien blir han stadig borte.
 ---
 
 

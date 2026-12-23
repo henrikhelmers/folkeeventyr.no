@@ -11,8 +11,9 @@ kilde:
   atu: "510AB"
   engelsk: Katie Woodencloak
 om: >
-  En prinsesse flykter fra en ond stemor sammen med en stor blå stut, og tar
-  tjeneste på en kongsgård i en stakk av tre. Asbjørnsen skrev det ned.
+  En prinsesse flykter fra en ond stemor sammen med en stor, blå stut. Så tar
+  hun tjeneste på et slott, kledd i en stakk av tre.
+bakgrunn: >
   Eventyret er en norsk variant av Askepott.
 ---
 

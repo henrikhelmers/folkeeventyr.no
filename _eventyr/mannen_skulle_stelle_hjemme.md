@@ -10,9 +10,8 @@ kilde:
   atu: "1408"
   engelsk: The Husband Who Was to Mind the House
 om: >
-  En mann mener kona har det lettere enn han, og de bytter arbeid for en dag.
-  Ølet renner ut og smøret går til spille, og til slutt henger han opp ned i
-  pipa mens kua henger utfor taket. Asbjørnsen skrev det ned.
+  En gretten mann synes kona gjør for lite i huset. De bytter arbeid for en
+  dag: Hun går ut og slår gresset, og han steller hjemme.
 ---
 
 

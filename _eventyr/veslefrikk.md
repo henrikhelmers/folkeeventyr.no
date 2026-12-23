@@ -13,10 +13,8 @@ kilde:
   atu: "592"
   engelsk: Little Freddy With his Fiddle
 om: >
-  Veslefrikk gir bort lønnen sin til en fattig mann og får tre ønsker: en
-  børse som treffer alt, en fele som får alt levende til å danse, og at ingen
-  kan si nei til det første han ber om. Med felen får han lensmannen til å
-  danse i en tornebusk.
+  Veslefrikk har tjent tre skilling på tre år og gir dem bort til fattige på
+  veien. Til gjengjeld får han ønske seg tre ting.
 ---
 
 **Det var en gang** en husmann som hadde en eneste sønn, og denne gutten

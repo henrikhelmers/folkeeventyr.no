@@ -46,6 +46,11 @@ tracked.grep(%r{\A_eventyr/.+\.(md|markdown)\z}).each do |f|
     errors << "#{f}: har kilde, men mangler om" unless front_matter["om"]
   end
 
+  { "om" => 90..130, "bakgrunn" => 1..130 }.each do |felt, lengde|
+    tegn = front_matter[felt]&.strip&.length
+    errors << "#{f}: #{felt} er på #{tegn} tegn, skal være #{lengde.min}–#{lengde.max}" unless tegn.nil? || lengde.cover?(tegn)
+  end
+
   source.scan(/\{% include image\.html path=[^"'].*?%\}/) { |m| errors << "#{f}: path i #{m} mangler anførselstegn og viser ingenting" }
 
   used = [front_matter["image"], *front_matter["images"]] + source.scan(/path="([^"]+)"/).flatten.flat_map { |p| p.split(", ") }

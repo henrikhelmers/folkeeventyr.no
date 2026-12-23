@@ -11,10 +11,10 @@ kilde:
   atu: "7"
   engelsk: Pork and Honey
 om: >
-  Bjørnen og reven vedder om hvem som kan nevne tre trær først. Reven vinner
-  flesket, og bjørnen får et humlebol i fleisen. Det er det andre av fire
-  eventyr om bjørnen og reven i samlingen, og det forklarer hvorfor bjørnen er
-  så redd vepsen.
+  Bjørnen har flesk, og reven sier han har et humlebol. De vedder om hvem som
+  raskest kan nevne tre trær, og vinneren får smake.
+bakgrunn: >
+  Eventyret forklarer også hvorfor bjørnen er så redd for vepsen.
 ---
 
 

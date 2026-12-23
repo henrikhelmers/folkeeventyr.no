@@ -48,7 +48,7 @@ Hver push til `main` bygges, sjekkes og publiseres via GitHub Actions.
 
 ### Kilder i et eventyr
 
-Med `kilde` og `om` i front matter får eventyret en seksjon «Om eventyret» nederst, med lenke til originalen hos Nasjonalbiblioteket. `om` vises også under eventyret på tagsidene:
+Med `kilde` og `om` i front matter får eventyret en seksjon «Om eventyret» nederst, med lenke til originalen hos Nasjonalbiblioteket. `om` vises også på tagsidene, så den skal friste uten å røpe slutten. Interessante fakta kan stå i `bakgrunn`, som bare vises på eventyrsiden:
 
 ```yaml
 kilde:
@@ -58,5 +58,7 @@ kilde:
   atu: "1641"             # eventyrtype, alltid i anførselstegn
   engelsk: The Charcoal Burner
 om: >
-  Noen setninger om eventyret.
+  Hvem det handler om og hva som står på spill, på 90–130 tegn.
+bakgrunn: >               # valgfritt
+  Slektskap, uttrykk eller annet interessant, på høyst 130 tegn.
 ```

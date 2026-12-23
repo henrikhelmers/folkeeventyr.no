@@ -10,9 +10,8 @@ kilde:
   atu: "726"
   engelsk: The Father of the Family
 om: >
-  En vandringsmann ber om husly og blir sendt fra den ene gamle mannen til den
-  andre, hver eldre enn den forrige. Den sjette henger i et horn på veggen, og
-  først den syvende er far i huset.
+  En mann på reise vil låne hus på en stor gård. Men den gamle han spør, er
+  ikke far i huset, og må sende ham videre til sin far.
 ---
 
 

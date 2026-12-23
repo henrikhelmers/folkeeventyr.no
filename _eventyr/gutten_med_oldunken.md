@@ -10,9 +10,10 @@ kilde:
   atu: "332"
   engelsk: Death and the Doctor
 om: >
-  En gutt deler juleølet sitt med Døden og blir lege. Han ser hvor Døden står
-  ved sengen, og vet om den syke skal leve eller dø, men til slutt kommer
-  Døden for ham også. Samme type finnes hos Grimm-brødrene som «Gudfar Død».
+  En gutt vil dele juleølet sitt med noen og velger Døden, som gjør alle like.
+  Som takk får han makt til å gjøre syke friske.
+bakgrunn: >
+  I slekt med Grimm-brødrenes «Gudfar Død».
 ---
 
 

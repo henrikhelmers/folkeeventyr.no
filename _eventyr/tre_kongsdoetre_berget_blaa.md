@@ -11,9 +11,8 @@ kilde:
   atu: "301"
   engelsk: The Three Princesses in the Mountain in the Blue
 om: >
-  Tre kongsdøtre er bergtatt av troll, og en soldat drar ut og befrir dem.
-  Kapteinen og løytnanten tar æren, men soldaten får kongsdatteren til slutt.
-  Asbjørnsen og Moltke Moe skrev det ned.
+  Tre kongsdøtre får ikke gå ut før de er femten år, men så blir de tatt av en
+  snøfloke. En fattig soldat drar ut for å finne dem.
 ---
 
 **Det var en gang** en konge og en dronning som ingen barn hadde, og det

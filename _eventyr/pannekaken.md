@@ -12,10 +12,10 @@ kilde:
   atu: "2025"
   engelsk: The Pancake
 om: >
-  Pannekaken er et kjedeeventyr. Den triller fra den ene til den andre, som
-  alle vil spise den, helt til grisen lurer den til slutt. Asbjørnsen tok det
-  med i Ny Samling i 1871. Den samme fortellingen finnes i mange land, blant
-  annet som den engelske «The Gingerbread Man» og den russiske «Kolobok».
+  Syv sultne unger venter på pannekaken, men den hopper ut av pannen og
+  triller sin vei. Alle den møter, vil spise den.
+bakgrunn: >
+  I slekt med den engelske «The Gingerbread Man» og den russiske «Kolobok».
 ---
 
 

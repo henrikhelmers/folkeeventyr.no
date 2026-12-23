@@ -11,9 +11,8 @@ kilde:
   atu: "650A"
   engelsk: Grumblegizzard
 om: >
-  Fem barnløse kjerringer ruger ut et svært gåsegg, og ut kommer Mumle, som
-  spiser så mye at ingen orker å ha ham. Han tar tjeneste hos kongen, gjør det
-  umulige og krever lønnen sin til slutt, så kongen sendes til himmels.
+  Fem barnløse kjerringer ruger ut et kjempestort gåsegg. Ut kommer Mumle, som
+  er så sterk og spiser så mye at ingen orker å ha ham.
 ---
 
 

@@ -13,12 +13,11 @@ kilde:
   atu: "1641"
   engelsk: The Charcoal Burner
 om: >
-  En lat kullbrenner kjøper prestekappe og krage på auksjon og gir seg ut for
-  å være en vis prest. Ved rene tilfeldigheter skremmer han tyvene til å
-  tilstå at de har stjålet kongens ring. Eventyret står i Asbjørnsens Ny
-  Samling fra 1871. Historien om den falske spåmannen som treffer blink ved
-  flaks er kjent over hele Europa, blant annet som Grimm-brødrenes «Doktor
-  Allwissend».
+  En lat kullbrenner kler seg ut som prest og later som han er både lærd og
+  vis. Så blir kongens dyre ring borte.
+bakgrunn: >
+  I slekt med Grimm-brødrenes «Doktor Allwissend», om en falsk spåmann som
+  treffer blink ved flaks.
 ---
 
 
