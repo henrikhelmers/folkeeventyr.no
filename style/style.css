@@ -176,11 +176,14 @@ footer div {
 }
 
 header {
-  background-image: url("leather_bg_2x.png");
+  /* Safari fills the status bar with this color. The clip keeps it out of the shadow. */
+  background-color: #512d1f;
+  background-image: url("leather_bg_2x.png"), none;
+  background-clip: border-box, content-box;
   background-size: 512px 114px;
   background-position: left bottom;
   height: calc(114px + var(--safe-top));
-  padding-top: var(--safe-top);
+  padding-block: var(--safe-top) 24px;
   position: fixed;
   inset: 0 0 auto;
   z-index: 1;
